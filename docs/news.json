@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:26:48.476693+00:00",
+  "updated_at": "2026-11-28T23:49:27.917876+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,12 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+        "published": "Sat, 28 Nov 2026 21:37:26 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Busiest Weekend For Holiday Shopping",
         "link": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
         "published": "Sat, 28 Nov 2026 16:16:58 GMT"
@@ -183,66 +189,6 @@
         "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
         "link": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
         "published": "Sat, 28 Nov 2026 06:39:08 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Managing $300B for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-27/masters-in-business-with-holly-macdonald-video",
-        "published": "Fri, 27 Nov 2026 22:14:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Emerging-Market Stocks Snag Best Week Since June on Tech Rebound",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/em-asia-stocks-set-for-weekly-gain-as-markets-regain-footing",
-        "published": "Fri, 27 Nov 2026 03:33:48 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Brazil’s Real Caps Best Week Since 2020 as Trabuco Lifts Mood",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/brazil-assets-rally-after-lula-names-banker-luiz-carlos-trabuco-cappi-finance-minister",
-        "published": "Fri, 27 Nov 2026 01:08:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "S&P 500 Has Best Week Since April 2025 on AI Rally: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
-        "published": "Thu, 26 Nov 2026 21:59:57 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
-        "published": "Fri, 27 Nov 2026 05:00:23 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Colombia Peso Stumbles as Mounting Risks Test Rally",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/colombia-peso-stumbles-as-mounting-risks-test-carry-fueled-rally",
-        "published": "Fri, 27 Nov 2026 16:37:27 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Nov. 27",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-26/latest-oil-market-news-and-analysis-for-nov-27",
-        "published": "Thu, 26 Nov 2026 23:05:38 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "How Saks Is Reclaiming Luxury as Exemplar Luxury Group",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-25/how-saks-is-reclaiming-luxury-as-exemplar-luxury-group-video",
-        "published": "Wed, 25 Nov 2026 23:18:01 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "‘Dollar Storm:’ Greenback on Track for Longest Winning Run Since 2024",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-26/-dollar-storm-greenback-on-track-for-longest-winning-run-since-2024",
-        "published": "Thu, 26 Nov 2026 23:44:27 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-26/gold-steadies-as-fed-rate-path-and-ai-stocks-frame-volatile-week",
-        "published": "Thu, 26 Nov 2026 23:53:35 GMT"
       }
     ],
     "onvista – News": [
