@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-11-28T10:39:08.146594+00:00",
+  "updated_at": "2026-11-28T18:26:48.476693+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Was die Bundesbaugesellschaft für Käufer und Mieter bedeutet",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-die-bundesbaugesellschaft-fuer-kaeufer-und-mieter-bedeutet/100270518.html",
+        "published": "Sat, 28 Nov 2026 14:17:03 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Immobilien: Deutschland droht eine teure Heizsaison – und die Rechnung kommt erst noch",
@@ -115,15 +121,39 @@
         "title": "Mohamed El-Erian: „Im schlimmsten Fall könnte eine Vertrauenskrise drohen, ähnlich wie damals bei Lehman Brothers“",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/mohamed-el-erian-im-interview-das-ist-kein-kapitalismus-mehr-wie-wir-ihn-kannten/100272622.html",
         "published": "Thu, 26 Nov 2026 17:32:37 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dax aktuell: Dax schließt im Plus – Tech-Aktien erholen sich",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-deutlich-im-plus-tech-aktien-erholen-sich/100272884.html",
-        "published": "Thu, 26 Nov 2026 16:49:15 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Busiest Weekend For Holiday Shopping",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
+        "published": "Sat, 28 Nov 2026 16:16:58 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
+        "published": "Sat, 28 Nov 2026 14:39:36 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Travel Demand Holds Despite Higher Prices",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
+        "published": "Sat, 28 Nov 2026 14:08:59 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Higher Prices Test Holiday Shoppers",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
+        "published": "Sat, 28 Nov 2026 13:04:58 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
+        "published": "Sat, 28 Nov 2026 11:56:38 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
@@ -213,36 +243,6 @@
         "title": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
         "link": "https://www.bloomberg.com/news/articles/2026-11-26/gold-steadies-as-fed-rate-path-and-ai-stocks-frame-volatile-week",
         "published": "Thu, 26 Nov 2026 23:53:35 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Treasuries Drop as Stock Rise Saps Demand for Haven Bonds",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/treasuries-retreat-as-gains-in-equities-sap-demand-for-havens",
-        "published": "Fri, 27 Nov 2026 02:43:08 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Copper Surges Most in Seven Months as Risk Appetite Returns",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/copper-rebounds-from-11-month-low-on-return-of-risk-appetite",
-        "published": "Fri, 27 Nov 2026 03:33:07 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Trump’s AI Gambit Fuels Wild Thanksgiving Week on Wall Street",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/trump-s-ai-gambit-fuels-wild-thanksgiving-week-on-wall-street",
-        "published": "Fri, 27 Nov 2026 18:43:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Rebound as Traders Pile Into Battered Tech Shares",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/us-stocks-set-to-bounce-as-risk-appetite-returns-after-holiday",
-        "published": "Fri, 27 Nov 2026 07:56:20 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Power Outages, Flood Risks Linger as Storm Leaves East Coast",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/dangerous-nor-easter-storm-triggers-widespread-power-outages",
-        "published": "Fri, 27 Nov 2026 14:20:06 GMT"
       }
     ],
     "onvista – News": [
