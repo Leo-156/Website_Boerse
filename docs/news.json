@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:49:27.917876+00:00",
+  "updated_at": "2026-11-29T04:00:27.485158+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -124,6 +124,24 @@
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+        "published": "Sun, 29 Nov 2026 01:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+        "published": "Sun, 29 Nov 2026 00:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+        "published": "Sat, 28 Nov 2026 23:40:22 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
