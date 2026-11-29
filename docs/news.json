@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-11-29T13:16:00.012667+00:00",
+  "updated_at": "2026-11-29T21:22:58.791669+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Märkte Insight: Was der größte Zinsschock für die Märkte wäre",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/zinsen-was-der-groesste-zinsschock-fuer-die-maerkte-waere/100271554.html",
+        "published": "Sun, 29 Nov 2026 14:28:00 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Öl: Opec plus will Förderziele im ersten Quartal unverändert lassen",
@@ -115,26 +121,62 @@
         "title": "Börse am 27. November: Fünf Punkte, die für Anleger heute wichtig sind",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-fuenf-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
         "published": "Fri, 27 Nov 2026 05:17:23 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Aktie im Blick: Nach dem größten Börsengang aller Zeiten kommt es zur Glaubensfrage",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/anthropic-der-groesste-boersengang-aller-zeiten-wird-zur-glaubensfrage/100272712.html",
-        "published": "Fri, 27 Nov 2026 03:00:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Louis Vuitton Is Said to Plan China Chief Change",
+        "title": "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+        "published": "Sun, 29 Nov 2026 20:04:13 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+        "published": "Sun, 29 Nov 2026 20:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
+        "published": "Sun, 29 Nov 2026 20:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Holiday Box Office, Leadership In Time of AI",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video",
+        "published": "Sun, 29 Nov 2026 17:36:43 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Eisenkot, Netanyahu Halt Unity Government Deal on Major Gaps",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
+        "published": "Sun, 29 Nov 2026 11:24:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Baked by Melissa Expands Beyond the Bakery",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-29/baked-by-melissa-expands-beyond-the-bakery-video",
+        "published": "Sun, 29 Nov 2026 14:39:23 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
         "link": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
         "published": "Sun, 29 Nov 2026 12:12:46 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Eisenkot, Netanyahu Halt Unity Government Talks Over Major Gaps",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
-        "published": "Sun, 29 Nov 2026 11:24:45 GMT"
+        "title": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+        "published": "Sun, 29 Nov 2026 13:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Czech President Calls Defense Minister’s Actions ‘Destructive’",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/czech-president-calls-defense-minister-s-actions-destructive",
+        "published": "Sun, 29 Nov 2026 12:59:06 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -201,45 +243,21 @@
         "title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
         "link": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
         "published": "Sun, 29 Nov 2026 04:48:39 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
-        "published": "Sun, 29 Nov 2026 04:10:17 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Options Show Skepticism in World’s Best Stock Market This Month",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
-        "published": "Sun, 29 Nov 2026 01:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
-        "published": "Sun, 29 Nov 2026 00:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Busiest Weekend For Holiday Shopping",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
-        "published": "Sat, 28 Nov 2026 16:16:58 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-        "published": "Sat, 28 Nov 2026 14:39:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Travel Demand Holds Despite Higher Prices",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
-        "published": "Sat, 28 Nov 2026 14:08:59 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "2026 ist anders als 2018",
+        "link": "https://www.onvista.de/news/2026/11-29-2026-ist-anders-als-2018-40338625-19-26582458",
+        "published": "Sun, 29 Nov 2026 20:00:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Aktienmarkt: Wo Pessimisten recht haben – und wo Optimisten",
+        "link": "https://www.onvista.de/news/2026/11-29-aktienmarkt-wo-pessimisten-recht-haben-und-wo-optimisten-41121334-19-26582392",
+        "published": "Sun, 29 Nov 2026 14:30:01 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Dax steigt dank KI-Erholung - Gold holt Wochenverluste auf",
@@ -377,18 +395,6 @@
         "title": "Geschäfts- und Quartalsberichte heute, 27.11.2026",
         "link": "https://www.onvista.de/news/2026/11-27-finanzberichte-heute-27-11-2026-41121301-19-26581128",
         "published": "Fri, 27 Nov 2026 06:10:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dividendenkalender heute,  27.11.2026",
-        "link": "https://www.onvista.de/news/2026/11-27-dividendenalarm-heute-27-11-2026-41121301-19-26581124",
-        "published": "Fri, 27 Nov 2026 06:00:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax steigt über zwei Prozent - Stellenabbau-Gerüchte bei SAP",
-        "link": "https://www.onvista.de/news/2026/11-26-dax-steigt-ueber-zwei-prozent-stellenabbau-geruechte-bei-sap-41121301-19-26580983",
-        "published": "Thu, 26 Nov 2026 17:58:01 +0100"
       }
     ],
     "Börse Frankfurt – News": [
