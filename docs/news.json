@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-11-29T04:00:27.485158+00:00",
+  "updated_at": "2026-11-29T13:16:00.012667+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Öl: Opec plus will Förderziele im ersten Quartal unverändert lassen",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/oel-opec-plus-will-foerderziele-im-ersten-quartal-unveraendert-lassen/100273527.html",
+        "published": "Sun, 29 Nov 2026 10:46:32 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Wie Kapitalanleger mit Lagerboxen Geld verdienen",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wie-kapitalanleger-mit-lagerboxen-geld-verdienen/100269070.html",
+        "published": "Sun, 29 Nov 2026 09:41:30 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Immobilien: Was die Bundesbaugesellschaft für Käufer und Mieter bedeutet",
@@ -109,21 +121,93 @@
         "title": "Aktie im Blick: Nach dem größten Börsengang aller Zeiten kommt es zur Glaubensfrage",
         "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/anthropic-der-groesste-boersengang-aller-zeiten-wird-zur-glaubensfrage/100272712.html",
         "published": "Fri, 27 Nov 2026 03:00:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Stoxx Europe 600: Kursplus von bis zu 289 Prozent – das sind Europas Top-Aktien",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-kursplus-von-bis-zu-289-prozent-das-sind-europas-top-aktien/100270179.html",
-        "published": "Fri, 27 Nov 2026 03:00:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Mohamed El-Erian: „Im schlimmsten Fall könnte eine Vertrauenskrise drohen, ähnlich wie damals bei Lehman Brothers“",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/mohamed-el-erian-im-interview-das-ist-kein-kapitalismus-mehr-wie-wir-ihn-kannten/100272622.html",
-        "published": "Thu, 26 Nov 2026 17:32:37 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Louis Vuitton Is Said to Plan China Chief Change",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
+        "published": "Sun, 29 Nov 2026 12:12:46 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Eisenkot, Netanyahu Halt Unity Government Talks Over Major Gaps",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
+        "published": "Sun, 29 Nov 2026 11:24:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Entertainment Giants Double Down on Scale",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-29/entertainment-giants-double-down-on-scale-video",
+        "published": "Sun, 29 Nov 2026 12:57:44 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "IEA Head Says Rosebank Isn’t a ‘Gamechanger’ for UK Energy",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/iea-head-says-rosebank-isn-t-a-gamechanger-for-uk-energy",
+        "published": "Sun, 29 Nov 2026 12:09:27 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+        "published": "Sun, 29 Nov 2026 09:43:48 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+        "published": "Sun, 29 Nov 2026 06:41:13 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Merz Welcomes EU Delay on Stricter CO2 Rules for Plug-In Hybrids",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/merz-welcomes-eu-delay-on-stricter-co2-rules-for-plug-in-hybrids",
+        "published": "Sun, 29 Nov 2026 11:06:03 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
+        "published": "Sun, 29 Nov 2026 10:53:53 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Israeli Prosecutors Seek Pause in Netanyahu Trial, Open to Talks",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/israeli-prosecutes-seek-pause-in-netanyahu-trial-open-to-talks",
+        "published": "Sun, 29 Nov 2026 10:24:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China’s Military Conducts Patrols Near Scarborough Shoal",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/china-s-military-conducts-patrols-near-scarborough-shoal",
+        "published": "Sun, 29 Nov 2026 09:32:01 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Rwanda Plans Motorsport Academy, Bets on F1 for Jobs",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-29/rwanda-plans-motorsport-academy-alongside-f1-circuit-video",
+        "published": "Sun, 29 Nov 2026 05:03:34 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Scheckter Urges Government Backing for South African F1 Race",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video",
+        "published": "Sun, 29 Nov 2026 05:03:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+        "published": "Sun, 29 Nov 2026 04:48:39 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+        "published": "Sun, 29 Nov 2026 04:10:17 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "Options Show Skepticism in World’s Best Stock Market This Month",
@@ -135,18 +219,6 @@
         "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
         "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
         "published": "Sun, 29 Nov 2026 00:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-        "published": "Sat, 28 Nov 2026 23:40:22 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
-        "published": "Sat, 28 Nov 2026 21:37:26 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -165,48 +237,6 @@
         "title": "Travel Demand Holds Despite Higher Prices",
         "link": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
         "published": "Sat, 28 Nov 2026 14:08:59 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Higher Prices Test Holiday Shoppers",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-        "published": "Sat, 28 Nov 2026 13:04:58 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-        "published": "Sat, 28 Nov 2026 11:56:38 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-        "published": "Sat, 28 Nov 2026 10:17:39 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-        "published": "Sat, 28 Nov 2026 10:15:53 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-        "published": "Sat, 28 Nov 2026 10:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-        "published": "Sat, 28 Nov 2026 09:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-        "published": "Sat, 28 Nov 2026 06:39:08 GMT"
       }
     ],
     "onvista – News": [
