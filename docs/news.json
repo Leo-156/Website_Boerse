@@ -1,18 +1,24 @@
 {
-  "updated_at": "2026-12-04T18:10:12.233042+00:00",
+  "updated_at": "2026-12-05T00:53:10.819831+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Kryptowährung: Wie sicher ist der Bitcoin wirklich? Kurs fällt bis auf 50.000 Dollar",
+        "title": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt deutlich unter 50.000 Dollar",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
-        "published": "Fri, 04 Dec 2026 17:56:45 GMT"
+        "published": "Fri, 04 Dec 2026 21:02:54 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Dow, S&P 500, Nasdaq: Wall Street notiert im Minus – Nvidia-Aktie fällt mehr als acht Prozent",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-minus-nvidia-aktie-faellt/100275073.html",
-        "published": "Fri, 04 Dec 2026 17:44:31 GMT"
+        "title": "Kryptowährung: Bitcoin verliert weiter – und rutscht unter 49.000 Dollar",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-rutscht-zeitweise-unter-43.000-dollar/100275002.html",
+        "published": "Fri, 04 Dec 2026 20:07:05 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Dow, S&P 500, Nasdaq: Wall Street schließt im Minus – Nvidia-Aktie fällt",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-nvidia-aktie-faellt/100275073.html",
+        "published": "Fri, 04 Dec 2026 18:30:00 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -88,12 +94,6 @@
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Kryptowährung: Bitcoin verliert weiter – und könnte unter 50.000 Dollar rutschen",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-koennte-unter-50.000-dollar-rutschen/100275002.html",
-        "published": "Fri, 04 Dec 2026 08:00:49 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
         "title": "Geldanlage: Passives Einkommen mit Anleihen: Mit diesen ETFs bekommen Sie acht Mal im Jahr Zinsen",
         "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-mit-diesen-fonds-koennen-anleger-planbare-zinsertraege-erzielen/100229874.html",
         "published": "Fri, 04 Dec 2026 07:23:00 GMT"
@@ -126,69 +126,45 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
-        "published": "Fri, 04 Dec 2026 13:40:11 GMT"
+        "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+        "published": "Sat, 05 Dec 2026 00:13:10 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
-        "published": "Fri, 04 Dec 2026 17:49:09 GMT"
+        "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+        "published": "Fri, 04 Dec 2026 18:03:45 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Lamborghini CEO: Why We’re Staying in Italy",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video",
-        "published": "Fri, 04 Dec 2026 17:46:24 GMT"
+        "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
+        "published": "Sat, 05 Dec 2026 00:03:34 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video",
-        "published": "Fri, 04 Dec 2026 17:30:54 GMT"
+        "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+        "published": "Fri, 04 Dec 2026 21:54:49 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
-        "published": "Fri, 04 Dec 2026 08:11:02 GMT"
+        "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video",
+        "published": "Fri, 04 Dec 2026 22:18:13 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-        "published": "Thu, 03 Dec 2026 23:49:51 GMT"
+        "title": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
+        "published": "Fri, 04 Dec 2026 22:15:57 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Icahn Bondholders Tap Advisers to Huddle Amid Debt Collapse",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse",
-        "published": "Fri, 04 Dec 2026 14:07:21 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Fall on Tech-Driven Slide as Nvidia Shares Tumble",
+        "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
         "link": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
         "published": "Fri, 04 Dec 2026 12:26:06 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
-        "published": "Fri, 04 Dec 2026 16:10:06 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 4",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-        "published": "Thu, 03 Dec 2026 23:02:34 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud",
-        "published": "Fri, 04 Dec 2026 14:07:06 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -198,51 +174,75 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Hassett ‘Intrigued’ by Idea Rate Cuts Could Lower Inflation",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation",
-        "published": "Fri, 04 Dec 2026 16:24:57 GMT"
+        "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video",
+        "published": "Fri, 04 Dec 2026 21:57:34 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself",
-        "published": "Fri, 04 Dec 2026 16:34:01 GMT"
+        "title": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
+        "link": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
+        "published": "Fri, 04 Dec 2026 21:56:22 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Lamborghini CEO Talks Supercar Debut, Luxury Vehicle Manufacturing",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-talks-supercar-debut-manufacturing-video",
-        "published": "Fri, 04 Dec 2026 16:20:05 GMT"
+        "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+        "published": "Fri, 04 Dec 2026 21:53:34 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Jobs Unexpectedly Decline, Extending Stretch of Choppy Hiring",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-04/us-jobs-decline-extending-stretch-of-choppy-hiring-video",
-        "published": "Fri, 04 Dec 2026 16:09:13 GMT"
+        "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+        "published": "Fri, 04 Dec 2026 21:42:09 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Nasdaq Ignored Pump-and-Dump Risks on Microcap IPOs, SEC Says",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/nasdaq-ignored-pump-and-dump-risks-on-microcap-ipos-sec-says",
-        "published": "Fri, 04 Dec 2026 15:46:17 GMT"
+        "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
+        "published": "Fri, 04 Dec 2026 21:36:32 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
-        "published": "Fri, 04 Dec 2026 13:40:04 GMT"
+        "title": "Samsung Nears $15 Billion Acquisition of Modexus Solutions",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+        "published": "Fri, 04 Dec 2026 21:07:06 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "How the NYSE Is Preparing to Let Stocks Trade All Night",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-04/how-the-nyse-is-preparing-to-let-stocks-trade-all-night-video",
-        "published": "Fri, 04 Dec 2026 15:32:16 GMT"
+        "title": "You Want to Be a Buyer in This Market, Tengler Says",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
+        "published": "Fri, 04 Dec 2026 21:29:59 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant",
-        "published": "Thu, 03 Dec 2026 21:19:44 GMT"
+        "title": "Peru Boosts Cash Aid as El Niño and Fuel Shock Squeeze Families",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/peru-boosts-cash-aid-as-el-nino-and-fuel-shock-squeeze-families",
+        "published": "Fri, 04 Dec 2026 21:28:22 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
+        "published": "Thu, 03 Dec 2026 23:49:51 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US to Allow Chinese Critical Minerals Despite Trump Ban",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-04/us-to-allow-chinese-critical-minerals-despite-trump-ban-video",
+        "published": "Fri, 04 Dec 2026 21:26:08 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nvidia Slides 8% on Filing Concerns as Anthropic Surges Ahead of Nasdaq 100 Debut | Closing Bell",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-anthropic-surges-closing-bell-video",
+        "published": "Fri, 04 Dec 2026 21:21:33 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+        "published": "Fri, 04 Dec 2026 16:10:06 GMT"
       }
     ],
     "onvista – News": [
