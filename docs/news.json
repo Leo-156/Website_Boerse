@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:29:05.826379+00:00",
+  "updated_at": "2026-12-05T23:23:29.802231+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,24 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Philippine Central Bank Chief Keeps Door Open to Further Hike",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+        "published": "Sat, 05 Dec 2026 09:45:02 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+        "published": "Sat, 05 Dec 2026 20:22:24 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+        "published": "Sat, 05 Dec 2026 20:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
         "link": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
         "published": "Sat, 05 Dec 2026 16:26:55 GMT"
@@ -216,12 +234,6 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
-        "published": "Sat, 05 Dec 2026 09:45:02 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
         "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
         "link": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
         "published": "Sat, 05 Dec 2026 09:00:00 GMT"
@@ -231,18 +243,6 @@
         "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
         "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
         "published": "Sat, 05 Dec 2026 08:22:43 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
-        "published": "Sat, 05 Dec 2026 06:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
-        "published": "Sat, 05 Dec 2026 02:07:25 GMT"
       }
     ],
     "onvista – News": [
