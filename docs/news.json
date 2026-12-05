@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-05T00:53:10.819831+00:00",
+  "updated_at": "2026-12-05T08:32:19.426776+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt deutlich unter 50.000 Dollar",
+        "title": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 42.000 Dollar",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
-        "published": "Fri, 04 Dec 2026 21:02:54 GMT"
+        "published": "Sat, 05 Dec 2026 06:36:00 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Kryptowährung: Bitcoin verliert weiter – und rutscht unter 49.000 Dollar",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-rutscht-zeitweise-unter-43.000-dollar/100275002.html",
+        "title": "Kryptowährung: Bitcoin verliert weiter – und rutscht unter  42.000 Dollar",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-rutscht-zeitweise-unter-42.000-dollar/100275002.html",
         "published": "Fri, 04 Dec 2026 20:07:05 GMT"
       },
       {
@@ -126,6 +126,36 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
+        "published": "Sat, 05 Dec 2026 06:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+        "published": "Sat, 05 Dec 2026 02:07:25 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days",
+        "published": "Sat, 05 Dec 2026 05:05:02 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+        "published": "Sat, 05 Dec 2026 03:15:20 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+        "published": "Fri, 04 Dec 2026 21:54:49 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
         "link": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
         "published": "Sat, 05 Dec 2026 00:13:10 GMT"
@@ -141,12 +171,6 @@
         "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
         "link": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
         "published": "Sat, 05 Dec 2026 00:03:34 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-        "published": "Fri, 04 Dec 2026 21:54:49 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -219,33 +243,15 @@
         "title": "Peru Boosts Cash Aid as El Niño and Fuel Shock Squeeze Families",
         "link": "https://www.bloomberg.com/news/articles/2026-12-04/peru-boosts-cash-aid-as-el-nino-and-fuel-shock-squeeze-families",
         "published": "Fri, 04 Dec 2026 21:28:22 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-        "published": "Thu, 03 Dec 2026 23:49:51 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US to Allow Chinese Critical Minerals Despite Trump Ban",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-04/us-to-allow-chinese-critical-minerals-despite-trump-ban-video",
-        "published": "Fri, 04 Dec 2026 21:26:08 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nvidia Slides 8% on Filing Concerns as Anthropic Surges Ahead of Nasdaq 100 Debut | Closing Bell",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-anthropic-surges-closing-bell-video",
-        "published": "Fri, 04 Dec 2026 21:21:33 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
-        "published": "Fri, 04 Dec 2026 16:10:06 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Was Gold im Depot jetzt leisten kann",
+        "link": "https://www.onvista.de/news/2026/12-05-was-gold-im-depot-jetzt-leisten-kann-41121763-19-26586850",
+        "published": "Sat, 05 Dec 2026 09:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Dax steigt trotz Tech-Schwäche - Rheinmetall an Indexspitze",
@@ -389,12 +395,6 @@
         "title": "Leitindex fast unverändert – IT-Risiken belasten Finanzwerte",
         "link": "https://www.onvista.de/news/2026/12-03-leitindex-fast-unveraendert-it-risiken-belasten-finanzwerte-41121301-19-26586083",
         "published": "Thu, 03 Dec 2026 18:03:06 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Five Below: Die Aktie fällt trotz starker Quartalszahlen",
-        "link": "https://www.onvista.de/news/2026/12-03-five-below-die-aktie-faellt-trotz-starker-quartalszahlen-40338625-19-26585939",
-        "published": "Thu, 03 Dec 2026 17:11:42 +0100"
       }
     ],
     "Börse Frankfurt – News": [
