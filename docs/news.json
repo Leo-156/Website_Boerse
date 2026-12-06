@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:23:29.802231+00:00",
+  "updated_at": "2026-12-06T04:05:20.392201+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,9 +126,21 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Philippine Central Bank Chief Keeps Door Open to Further Hike",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
-        "published": "Sat, 05 Dec 2026 09:45:02 GMT"
+        "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+        "published": "Sun, 06 Dec 2026 01:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+        "published": "Sun, 06 Dec 2026 00:13:07 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+        "published": "Sun, 06 Dec 2026 00:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -153,12 +165,6 @@
         "title": "By The Way: Headlines You May Have Missed",
         "link": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
         "published": "Sat, 05 Dec 2026 16:23:17 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
-        "published": "Sat, 05 Dec 2026 16:00:06 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -237,12 +243,6 @@
         "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
         "link": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
         "published": "Sat, 05 Dec 2026 09:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
-        "published": "Sat, 05 Dec 2026 08:22:43 GMT"
       }
     ],
     "onvista – News": [
