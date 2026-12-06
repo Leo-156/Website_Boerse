@@ -1,18 +1,24 @@
 {
-  "updated_at": "2026-12-06T04:05:20.392201+00:00",
+  "updated_at": "2026-12-06T13:19:22.041370+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
+        "published": "Sun, 06 Dec 2026 10:48:09 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Neuer Energieausweis kommt: Was Hauseigentümer wissen sollten",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-sich-ab-januar-2027-beim-energieausweis-fuer-eigentuemer-aendert/100274393.html",
+        "published": "Sun, 06 Dec 2026 09:42:04 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Nachlassplanung: Wie das Erbe auch in einer Patchwork-Familie bei den Richtigen landet",
         "link": "https://www.handelsblatt.com/finanzen/vorsorge/nachlass-wie-das-erbe-trotz-patchwork-familie-bei-den-richtigen-landet/100272925.html",
         "published": "Sat, 05 Dec 2026 13:49:29 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
-        "published": "Sat, 05 Dec 2026 13:27:41 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -115,15 +121,39 @@
         "title": "Vermögen: Wann sich ein Ehevertrag lohnt – und was er kostet",
         "link": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/vermoegen-wann-paare-einen-ehevertrag-abschliessen-sollten/100224359.html",
         "published": "Fri, 04 Dec 2026 08:42:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Passives Einkommen mit Anleihen: Mit diesen ETFs bekommen Sie acht Mal im Jahr Zinsen",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-mit-diesen-fonds-koennen-anleger-planbare-zinsertraege-erzielen/100229874.html",
-        "published": "Fri, 04 Dec 2026 07:23:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Could Change Affordable Housing in America",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+        "published": "Sun, 06 Dec 2026 13:00:37 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+        "published": "Sun, 06 Dec 2026 12:24:01 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
+        "published": "Sun, 06 Dec 2026 10:47:17 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+        "published": "Sun, 06 Dec 2026 09:50:53 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+        "published": "Sun, 06 Dec 2026 05:07:05 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
@@ -213,36 +243,6 @@
         "title": "Midwest Steel Hub Gets More Pollution Under Trump",
         "link": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
         "published": "Sat, 05 Dec 2026 13:43:31 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Trump’s Defense Vision Meets a Divided Congress",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
-        "published": "Sat, 05 Dec 2026 13:15:27 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
-        "published": "Sat, 05 Dec 2026 13:03:02 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
-        "published": "Sat, 05 Dec 2026 10:59:54 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-        "published": "Sat, 05 Dec 2026 10:35:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-        "published": "Sat, 05 Dec 2026 09:00:00 GMT"
       }
     ],
     "onvista – News": [
