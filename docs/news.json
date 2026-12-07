@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-06T21:23:13.016114+00:00",
+  "updated_at": "2026-12-07T02:41:49.734665+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Hackerangriffe: Cyberangriff verzögert IPO des japanischen Unternehmens WHI",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/hackerangriffe-cyberangriff-verzoegert-ipo-des-japanischen-unternehmens-whi/100275513.html",
+        "published": "Mon, 07 Dec 2026 02:16:49 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind",
@@ -115,26 +121,104 @@
         "title": "Immobilien: Die Babyboomer verkaufen ihre Immobilien – was das für die Preise heißt",
         "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-babyboomer-immobilien-verkaufen-und-welche-preisfolgen-das-hat/100260073.html",
         "published": "Fri, 04 Dec 2026 11:00:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Rente: „Wer in Eigenregie anlegt, läuft Gefahr, teure Fehler zu begehen“ – Die zwölf wichtigsten Antworten zum Vorsorgedepot",
-        "link": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/geldanlage-was-sie-zum-neuen-altersvorsorgedepot-wissen-sollten/100265976.html",
-        "published": "Fri, 04 Dec 2026 10:04:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
-        "published": "Sun, 06 Dec 2026 19:26:14 GMT"
+        "title": "India Private Banks Narrow Gap With State Lenders as Rates Rise",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/india-private-banks-narrow-gap-with-state-lenders-as-rates-rise",
+        "published": "Mon, 07 Dec 2026 02:38:01 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
-        "published": "Sun, 06 Dec 2026 20:00:00 GMT"
+        "title": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+        "published": "Sun, 06 Dec 2026 22:12:43 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+        "published": "Sun, 06 Dec 2026 23:32:20 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+        "published": "Mon, 07 Dec 2026 01:31:08 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Latest Oil Market News and Analysis for Dec. 7",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+        "published": "Sun, 06 Dec 2026 23:03:02 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+        "published": "Sun, 06 Dec 2026 23:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "India Closing Auction Reset Faces Market Test After Rocky Start",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
+        "published": "Mon, 07 Dec 2026 01:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
+        "published": "Mon, 07 Dec 2026 00:40:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+        "published": "Sun, 06 Dec 2026 19:53:07 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
+        "published": "Sun, 06 Dec 2026 22:46:08 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Monex Group CEO on Opportunities in Crypto, AI",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video",
+        "published": "Sun, 06 Dec 2026 23:41:11 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
+        "published": "Sun, 06 Dec 2026 23:07:48 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
+        "published": "Sun, 06 Dec 2026 23:02:29 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+        "published": "Sun, 06 Dec 2026 23:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
+        "published": "Sun, 06 Dec 2026 23:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
+        "published": "Sun, 06 Dec 2026 19:26:14 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -159,90 +243,6 @@
         "title": "Advent Calendars Have Become a Holiday Gold Mine",
         "link": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
         "published": "Sun, 06 Dec 2026 15:22:50 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "The Secret to Ferrari’s Future",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/opinion-the-secret-to-ferrari-s-future-video",
-        "published": "Sun, 06 Dec 2026 15:02:20 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
-        "published": "Sun, 06 Dec 2026 15:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
-        "published": "Sun, 06 Dec 2026 14:30:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/northrop-ceo-says-us-must-prepare-for-multiple-conflicts-video",
-        "published": "Sun, 06 Dec 2026 14:29:37 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
-        "published": "Sun, 06 Dec 2026 14:23:08 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Navy Chief Says China Is Watching US Iran Operations",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
-        "published": "Sun, 06 Dec 2026 14:11:56 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "CIA Says It Flagged Nvidia Security Concerns",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
-        "published": "Sun, 06 Dec 2026 14:00:50 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Congress Examines Gaps in Nvidia Chip Oversight",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video",
-        "published": "Sun, 06 Dec 2026 13:31:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
-        "published": "Sun, 06 Dec 2026 13:30:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "CIA Director Flags China Risks in Nvidia Scandal",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
-        "published": "Sun, 06 Dec 2026 13:24:40 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Could Change Affordable Housing in America",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
-        "published": "Sun, 06 Dec 2026 13:00:37 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
-        "published": "Sun, 06 Dec 2026 12:24:01 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
-        "published": "Sun, 06 Dec 2026 10:47:17 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
-        "published": "Sun, 06 Dec 2026 09:50:53 GMT"
       }
     ],
     "onvista – News": [
