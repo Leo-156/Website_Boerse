@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-08T12:26:40.418573+00:00",
+  "updated_at": "2026-12-08T23:39:54.862613+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Wall Street: US-Börsen schließen im Plus – Tesla-Aktie verliert aber weiter",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-tesla-aktie-verliert-aber-weiter/100276054.html",
+        "published": "Wed, 09 Dec 2026 11:50:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Deep Read: Wie der mächtigste Banker der Schweiz seinen letzten Milliarden-Poker verlor",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/ubs-wie-der-maechtigste-banker-der-schweiz-seinen-letzten-milliarden-poker-verlor/100274345.html",
+        "published": "Tue, 08 Dec 2026 17:34:16 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Banken: Größte deutsche Sparkasse besetzt den Spitzenposten neu",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-groesste-deutsche-sparkasse-besetzt-den-spitzenposten-neu/100276091.html",
+        "published": "Tue, 08 Dec 2026 17:06:01 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Dax aktuell: Dax prallt an 26.000-Punkte-Marke ab und schließt im Minus – Industrie-Aktie verliert zweistellig",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-thyssenkrupp-verliert-zweistellig/100275896.html",
+        "published": "Tue, 08 Dec 2026 16:56:09 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Börsenzeiten 2027: Wann öffnen die internationalen Börsen?",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/boersenzeiten-2027-handel-an-der-boerse-diese-oeffnungszeiten-gelten-international-01/26996816.html",
+        "published": "Tue, 08 Dec 2026 16:18:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Märkte Insight: Der Bitcoin-Absturz ist unlogisch, richtet aber trotzdem Schaden an",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/maerkte-insight-bitcoin-absturz-ist-unlogisch-richtet-aber-trotzdem-schaden-an/100275556.html",
+        "published": "Tue, 08 Dec 2026 16:06:57 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
+        "published": "Tue, 08 Dec 2026 15:48:53 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Steuern: Verfassungsgericht kippt beschränkte Verrechnung von Aktienverlusten",
+        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html",
+        "published": "Tue, 08 Dec 2026 14:16:30 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Banken: Griechische Banken expandieren ins Ausland – Analysten sehen Kurspotenzial",
@@ -10,21 +58,9 @@
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Steuern: Verfassungsgericht kippt beschränkte Verrechnung von Aktienverlusten",
-        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html",
-        "published": "Tue, 08 Dec 2026 09:08:04 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
         "title": "Vermögen: Bin ich schon reich oder nicht? Dieser Rechner liefert die Antwort",
         "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/reichtum-wo-steht-ihr-eigenes-vermoegen-im-deutschland-vergleich/100149729.html",
         "published": "Tue, 08 Dec 2026 08:53:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dax aktuell: Dax legt leicht zu – aber erneut geben die USA den Takt vor",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-legt-leicht-zu-aber-erneut-geben-die-usa-den-takt-vor/100275896.html",
-        "published": "Tue, 08 Dec 2026 08:21:47 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -85,172 +121,202 @@
         "title": "Börsengänge: Die Kurse schwanken, die Verunsicherung steigt: Droht dem IPO-Markt 2027 erneut die Flaute?",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/maerkte-droht-bei-boersengaengen-in-deutschland-2027-erneut-die-flaute/100272397.html",
         "published": "Mon, 07 Dec 2026 15:26:20 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Bankenübernahme: Unicredit steigert Commerzbank-Anteil auf fast 50 Prozent",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/bankenuebernahme-unicredit-steigert-commerzbank-anteil-auf-fast-50-prozent/100275757.html",
-        "published": "Mon, 07 Dec 2026 15:20:48 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Immobilien: Das bringt der Nachfolger des Wohn-Riesters",
-        "link": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/immobilien-wem-die-eigenheimrente-knapp-90.000-euro-vorteil-bringt/100274243.html",
-        "published": "Tue, 08 Dec 2026 09:00:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dax-Sentiment: Das Sicherheitsnetz am deutschen Aktienmarkt wird dünner",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-das-sicherheitsnetz-am-deutschen-aktienmarkt-wird-duenner/100275466.html",
-        "published": "Mon, 07 Dec 2026 14:03:28 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Kapitalmarkt: Türkei will mit neuer Fondsaufsicht Anforderungen von MSCI erfüllen",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/kapitalmarkt-tuerkei-will-mit-neuer-fondsaufsicht-anforderungen-von-msci-erfuellen/100275719.html",
-        "published": "Mon, 07 Dec 2026 13:44:32 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldpolitik: Nagel: Weitere Zinserhöhung der EZB dürfte niemanden überraschen",
-        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-weitere-zinserhoehung-der-ezb-duerftelaut-nagel-niemanden-ueberraschen/100275667.html",
-        "published": "Mon, 07 Dec 2026 11:24:52 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Vier bis acht Prozent Rendite und ein „Notfallkoffer“: So funktionieren die Strategien der Superreichen",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-auf-welche-anlagestrategien-setzen-spitzenverdiener/100217036.html",
-        "published": "Mon, 07 Dec 2026 11:00:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 8",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-        "published": "Mon, 07 Dec 2026 23:03:28 GMT"
+        "title": "Asian Stocks Set to Drop in Runup to Fed Decision: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+        "published": "Tue, 08 Dec 2026 22:08:46 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Wall Street’s Fear of 2018-Style Meltdown Misses One Key Point",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point",
-        "published": "Tue, 08 Dec 2026 12:00:00 GMT"
+        "title": "Gold Fields Pulls Northern Star Bid as New Offer Rejected",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+        "published": "Mon, 07 Dec 2026 21:30:32 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Stocks Rise as Nvidia Bounces After Four-Day Slide: Markets Wrap",
+        "title": "Latest Oil Market News and Analysis for Dec. 9",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+        "published": "Tue, 08 Dec 2026 23:05:14 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Japan’s Corporate Law Overhaul Risks Foreign Investor Backlash",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-s-corporate-law-overhaul-risks-foreign-investor-backlash",
+        "published": "Tue, 08 Dec 2026 23:00:05 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Schroders’ Boyden on Investor Demand for Alts in 401(K)S",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video",
+        "published": "Tue, 08 Dec 2026 22:49:48 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
+        "published": "Tue, 08 Dec 2026 22:40:14 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
+        "published": "Tue, 08 Dec 2026 22:28:35 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Barclays’ Adrianne Yih on Lulu’s Exit From Footwear",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-08/barclays-adrianne-yih-on-lulu-s-exit-from-footwear-video",
+        "published": "Tue, 08 Dec 2026 22:16:43 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Rio Tinto Plans $2.9 Billion Expansion of Giant Utah Copper Mine",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/rio-tinto-plans-2-9-billion-expansion-of-giant-utah-copper-mine",
+        "published": "Tue, 08 Dec 2026 22:04:01 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Bond Traders Bet on Fed Hikes While Hedging Against a Pivot",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video",
+        "published": "Tue, 08 Dec 2026 22:02:05 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Democratic Senators Back AOC's Run for Schumer’s Seat",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video",
+        "published": "Tue, 08 Dec 2026 21:56:58 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Brazil Fears EU Trade Curbs Mask Protectionism After Deal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/brazil-fears-eu-trade-curbs-mask-protectionism-after-deal",
+        "published": "Tue, 08 Dec 2026 21:55:37 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Lululemon Trims Outlook, Turnaround May Take More Time",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video",
+        "published": "Tue, 08 Dec 2026 21:33:44 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
+        "published": "Tue, 08 Dec 2026 20:01:42 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Canadian Dollar Eyes Longest Quarterly Losing Run Since 1992",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/canadian-dollar-set-for-longest-quarterly-loss-streak-since-1992",
+        "published": "Tue, 08 Dec 2026 16:28:05 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback",
+        "published": "Tue, 08 Dec 2026 21:26:06 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight",
+        "published": "Tue, 08 Dec 2026 21:23:34 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Brazilian Assets Slump on Doubts Lula Plan Can Curb Budget Woes",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/brazilian-assets-slump-as-lula-s-fiscal-plan-disappoints",
+        "published": "Tue, 08 Dec 2026 13:57:30 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
         "published": "Mon, 07 Dec 2026 22:06:56 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Sonatel of Senegal Takes 35% Stake in Gambian Operator Comium",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/sonatel-of-senegal-takes-35-stake-in-gambian-operator-comium",
-        "published": "Tue, 08 Dec 2026 11:45:34 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nvidia's Lawyer Praises Huang, AI Trade Sentiment Lifts",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-08/the-opening-trade-12-08-2026-video",
-        "published": "Tue, 08 Dec 2026 11:39:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Mamdani Seeks $8 Billion Tax Hike on Wall Street & NYC's Rich",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-08/the-pulse-12-8-2026-video",
-        "published": "Tue, 08 Dec 2026 11:38:53 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Centrient Cut to Triple-C at S&P as Antibiotic Competition Bites",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/centrient-cut-to-triple-c-at-s-p-as-antibiotic-competition-bites",
-        "published": "Tue, 08 Dec 2026 11:36:08 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Junk Bond Investors Are Calling It a Year After Bruising Losses",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/junk-bond-investors-are-calling-it-a-year-after-bruising-losses",
-        "published": "Tue, 08 Dec 2026 11:34:09 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "India’s UPL Scraps Restructuring Deal, to Buy Investor’s Stakes",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/india-s-upl-scraps-restructuring-deal-to-buy-investor-s-stakes",
-        "published": "Tue, 08 Dec 2026 11:26:39 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/cybersecurity-stocks-are-a-rare-haven-in-tech-selloff",
-        "published": "Tue, 08 Dec 2026 11:07:59 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Bonds More Favorable Than Stocks in 2027, Says BNY’s Gude",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-08/bny-s-gude-sees-bonds-more-favorable-than-stocks-in-2027-video",
-        "published": "Tue, 08 Dec 2026 11:04:43 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "A Venezuelan Outcast Is Chasing Redemption as Trump’s Oil Man",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
-        "published": "Tue, 08 Dec 2026 11:01:03 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
-        "published": "Tue, 08 Dec 2026 10:52:03 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Kenya Secures $251 Million Yuan Loan From China to Fund Highway",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-secures-251-million-yuan-loan-from-china-to-fund-highway",
-        "published": "Tue, 08 Dec 2026 10:45:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "CVC, Modivo Plan Off-Price Venture to Build European Champion",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/cvc-modivo-plan-off-price-venture-to-build-european-champion",
-        "published": "Tue, 08 Dec 2026 10:45:18 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
-        "published": "Tue, 08 Dec 2026 02:08:51 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "KLM Cancels 92 Flights Over Holidays With Planes Out of Service",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/klm-cancels-92-flights-over-holidays-with-planes-out-of-service",
-        "published": "Tue, 08 Dec 2026 10:26:19 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "GQG Dumps Most of Its Adani Power Shares in $1.35 Billion India Sale",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/gqg-dumps-most-of-its-adani-power-shares-in-1-35-billion-india-sale",
-        "published": "Tue, 08 Dec 2026 09:31:46 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Currie Says Gas, Oil Markets Underestimate Hormuz Risks",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-08/currie-says-gas-oil-markets-underestimate-hormuz-risks-video",
-        "published": "Tue, 08 Dec 2026 10:14:43 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Japan Seeks to Build Up Corporate Bond Market to Spur Investment",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-seeks-to-build-up-corporate-bond-market-to-spur-investment",
-        "published": "Tue, 08 Dec 2026 10:09:52 GMT"
+        "title": "US Stocks Gain as Investors Await Nvidia Filing, Fed Decision",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
+        "published": "Tue, 08 Dec 2026 12:57:29 GMT"
       }
     ],
     "onvista – News": [
       {
         "source": "onvista – News",
+        "title": "Leitindex stabil, Thyssen-Ausverkauf, Nvidia: Jahrestief nah",
+        "link": "https://www.onvista.de/news/2026/12-08-leitindex-stabil-thyssen-ausverkauf-nvidia-jahrestief-nah-41121301-19-26588929",
+        "published": "Tue, 08 Dec 2026 18:00:16 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "DKB Depot 2026: Depot zum Girokonto mit Orders ab 10 Euro",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-dkb-26378444",
+        "published": "Tue, 08 Dec 2026 15:37:17 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Consorsbank Depot 2026: Mehr als 1.700 ETF-Sparpläne ohne Ausführungskosten",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-consorsbank-26283740",
+        "published": "Tue, 08 Dec 2026 15:37:05 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Flatex Depot 2026: Fester Orderpreis und 20 deutsche Handelsplätze",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-flatex-26312996",
+        "published": "Tue, 08 Dec 2026 15:36:50 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Smartbroker+ Depot 2026: Günstiger Neobroker mit elf deutschen Handelsplätzen",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-smartbroker-plus-26352695",
+        "published": "Tue, 08 Dec 2026 15:36:34 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Maxblue Depot 2026: Viele Handelsplätze, breite Produktauswahl",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-maxblue-26379228",
+        "published": "Tue, 08 Dec 2026 15:19:55 +0100"
+      },
+      {
+        "source": "onvista – News",
         "title": "Traders Place Depot 2026: Kostenlose Sparpläne und viele Handelsplätze",
         "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-traders-place-26352429",
-        "published": "Tue, 08 Dec 2026 12:54:31 +0100"
+        "published": "Tue, 08 Dec 2026 15:19:43 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Justtrade Depot 2026: Starkes Krypto-Angebot neben Aktien und ETFs",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-justtrade-26283738",
+        "published": "Tue, 08 Dec 2026 15:19:26 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Targobank Depot 2026: Viele Handelsplätze, gut bewertete App",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-targobank-26375792",
+        "published": "Tue, 08 Dec 2026 15:19:15 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Trading 212 Depot 2026: Günstig handeln, große ETF-Auswahl",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/trading-212-depot-2026-mehr-als-ein-neobroker-zinsen-cashback-und-features-im-test-26493903",
+        "published": "Tue, 08 Dec 2026 15:18:55 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "XTB Depot 2026: Günstig handeln an Xetra und Auslandsbörsen",
+        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-xtb-26352337",
+        "published": "Tue, 08 Dec 2026 14:29:32 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Nvidia, Netflix, Gold und Co.: Wer schafft 2027 die Wende?",
+        "link": "https://www.onvista.de/news/2026/12-08-nvidia-rheinmetall-und-netflix-faktoren-fuer-die-wende-2027-41122786-19-26587946",
+        "published": "Tue, 08 Dec 2026 14:00:01 +0100"
       },
       {
         "source": "onvista – News",
@@ -269,12 +335,6 @@
         "title": "Dax legt zum Start zu – Infineon an Index-Spitze",
         "link": "https://www.onvista.de/news/2026/12-08-dax-legt-zum-start-zu-infineon-an-index-spitze-0-19-26588514",
         "published": "Tue, 08 Dec 2026 09:57:52 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Trading 212 Depot 2026: Günstig handeln, große ETF-Auswahl",
-        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/trading-212-depot-2026-mehr-als-ein-neobroker-zinsen-cashback-und-features-im-test-26493903",
-        "published": "Tue, 08 Dec 2026 09:22:17 +0100"
       },
       {
         "source": "onvista – News",
@@ -335,73 +395,19 @@
         "title": "GE Vernova: Der Ausbau bei Gasturbinen birgt Margenrisiken",
         "link": "https://www.onvista.de/news/2026/12-07-ge-vernova-der-ausbau-bei-gasturbinen-birgt-margenrisiken-40338625-19-26588149",
         "published": "Mon, 07 Dec 2026 15:57:44 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Taiwan Semiconductor: Nvidias Schwäche belastet die Aktie",
-        "link": "https://www.onvista.de/news/2026/12-07-taiwan-semiconductor-nvidias-schwaeche-belastet-die-aktie-40338625-19-26588147",
-        "published": "Mon, 07 Dec 2026 15:56:55 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Commerzbank: Der Kursabschlag könnte länger bestehen bleiben",
-        "link": "https://www.onvista.de/news/2026/12-07-commerzbank-der-kursabschlag-koennte-laenger-bestehen-bleiben-40338625-19-26588143",
-        "published": "Mon, 07 Dec 2026 15:47:33 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "TKMS: Die Aktie dreht nach starken Jahreszahlen ins Minus",
-        "link": "https://www.onvista.de/news/2026/12-07-tkms-die-aktie-dreht-nach-starken-jahreszahlen-ins-minus-40338625-19-26588140",
-        "published": "Mon, 07 Dec 2026 15:46:55 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Anthropic: Die Nachfrage nach der Aktie bleibt hoch",
-        "link": "https://www.onvista.de/news/2026/12-07-anthropic-die-nachfrage-nach-der-aktie-bleibt-hoch-40338625-19-26588148",
-        "published": "Mon, 07 Dec 2026 15:45:24 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Nvidia: Der ausstehende Quartalsbericht belastet die Aktie",
-        "link": "https://www.onvista.de/news/2026/12-07-nvidia-der-ausstehende-quartalsbericht-belastet-die-aktie-40338625-19-26588146",
-        "published": "Mon, 07 Dec 2026 15:44:22 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Amazon mit Milliardenmarkt, Commerzbank abgestuft, Cyberchance für Accenture",
-        "link": "https://www.onvista.de/news/2026/12-07-amazon-mit-milliardenmarkt-commerzbank-abgestuft-cyberchance-fuer-accenture-40338625-19-26588041",
-        "published": "Mon, 07 Dec 2026 12:58:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax startet mit einer Kurslücke in die neue Handelswoche",
-        "link": "https://www.onvista.de/news/2026/12-07-dax-startet-mit-einer-kursluecke-in-die-neue-handelswoche-41123281-19-26587931",
-        "published": "Mon, 07 Dec 2026 10:49:33 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax gibt nach Erholung nach – Mercedes und Stabilus im Plus",
-        "link": "https://www.onvista.de/news/2026/12-07-dax-gibt-nach-erholung-nach-mercedes-und-stabilus-im-plus-0-19-26587910",
-        "published": "Mon, 07 Dec 2026 09:55:48 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax dürfte im Minus starten – Skepsis bei KI belastet Asien",
-        "link": "https://www.onvista.de/news/2026/12-07-dax-duerfte-im-minus-starten-skepsis-bei-ki-belastet-asien-41121301-19-26587791",
-        "published": "Mon, 07 Dec 2026 08:03:49 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Bis zu 540 € Förderung: Kostenloses Altersvorsorgedepot mit ausgewählten ETFs von BlackRock, DWS & Vanguard nutzen!",
-        "link": "https://app.adjust.com/1zfg6154?campaign=DE_AFF_ONVISTA_AVD&adgroup=Affiliate&deeplink=traderepublic%3A%2F%2F&fallback=https%3A%2F%2Ftraderepublic.com%2Fde-de%2Faltersvorsorgedepot%3Futm_campaign%3DDE_AFF_ONVISTA_AVD%26utm_source%3DONVISTA%26utm_medium%3DINFL%26utm_content%3DAffiliate",
-        "published": "Mon, 07 Dec 2026 07:07:30 +0100"
       }
     ],
     "Börse Frankfurt – News": [
       {
         "source": "Börse Frankfurt – News",
+        "title": "ETFs: Käufe von Aktien-ETFs, Abverkauf von Krypto-ETNs",
+        "link": "https://www.boerse-frankfurt.de/nachrichten/etfs-kaeufe-von-aktien-etfs-abverkauf-von-krypto-etns",
+        "published": "Tue, 08 Dec 2026 12:34:15 GMT"
+      },
+      {
+        "source": "Börse Frankfurt – News",
         "title": "22 neue ETFs und ETNs auf Deutsche Börse Xetra",
-        "link": "https://www.boerse-frankfurt.de/nachrichten/24-neue-etfs-und-etns-auf-deutsche-boerse-xetra",
+        "link": "https://www.boerse-frankfurt.de/nachrichten/22-neue-etfs-und-etns-auf-deutsche-boerse-xetra",
         "published": "Tue, 08 Dec 2026 08:13:39 GMT"
       },
       {
@@ -451,26 +457,26 @@
         "title": "ETFs: Zweifel an Aktien abgehakt",
         "link": "https://www.boerse-frankfurt.de/nachrichten/etfs-zweifel-an-aktien-abgehakt",
         "published": "Tue, 01 Dec 2026 17:09:00 GMT"
-      },
-      {
-        "source": "Börse Frankfurt – News",
-        "title": "Elf neue ETFs und ETNs auf Deutsche Börse Xetra",
-        "link": "https://www.boerse-frankfurt.de/nachrichten/elf-neue-etfs-und-etns-auf-deutsche-boerse-xetra",
-        "published": "Tue, 01 Dec 2026 13:25:11 GMT"
       }
     ],
     "tagesschau.de – Wirtschaft/Finanzen": [
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Nvidia-Affäre zieht weitere Kreise",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html",
-        "published": "Mon, 07 Dec 2026 14:34:19 +0100"
+        "title": "KI-Boom treibt Chinas Handelsüberschuss",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html",
+        "published": "Tue, 08 Dec 2026 14:06:03 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: DAX trotzt schwacher Industrieproduktion",
+        "title": "Marktbericht: DAX driftet erneut ins Minus",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-        "published": "Tue, 08 Dec 2026 10:54:15 +0100"
+        "published": "Tue, 08 Dec 2026 18:16:45 +0100"
+      },
+      {
+        "source": "tagesschau.de – Wirtschaft/Finanzen",
+        "title": "Nvidia-Affäre zieht weitere Kreise",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html",
+        "published": "Mon, 07 Dec 2026 14:34:19 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
@@ -585,12 +591,6 @@
         "title": "Nach Datenleak: Deutsche-Bank-Papiere weiter unter Druck",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-146.html",
         "published": "Wed, 18 Nov 2026 14:48:13 +0100"
-      },
-      {
-        "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Wie riskant ist Nvidias Kurssturz für ETF-Sparer?",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/nvidia-kurssturz-etf-sparer-risiken-100.html",
-        "published": "Wed, 18 Nov 2026 11:17:57 +0100"
       }
     ]
   }
