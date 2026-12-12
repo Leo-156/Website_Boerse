@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-11T20:17:29.050199+00:00",
+  "updated_at": "2026-12-12T10:37:38.396433+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Wall Street: Wall Street legt nach Ausverkauf zu – Gamestop-Aktie verliert zweistellig",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-legt-nach-ausverkauf-zu-gamestop-aktie-faellt/100277033.html",
+        "title": "Immobilien: Leidenschaft trifft Kalkül – so wird der Traum vom eigenen Weingut wahr",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-so-erzielen-sie-zehn-prozent-rendite-mit-dem-eigenen-weingut/100272529.html",
+        "published": "Sat, 12 Dec 2026 10:00:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Wall Street: Wall Street schließt uneinheitlich – Gamestop-Aktie verliert zweistellig",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-gamestop-aktie-faellt/100277033.html",
         "published": "Fri, 11 Dec 2026 19:24:50 GMT"
       },
       {
@@ -115,122 +121,86 @@
         "title": "Aktien: Wie Rheinmetall 2026 zum Schlusslicht im Dax wurde",
         "link": "https://www.handelsblatt.com/finanzen/rheinmetall-was-die-schlechte-entwicklung-der-dax-aktie-fuer-anleger-bedeutet/100276112.html",
         "published": "Fri, 11 Dec 2026 10:43:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: KI-Agent vs. Vermögensverwaltung – wer macht Sie reicher?",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-ki-agent-vs.-vermoegensverwaltung-wer-macht-sie-reicher/100272647.html",
-        "published": "Fri, 11 Dec 2026 08:33:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 11",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
-        "published": "Thu, 10 Dec 2026 23:04:47 GMT"
+        "title": "China Details Fentanyl-Linked Crackdown Before Xi’s US Visit",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
+        "published": "Sat, 12 Dec 2026 07:40:31 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says",
-        "published": "Fri, 11 Dec 2026 19:06:58 GMT"
+        "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+        "published": "Sat, 12 Dec 2026 09:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Fed’s Waller Says He Read Trump’s Email, Deleted It",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it",
-        "published": "Fri, 11 Dec 2026 19:35:49 GMT"
+        "title": "Serbia Defense Factory Blast Hurts Hundreds, Forces Evacuations",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+        "published": "Sat, 12 Dec 2026 07:04:45 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Jim Chanos Says He’s Short ‘A Lot of’ Private Equity Companies",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/jim-chanos-says-he-s-short-a-lot-of-private-equity-companies",
-        "published": "Fri, 11 Dec 2026 19:25:34 GMT"
+        "title": "Egypt Wraps Up IMF Program and Unlocks $2.3 Billion in Financing",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing",
+        "published": "Sat, 12 Dec 2026 07:48:29 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Nissan to Invest $1.4 Billion in US Plants",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video",
-        "published": "Fri, 11 Dec 2026 19:25:04 GMT"
+        "title": "China Orders State Firms to Back Property, Push Reforms",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
+        "published": "Sat, 12 Dec 2026 03:33:19 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Nasdaq 100 Leads Gains as Oil Tumble Lifts Bonds: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-        "published": "Thu, 10 Dec 2026 22:22:23 GMT"
+        "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
+        "published": "Sat, 12 Dec 2026 00:48:35 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Le Pen Drops Premier Ouster Threat, Eases French Budget Path",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-counts-on-le-pen-not-ousting-him-over-budget-move",
-        "published": "Fri, 11 Dec 2026 15:51:31 GMT"
+        "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
+        "published": "Sat, 12 Dec 2026 00:12:49 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Revlon Wraps Up $1.5 Billion Loan at One of Year’s Highest Rates",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/revlon-wraps-up-1-5-billion-loan-at-one-of-year-s-highest-rates",
-        "published": "Fri, 11 Dec 2026 18:49:06 GMT"
+        "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
+        "published": "Fri, 11 Dec 2026 23:36:40 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Executive Dialogue: Financing China’s Transition",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video",
-        "published": "Fri, 11 Dec 2026 18:20:47 GMT"
+        "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
+        "published": "Fri, 11 Dec 2026 21:58:25 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
-        "published": "Fri, 11 Dec 2026 09:11:18 GMT"
+        "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
+        "published": "Fri, 11 Dec 2026 22:24:33 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Yen Hovers Near Levels Strategists Flag for Intervention Risks",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-hovers-near-levels-strategists-flag-for-intervention-risks",
-        "published": "Fri, 11 Dec 2026 18:33:02 GMT"
+        "title": "Inside Nike’s Basketball Strategy With Karie Conner",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video",
+        "published": "Fri, 11 Dec 2026 22:12:24 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "AI Credit ‘Bust’ Is Coming Next Year, TD’s Mikkelsen Says",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/ai-credit-bust-is-coming-next-year-td-s-mikkelsen-says",
-        "published": "Fri, 11 Dec 2026 18:29:51 GMT"
+        "title": "Diameter, Redwood Among Quick Winners of Legoland Trade",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
+        "published": "Fri, 11 Dec 2026 20:57:33 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/algo-traders-amplify-bearish-mood-in-oil-market-as-trading-thins",
-        "published": "Fri, 11 Dec 2026 18:16:47 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Backs Latin America Tech Fund to Counter Chinese Influence",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence",
-        "published": "Fri, 11 Dec 2026 18:11:43 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Where to Eat in London When the Christmas Crowds Get Too Much",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-11/where-to-eat-in-london-this-christmas-video",
-        "published": "Fri, 11 Dec 2026 18:11:07 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-11/house-passes-long-delayed-farm-bill-keeping-e15-hopes-alive",
-        "published": "Fri, 11 Dec 2026 15:57:13 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Quantum Space CEO on the Next Space Race",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-11/quantum-space-ceo-on-the-next-space-race-video",
-        "published": "Fri, 11 Dec 2026 17:48:32 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Rebounds as Oil Plunge Sends Bond Yields, Dollar Lower",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
-        "published": "Thu, 10 Dec 2026 23:35:47 GMT"
+        "title": "Inside Trump’s White House as Covid-19 Took Hold",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video",
+        "published": "Fri, 11 Dec 2026 22:01:59 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -240,9 +210,39 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video",
-        "published": "Fri, 11 Dec 2026 17:23:57 GMT"
+        "title": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+        "published": "Thu, 10 Dec 2026 22:22:23 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video",
+        "published": "Fri, 11 Dec 2026 21:25:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
+        "published": "Fri, 11 Dec 2026 09:11:18 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
+        "published": "Fri, 11 Dec 2026 13:14:19 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Must-Read Coffee Table Books",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-11/must-read-coffee-table-books-video",
+        "published": "Fri, 11 Dec 2026 21:21:12 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Sahm: Fed Can't Wait for Inflation to Fix Itself",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video",
+        "published": "Fri, 11 Dec 2026 21:16:22 GMT"
       }
     ],
     "onvista – News": [
@@ -462,15 +462,21 @@
     "tagesschau.de – Wirtschaft/Finanzen": [
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html",
-        "published": "Fri, 11 Dec 2026 13:12:34 +0100"
+        "title": "Was der digitale Euro bringen soll",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+        "published": "Sat, 12 Dec 2026 07:48:12 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
         "title": "Marktbericht: Ist der KI-Boom zu Ende?",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
         "published": "Fri, 11 Dec 2026 18:12:44 +0100"
+      },
+      {
+        "source": "tagesschau.de – Wirtschaft/Finanzen",
+        "title": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html",
+        "published": "Fri, 11 Dec 2026 13:12:34 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
@@ -585,12 +591,6 @@
         "title": "Nvidia hält die Märkte in Atem",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-102.html",
         "published": "Tue, 24 Nov 2026 15:01:35 +0100"
-      },
-      {
-        "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: Dem DAX gelingt eine Erholung - vorerst",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/dax-erholung-wacklig-nach-kursrutsch-100.html",
-        "published": "Mon, 23 Nov 2026 12:49:55 +0100"
       }
     ]
   }
