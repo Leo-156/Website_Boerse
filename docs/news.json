@@ -1,251 +1,153 @@
 {
-  "updated_at": "2026-12-13T16:15:33.276108+00:00",
+  "updated_at": "2026-12-14T06:33:44.487321+00:00",
   "sources": {
-    "Handelsblatt – Finanzen": [
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Vorsorge: Cybervorfall bei Principal Financial sperrt Millionen US-Sparer von ihrer Rente aus",
-        "link": "https://www.handelsblatt.com/finanzen/vorsorge-cybervorfall-sperrt-millionen-us-sparer-von-ihrer-rente-aus/100277379.html",
-        "published": "Sun, 13 Dec 2026 14:23:08 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Märkte Insight: Warum die Anleihemärkte die höheren Leitzinsen honorieren",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-die-anleihemaerkte-die-hoeheren-leitzinsen-honorieren/100275104.html",
-        "published": "Sun, 13 Dec 2026 13:25:49 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Devisenmarkt: Anhaltende Dollar-Rally löst Sorgen unter Marktexperten aus",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisenmarkt-anhaltende-dollar-rally-loest-sorgen-unter-marktexperten-aus/100277003.html",
-        "published": "Sun, 13 Dec 2026 13:22:03 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Start-up: Die fragwürdige Trennung der Start-up-Investoren Brunner und Fritsch",
-        "link": "https://www.handelsblatt.com/finanzen/start-up-die-fragwuerdige-trennung-der-start-up-investoren-brunner-und-fritsch/100276479.html",
-        "published": "Sun, 13 Dec 2026 11:20:07 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Vermögen: So maximieren Eltern beim Altersvorsorgedepot ihre Auszahlungen",
-        "link": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/vermoegen-so-maximieren-eltern-beim-altersvorsorgedepot-ihre-auszahlungen/100270438.html",
-        "published": "Sun, 13 Dec 2026 10:21:54 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Inselkauf: Der Preis der Abgeschiedenheit: Warum Käufer von Privatinseln nicht nur auf den Preis achten sollten",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/privatinseln-warum-kaeufer-nicht-nur-auf-den-preis-achten-sollten/100276660.html",
-        "published": "Sun, 13 Dec 2026 09:35:23 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Gewerbeimmobilien: Warum eine moderne Gebäudesteuerung immer wichtiger wird",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/gewerbeimmobilien-warum-eine-moderne-gebaeudesteuerung-immer-wichtiger-wird/100275080.html",
-        "published": "Sat, 12 Dec 2026 13:55:11 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Immobilien: Investieren mit Genuss – so lohnt sich der Immobilienkauf eines Weinguts",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-so-erzielen-sie-zehn-prozent-rendite-mit-dem-eigenen-weingut/100272529.html",
-        "published": "Sat, 12 Dec 2026 10:00:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Wall Street: Wall Street schließt uneinheitlich – Gamestop-Aktie verliert zweistellig",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-gamestop-aktie-faellt/100277033.html",
-        "published": "Fri, 11 Dec 2026 19:24:50 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Cybersicherheit: Kunden kritisieren Fintech Kontist für Umgang mit Cyberangriff",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-kunden-kritisieren-fintech-kontist-fuer-umgang-mit-cyberangriff/100274433.html",
-        "published": "Fri, 11 Dec 2026 19:20:11 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dax aktuell: Dax schließt im Minus – Autowerte legen zu",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-autowerte-legen-zu/100277000.html",
-        "published": "Fri, 11 Dec 2026 17:33:32 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Neue Angst um den KI‑Boom – „Investoren verkaufen nahezu alles“",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html",
-        "published": "Fri, 11 Dec 2026 16:08:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Björn Dahler: „Makler sollten ihre Angebote teilen und stärker zusammenarbeiten“",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/bjoern-dahler-makler-sollten-ihre-angebote-teilen-und-staerker-zusammenarbeiten/100273216.html",
-        "published": "Fri, 11 Dec 2026 14:52:50 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Immobilien: Was hinter Vonovias harter Kehrtwende im Wohnungsbau steckt",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-hinter-vonovias-harter-kehrtwende-im-wohnungsbau-steckt/100276898.html",
-        "published": "Fri, 11 Dec 2026 13:06:54 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Zahlungsverkehr: So sieht die EU-Einigung zum digitalen Euro aus",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/zahlungsverkehr-so-sieht-die-eu-einigung-zum-digitalen-euro-aus/100276627.html",
-        "published": "Fri, 11 Dec 2026 12:17:12 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Wie Gutverdiener ihr Altersvorsorgedepot noch besser machen",
-        "link": "https://www.handelsblatt.com/finanzen/vorsorge/versicherung/geldanlage-so-koennen-sie-das-altersvorsorgedepot-sinnvoll-fuer-die-rente-nutzen/100256477.html",
-        "published": "Fri, 11 Dec 2026 11:45:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Vermögen: Statt Schenkung: Warum Sie Ihren Kindern die Immobilien verkaufen sollten",
-        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-diese-vorteile-kann-der-immobilienverkauf-an-die-kinder-bieten/100171196.html",
-        "published": "Fri, 11 Dec 2026 10:51:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Märkte: Starke Verluste an Asiens Börsen – Zinssorgen und Nvidia belasten Aktienmärkte",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/maerkte-zinssorgen-und-nvidia-belasten-boersen-in-asien/100276933.html",
-        "published": "Fri, 11 Dec 2026 10:50:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Kryptowährung: Bitcoin nach kurzer Erholung wieder im Minus",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-nach-kurzer-erholung-wieder-im-minus/100277052.html",
-        "published": "Fri, 11 Dec 2026 10:33:24 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "CoBa-Übernahme: Unicredit hält erstmals Mehrheit an Commerzbank",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/coba-uebernahme-unicredit-haelt-erstmals-mehrheit-an-commerzbank/100277048.html",
-        "published": "Fri, 11 Dec 2026 10:17:09 GMT"
-      }
-    ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Bookmarked: News Stories On Our Reading List",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-13/bookmarked-news-stories-on-our-reading-list-video",
-        "published": "Sun, 13 Dec 2026 16:00:11 GMT"
+        "title": "Stocks Start Busy Week With Cautious Gains, Oil Up: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+        "published": "Sun, 13 Dec 2026 22:06:20 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
-        "published": "Sun, 13 Dec 2026 16:00:00 GMT"
+        "title": "Hedge Funds’ Basis Trades Risk More Scrutiny Under FSB Proposals",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/hedge-funds-basis-trades-risk-more-scrutiny-under-fsb-proposals",
+        "published": "Mon, 14 Dec 2026 06:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video",
-        "published": "Sun, 13 Dec 2026 15:54:55 GMT"
+        "title": "Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-14/right-wing-protest-rocks-tel-aviv-video",
+        "published": "Mon, 14 Dec 2026 05:56:23 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Vance’s Globalism Remarks Set Tone for G20 Summit",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
-        "published": "Sun, 13 Dec 2026 15:40:17 GMT"
+        "title": "Sagar Defence Is Said to Plan $369 Million India IPO Next Week",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/sagar-defence-is-said-to-plan-369-million-india-ipo-next-week",
+        "published": "Mon, 14 Dec 2026 05:55:33 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
-        "published": "Sun, 13 Dec 2026 15:00:00 GMT"
+        "title": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+        "published": "Mon, 14 Dec 2026 05:54:44 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video",
-        "published": "Sun, 13 Dec 2026 14:05:23 GMT"
+        "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/taiwan-dollar-tests-decade-long-link-to-greenback-on-stock-rout",
+        "published": "Mon, 14 Dec 2026 05:44:36 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Israel’s New Government Faces Netanyahu Protests",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video",
-        "published": "Sun, 13 Dec 2026 13:34:01 GMT"
+        "title": "Aftermath of Deadly Blast At Explosives Maker in Serbia",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-14/aftermath-of-deadly-blast-at-explosives-maker-in-serbia-video",
+        "published": "Mon, 14 Dec 2026 05:22:24 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video",
-        "published": "Sun, 13 Dec 2026 13:23:25 GMT"
+        "title": "Japan Sales Tax Cut Plan Approved by Parliament, Aiding Takaichi",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
+        "published": "Mon, 14 Dec 2026 05:16:28 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "San Francisco Rents Surge 22% Amid AI Boom",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
-        "published": "Sun, 13 Dec 2026 13:22:03 GMT"
+        "title": "Latest Oil Market News and Analysis for Dec. 14",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
+        "published": "Sun, 13 Dec 2026 23:02:04 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "G20 Summit Faces Low Expectations for Progress",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-13/g20-summit-faces-low-expectations-for-progress-video",
-        "published": "Sun, 13 Dec 2026 13:06:38 GMT"
+        "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/bp-investors-set-out-wish-lists-before-oil-major-strategy-day",
+        "published": "Mon, 14 Dec 2026 05:05:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
-        "published": "Sun, 13 Dec 2026 13:00:00 GMT"
+        "title": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
+        "published": "Mon, 14 Dec 2026 05:03:38 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
-        "published": "Sun, 13 Dec 2026 12:15:00 GMT"
+        "title": "Turf Wars and Price Cuts: Euronext and Euroclear Tussle Over Settlement",
+        "link": "https://www.bloomberg.com/news/features/2026-12-14/turf-wars-and-price-cuts-euronext-and-euroclear-tussle-over-settlement",
+        "published": "Mon, 14 Dec 2026 05:00:19 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
-        "published": "Sun, 13 Dec 2026 09:38:39 GMT"
+        "title": "Xi Arrives in Florida for G20 Amid US-China Chip Tensions",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-china-show-12-14-2026-video",
+        "published": "Mon, 14 Dec 2026 04:55:58 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
-        "published": "Sun, 13 Dec 2026 08:00:00 GMT"
+        "title": "Asian Stocks Rise on Tech Rebound",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video",
+        "published": "Mon, 14 Dec 2026 04:34:14 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
-        "published": "Sun, 13 Dec 2026 05:46:45 GMT"
+        "title": "Amundi, William Blair Bet on More Gains in Africa’s Local Debt Markets",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/amundi-william-blair-bet-on-more-gains-in-africa-s-local-debt-markets",
+        "published": "Mon, 14 Dec 2026 04:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
-        "published": "Sun, 13 Dec 2026 02:46:00 GMT"
+        "title": "Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies",
+        "published": "Mon, 14 Dec 2026 03:13:40 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
-        "published": "Sun, 13 Dec 2026 02:00:00 GMT"
+        "title": "Carlsberg India Sets IPO Price Range to Raise Up to $397 Million",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
+        "published": "Mon, 14 Dec 2026 03:56:37 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
-        "published": "Sun, 13 Dec 2026 01:30:07 GMT"
+        "title": "Developer Vista Land Downgraded as It Seeks to Avert Default",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-13/billionaire-villar-s-vista-land-downgraded-as-debt-stress-rises",
+        "published": "Sun, 13 Dec 2026 23:00:44 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
-        "published": "Sun, 13 Dec 2026 00:00:00 GMT"
+        "title": "Aluminum Falls for Fourth Day as Supply Outlook Tempers Squeeze",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/aluminum-falls-for-fourth-day-as-supply-outlook-tempers-squeeze",
+        "published": "Mon, 14 Dec 2026 03:27:12 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
-        "published": "Sat, 12 Dec 2026 20:45:47 GMT"
+        "title": "Xi Arrives G20 in Miami Amid Low Expectations",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video",
+        "published": "Mon, 14 Dec 2026 03:12:04 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Was bringt 2027? Der große charttechnische Jahresausblick: Entdecken Sie die wichtigsten Märkte und Anlageklassen.",
+        "link": "https://hsbc-zertifikate.de/home/Landingpages/jahresausblick_2027.html?utm_source=iobooking&utm_medium=display&utm_campaign=Jahresausblick&utm_term=web-app&utm_content=Premium-Box",
+        "published": "Mon, 14 Dec 2026 07:09:16 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Geschäfts- und Quartalsberichte heute, 14.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-14-finanzberichte-heute-14-12-2026-41121301-19-26591557",
+        "published": "Mon, 14 Dec 2026 06:10:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  14.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-14-dividendenalarm-heute-14-12-2026-41121301-19-26591546",
+        "published": "Mon, 14 Dec 2026 06:00:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Für Geduldige dürften sich Kaufchancen ergeben",
+        "link": "https://www.onvista.de/news/2026/12-13-fuer-geduldige-duerften-sich-kaufchancen-ergeben-40338625-19-26591473",
+        "published": "Sun, 13 Dec 2026 20:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Leitindex grenzt Verluste ein – Wochenbilanz klar negativ",
@@ -371,30 +273,6 @@
         "title": "ASMLs China-Sorgen und Broadcoms KI-Zahlen",
         "link": "https://www.onvista.de/news/2026/12-09-asmls-china-sorgen-und-broadcoms-ki-zahlen-40338625-19-26589379",
         "published": "Wed, 09 Dec 2026 12:57:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "26.000 Punkte bleiben im Dax das zentrale Kursziel",
-        "link": "https://www.onvista.de/news/2026/12-09-26-000-punkte-bleiben-im-dax-das-zentrale-kursziel-41123281-19-26589306",
-        "published": "Wed, 09 Dec 2026 11:09:40 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax mit Gewinnen – Tui steigt nach Zahlen zweistellig",
-        "link": "https://www.onvista.de/news/2026/12-09-dax-mit-gewinnen-tui-steigt-nach-zahlen-zweistellig-41121301-19-26589241",
-        "published": "Wed, 09 Dec 2026 10:01:44 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Altersvorsorgedepot",
-        "link": "https://www.onvista.de/anlagethemen/altersvorsorgedepot-26534199",
-        "published": "Wed, 09 Dec 2026 09:24:11 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "US-Zinsentscheid am Abend: Dax steigt vor Xetra-Eröffnung",
-        "link": "https://www.onvista.de/news/2026/12-09-us-zinsentscheid-am-abend-dax-steigt-vor-xetra-eroeffnung-41121301-19-26589130",
-        "published": "Wed, 09 Dec 2026 07:50:01 +0100"
       }
     ],
     "Börse Frankfurt – News": [
@@ -468,9 +346,9 @@
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: Ist der KI-Boom zu Ende?",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
-        "published": "Fri, 11 Dec 2026 18:12:44 +0100"
+        "title": "Marktbericht: Anleger lassen zum Wochenstart Vorsicht walten",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+        "published": "Mon, 14 Dec 2026 07:27:18 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
