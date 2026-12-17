@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T19:09:23.094930+00:00",
+  "updated_at": "2026-12-17T22:45:47.469666+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "US-Börsen: US-Börsen im Plus – Nvidia-Aktie legt deutlich zu",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-plus-nvidia-aktie-legt-deutlich-zu/100278631.html",
-        "published": "Thu, 17 Dec 2026 18:56:00 GMT"
+        "title": "US-Börsen: Kursrally an der Wall Street – Nasdaq schließt mehr als vier Prozent im Plus",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-deutlich-im-plus/100278631.html",
+        "published": "Thu, 17 Dec 2026 21:14:23 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -126,19 +126,49 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+        "published": "Thu, 17 Dec 2026 22:19:55 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "New York or Nowhere Co-Founder on Growth Strategy",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/new-york-or-nowhere-co-founder-on-growth-strategy-video",
+        "published": "Thu, 17 Dec 2026 22:11:03 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/aussie-gains-on-jobs-surprise-risk-on-tone-as-stocks-advance",
+        "published": "Thu, 17 Dec 2026 22:10:54 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Moody’s Cuts Colombia Outlook to Negative as Fiscal Woes Mount",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/moody-s-cuts-colombia-outlook-to-negative-as-fiscal-woes-mount",
+        "published": "Thu, 17 Dec 2026 22:01:56 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Latest Oil Market News and Analysis for Dec. 17",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
+        "published": "Wed, 16 Dec 2026 23:01:30 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Oil Pipeline Companies Push to Overhaul Contracting Rules",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
+        "published": "Wed, 16 Dec 2026 23:36:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Gold Advances as Dollar Retreats and Risk Appetite Returns",
         "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
         "published": "Wed, 16 Dec 2026 23:54:50 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley’s Caron",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-17/momentum-trade-is-over-be-tactical-on-equities-caron-video",
-        "published": "Thu, 17 Dec 2026 18:45:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap",
+        "title": "Stocks Notch Best Day Since Huang’s Reinstatement: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
         "published": "Wed, 16 Dec 2026 22:13:27 GMT"
       },
@@ -150,99 +180,69 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
-        "published": "Thu, 17 Dec 2026 16:42:49 GMT"
+        "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
+        "published": "Thu, 17 Dec 2026 21:29:10 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-central-bank-halves-2027-growth-forecast-as-rates-bite",
-        "published": "Thu, 17 Dec 2026 11:48:22 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Oil Pipeline Firms Push to Overhaul Contracting Rules",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
-        "published": "Wed, 16 Dec 2026 23:36:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Ukraine Central Bank Faces Growing Exodus As Governor Quits",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
-        "published": "Thu, 17 Dec 2026 13:00:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Sentinel Nuclear Missile Program Delayed by Five Years",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years",
-        "published": "Wed, 16 Dec 2026 20:23:27 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "World Imported Record Crude Last Month as Gulf Oil Gushed",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/world-imported-record-crude-last-month-as-gulf-oil-gushed",
-        "published": "Thu, 17 Dec 2026 16:22:12 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "La sequía provocada por El Niño agrava la escasez de gas natural en Colombia",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video",
-        "published": "Thu, 17 Dec 2026 16:42:27 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Looming $7.6 Trillion Options ‘Witching’ Is Largest in History",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
-        "published": "Thu, 17 Dec 2026 16:40:58 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 17",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
-        "published": "Wed, 16 Dec 2026 23:01:30 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high",
-        "published": "Thu, 17 Dec 2026 15:40:31 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB’s Books",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
-        "published": "Thu, 17 Dec 2026 15:25:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Bailey Says BOE 'Can't Rule Out' Rate Hikes in Future",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-17/bailey-says-boe-can-t-rule-out-rate-hikes-in-future-video",
-        "published": "Thu, 17 Dec 2026 15:23:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
+        "title": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
         "link": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
         "published": "Thu, 17 Dec 2026 05:53:45 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Struggling Wittenberg University Gets Bond Lifeline With Strings Attached",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached",
-        "published": "Thu, 17 Dec 2026 14:30:00 GMT"
+        "title": "ETFs Just Had Their Biggest Year Ever",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
+        "published": "Thu, 17 Dec 2026 20:48:01 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
-        "published": "Thu, 17 Dec 2026 14:18:24 GMT"
+        "title": "Yardeni Sees Bull Market Continuing Into 2027",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video",
+        "published": "Thu, 17 Dec 2026 20:47:40 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Bolivia Passes Investment Bill to Move Away From State-Led Model",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/bolivia-passes-investment-bill-to-move-away-from-state-led-model",
-        "published": "Thu, 17 Dec 2026 14:11:07 GMT"
+        "title": "Epstein Veto, Lutnick Hearing Show Rifts Between Trump, GOP",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
+        "published": "Thu, 17 Dec 2026 20:42:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Senators Probe ‘Favored’ SpaceX Treatment in Broadband Program",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program",
+        "published": "Thu, 17 Dec 2026 20:40:34 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
+        "published": "Thu, 17 Dec 2026 13:13:48 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Citi Hires RBC’s Rosenbaum to Run Industrials Investment Banking",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/citi-hires-rbc-s-rosenbaum-to-run-industrials-investment-banking",
+        "published": "Thu, 17 Dec 2026 20:02:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "BlackRock (BLK) Hawks POWR Coffee Beans, SOXX Potato Chips in New York Pop-Up",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/blackrock-blk-hawks-powr-coffee-beans-soxx-potato-chips-in-new-york-pop-up",
+        "published": "Thu, 17 Dec 2026 19:57:09 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "A Classic Victim of the “Big K”",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/a-classic-victim-of-the-big-k",
+        "published": "Thu, 17 Dec 2026 19:43:25 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB Books",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
+        "published": "Thu, 17 Dec 2026 15:25:00 GMT"
       }
     ],
     "onvista – News": [
