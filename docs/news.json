@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-17T01:01:57.154673+00:00",
+  "updated_at": "2026-12-17T07:11:16.364454+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Nikkei, Topix, CSI 300: Chipwerte treiben Nikkei an – Tankerangriffe verteuern Öl",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-chipwerte-treiben-nikkei-an-tankerangriffe-verteuern-oel/100278480.html",
+        "published": "Thu, 17 Dec 2026 04:47:46 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Vonovia – zweiter Korruptionsprozess beginnt",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-vonovia-zweiter-korruptionsprozess-beginnt/100277917.html",
+        "published": "Thu, 17 Dec 2026 03:11:20 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "EZB: Lagardes letzte Zinserhöhung? Worauf es beim Zinsentscheid ankommt",
+        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-hebt-christine-lagarde-die-zinsen-vor-ihrem-abschied-weiter-an/100274425.html",
+        "published": "Thu, 17 Dec 2026 03:04:01 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "EZB: Spanier Hernández de Cos wird neuer EZB-Präsident",
@@ -10,7 +28,7 @@
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Staatsfonds-Managerin: Was würden Sie Anlegerinnen und Anlegern nun raten, Frau Mikus?",
+        "title": "Geldanlage: „Die jüngste Finanzmarktkrise hat mich viel gelehrt“: Was die Staatsfonds-Managerin Anlegern nun rät",
         "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wann-platzt-die-ki-blase-frau-mikus/100274515.html",
         "published": "Wed, 16 Dec 2026 18:06:01 GMT"
       },
@@ -103,56 +121,92 @@
         "title": "Versicherung: Naturkatastrophen verursachen 90 Milliarden Dollar Schaden",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-naturkatastrophen-verursachen-90-milliarden-dollar-schaden/100277952.html",
         "published": "Wed, 16 Dec 2026 09:02:05 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Passives Einkommen mit Anleihen: Mit diesen ETFs bekommen Sie acht Mal im Jahr Zinsen",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/etfs-wie-sie-mit-firmenanleihen-ein-zusatzeinkommen-erzielen/100229874.html",
-        "published": "Wed, 16 Dec 2026 08:59:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Altersvorsorge: Wie sich der Riester-Nachfolger für Gutverdiener lohnen kann",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/rente-so-lohnt-sich-das-altersvorsorgedepot-auch-fuer-gutverdiener/100222434.html",
-        "published": "Wed, 16 Dec 2026 07:53:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Fonds: EQT bietet Anlegern neuen Zugang zu europäischen Wachstumsfirmen",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/fonds-eqt-bietet-anlegern-neuen-zugang-zu-europaeischen-wachstumsfirmen/100278067.html",
-        "published": "Wed, 16 Dec 2026 06:30:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Australia Unemployment Unexpectedly Falls Despite Rate Hikes",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/australian-unemployment-unexpectedly-falls-even-after-rate-hikes",
-        "published": "Thu, 17 Dec 2026 00:31:51 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Steadies After Falling on Strong Dollar and Rate-Hike Bets",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
-        "published": "Wed, 16 Dec 2026 23:54:50 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nidec Rises on Profit Outlook Despite Lack of Auditor Sign-Off",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
-        "published": "Thu, 17 Dec 2026 00:26:30 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Asian Stocks Rise as AI Optimism Builds, Oil Gains: Markets Wrap",
+        "title": "Stocks Rally on Wave of AI Deals, Bonds Slide: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
         "published": "Wed, 16 Dec 2026 22:13:27 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Global Funds Favor Japan Stocks as 2027 Playbooks Move Beyond AI",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/global-funds-favor-japan-stocks-as-2027-playbooks-move-beyond-ai",
-        "published": "Thu, 17 Dec 2026 00:07:42 GMT"
+        "title": "Indian Banks Face Worst Cash Crunch in 21 Months on Tax Outflows",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/indian-banks-face-worst-cash-crunch-in-21-months-on-tax-outflows",
+        "published": "Thu, 17 Dec 2026 06:58:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
+        "link": "https://www.bloomberg.com/news/live-blog/2026-12-17/ftse-100-live-updates-boe-rate-decision-pound-bonds-bailey-burnham-speech-ai-stocks-ecb-what-s-moving-uk-markets-right-now-markets-today",
+        "published": "Thu, 17 Dec 2026 06:53:22 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/southeast-asia-stocks-set-for-bear-market-on-chip-curbs-dollar",
+        "published": "Thu, 17 Dec 2026 01:08:40 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "What to Expect From Today's Knife-Edge BOE Decision",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/what-to-expect-from-today-s-knife-edge-boe-decision-video",
+        "published": "Thu, 17 Dec 2026 06:31:26 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "European Pharma Stock Rally Faces a Patent-Cliff Reality Check",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/european-pharma-stock-patent-cliff-reality-check",
+        "published": "Thu, 17 Dec 2026 06:30:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "ECB Expected to Hike for Third Time This Year",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video",
+        "published": "Thu, 17 Dec 2026 06:29:10 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Canada's Banks Have Their Eyes on Europe",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/canada-s-banks-have-their-eyes-on-europe",
+        "published": "Thu, 17 Dec 2026 06:13:35 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/hedge-funds-boost-yen-shorts-as-intervention-risks-mount",
+        "published": "Thu, 17 Dec 2026 02:14:07 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Lutnick Strikes Combative Tone Ahead of Chips Hearing",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/the-china-show-12-17-2026-video",
+        "published": "Thu, 17 Dec 2026 06:08:11 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
+        "published": "Thu, 17 Dec 2026 05:53:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "India Tech Stocks’ Lead Over Asian Peers Faces Accenture Earnings Test",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test",
+        "published": "Thu, 17 Dec 2026 01:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Rises as Rally in Tech Stocks Tempers Fed Rate-Hike Bets",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
+        "published": "Wed, 16 Dec 2026 23:54:50 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Iran Broadens Tanker Attacks But Oil Flows Holding",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
+        "published": "Thu, 17 Dec 2026 05:16:01 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -162,90 +216,54 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Pipeline Firms Push Congress to Overhaul US Transport Rules",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
-        "published": "Wed, 16 Dec 2026 23:36:41 GMT"
+        "title": "Former NATO Chief on War, Putin and Trump",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video",
+        "published": "Thu, 17 Dec 2026 05:02:02 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Chinese Bonds Set to Smash Records After Yields Dip Below 1.5%",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed",
-        "published": "Wed, 16 Dec 2026 23:00:00 GMT"
+        "title": "Tourists Chasing Santa and Northern Lights Push One City to Its Limit",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/tourists-chasing-santa-and-northern-lights-push-one-city-to-its-limit",
+        "published": "Thu, 17 Dec 2026 05:00:12 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty",
-        "published": "Wed, 16 Dec 2026 23:00:00 GMT"
+        "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/south-african-stocks-rebound-hinges-on-precious-metals-recovery",
+        "published": "Thu, 17 Dec 2026 05:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Texas Pipeline Raises $300 Million in Private Debt for Expansion",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/texas-pipeline-raises-300-million-in-private-debt-for-expansion",
-        "published": "Wed, 16 Dec 2026 22:46:09 GMT"
+        "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
+        "published": "Thu, 17 Dec 2026 04:25:18 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Marriott Vacations Worldwide CEO on 2027 Outlook",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-16/marriott-vacations-worldwide-ceo-on-2027-outlook-video",
-        "published": "Wed, 16 Dec 2026 22:46:09 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "27 Best Places in the World to Visit in 2027",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-16/27-best-places-in-the-world-to-visit-in-2027-video",
-        "published": "Wed, 16 Dec 2026 22:16:43 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Sentinel Nuclear Missile Program Delayed by Five Years",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years",
-        "published": "Wed, 16 Dec 2026 20:23:27 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
-        "published": "Wed, 16 Dec 2026 17:00:12 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Retreats as Dollar Extends Rally and US Rate Concerns Mount",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
-        "published": "Tue, 15 Dec 2026 23:44:58 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Snap Two Days of Declines on AI Optimism: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-        "published": "Tue, 15 Dec 2026 22:06:31 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Micron Surges 8% on $8.5 Billion Apple Partnership as Chip Stocks Rally | Closing Bell",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video",
-        "published": "Wed, 16 Dec 2026 21:24:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Soar as Improved AI Sentiment Boosts Tech Shares",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
-        "published": "Wed, 16 Dec 2026 12:57:58 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low",
-        "published": "Wed, 16 Dec 2026 04:35:33 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "How the AI Trade Became the ANT Trade",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/how-the-ai-trade-became-the-ant-trade",
-        "published": "Wed, 16 Dec 2026 21:13:28 GMT"
+        "title": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/pboc-fixes-yuan-stronger-than-estimates-first-time-since-march",
+        "published": "Thu, 17 Dec 2026 02:04:44 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Dax vor deutlicher Erholung - 25.000 Punkte im Blick",
+        "link": "https://www.onvista.de/news/2026/12-17-dax-vor-deutlicher-erholung-25-000-punkte-im-blick-41121301-19-26593512",
+        "published": "Thu, 17 Dec 2026 08:09:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Geschäfts- und Quartalsberichte heute, 17.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-17-finanzberichte-heute-17-12-2026-41121301-19-26593482",
+        "published": "Thu, 17 Dec 2026 06:10:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  17.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-17-dividendenalarm-heute-17-12-2026-41121301-19-26593470",
+        "published": "Thu, 17 Dec 2026 06:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Dax sinkt trotz KI-Erholung - Rheinmetall am Indexende",
@@ -377,24 +395,6 @@
         "title": "Traders Place Depot 2026: Kostenlose Sparpläne und viele Handelsplätze",
         "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-traders-place-26352429",
         "published": "Wed, 16 Dec 2026 09:44:48 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Consorsbank Depot 2026: Mehr als 1.700 ETF-Sparpläne ohne Ausführungskosten",
-        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-consorsbank-26283740",
-        "published": "Wed, 16 Dec 2026 09:44:47 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "ING Depot 2026: Breites Handelsangebot und starke App",
-        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-ing-26364378",
-        "published": "Wed, 16 Dec 2026 09:44:47 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Maxblue Depot 2026: Viele Handelsplätze, breite Produktauswahl",
-        "link": "https://www.onvista.de/ratgeber/wertpapierdepot-ratgeber/broker-maxblue-26379228",
-        "published": "Wed, 16 Dec 2026 09:44:47 +0100"
       }
     ],
     "Börse Frankfurt – News": [
@@ -468,9 +468,9 @@
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-        "published": "Wed, 16 Dec 2026 18:15:11 +0100"
+        "title": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+        "published": "Thu, 17 Dec 2026 07:47:59 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
