@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-18T14:07:11.632241+00:00",
+  "updated_at": "2026-12-18T18:50:07.908325+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "US-Börsen: Wall Street notiert im Plus – Micron-Aktie verliert zweistellig",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-plus-micron-aktie-verliert-zweistellig/100278991.html",
+        "published": "Fri, 18 Dec 2026 17:24:35 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Dax aktuell: Dax schließt im Plus – MTU-Aktie sackt ab",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-mtu-aktie-sackt-ab/100278870.html",
+        "published": "Fri, 18 Dec 2026 16:56:02 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldpolitik: Russische Zentralbank lässt Leitzins unverändert – Höhere Zinsen wegen Drohnenangriffen möglich",
+        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-russische-zentralbank-laesst-leitzins-unveraendert/100279013.html",
+        "published": "Fri, 18 Dec 2026 15:37:48 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich",
+        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-wann-das-altersvorsorgedepot-steuerlich-besser-ist-als-ein-depot/100268247.html",
+        "published": "Fri, 18 Dec 2026 14:02:00 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Vermögen: Risiko Pflegeheim – wann Sie für Ihre Eltern zahlen müssen",
@@ -22,19 +46,13 @@
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Dax aktuell: Dax notiert im Plus – Micron-Rutsch belastet deutsche Chipwerte nicht",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-oeffnet-unveraendert-bei-ueber-25.000-punkten/100278870.html",
-        "published": "Fri, 18 Dec 2026 12:54:10 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
         "title": "Inditex-Gründer: Zara-Milliardärsfamilie kauft eine der prominentesten Geschäftsimmobilien Frankfurts",
         "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-zara-milliardaersfamilie-taetigt-grosstransaktion-in-frankfurt/100278956.html",
         "published": "Fri, 18 Dec 2026 12:47:30 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Immobilien: Die EZB erhöht die Zinsen – aber für Hauskäufer ergeben sich attraktive Gelegenheiten",
+        "title": "Immobilien: Käufermarkt in Sicht: Das bedeutet die EZB-Zinserhöhung für die Bauzinsen",
         "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-fuer-hauskaeufer-ergeben-sich-gelegenheiten/100277615.html",
         "published": "Fri, 18 Dec 2026 12:31:14 GMT"
       },
@@ -103,80 +121,104 @@
         "title": "Immobilien: Was sich für Käufer, Eigentümer und Mieter 2027 ändert",
         "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-sich-fuer-kaeufer-eigentuemer-und-mieter-2027-aendert/100270967.html",
         "published": "Fri, 18 Dec 2026 03:01:52 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Märkte im Blick: Steht der große Jahresverlierer 2027 vor einem Comeback?",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/gold-steht-der-grosse-jahresverlierer-2027-vor-einem-comeback-01/100277909.html",
-        "published": "Fri, 18 Dec 2026 12:18:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Menschen des Jahres: „Machtspiele sind ihr ein Gräuel“ – Dennoch ist Bettina Orlopp die Kämpferin des Jahres",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
-        "published": "Fri, 18 Dec 2026 03:00:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "US-Börsen: Kursrally an der Wall Street – Nasdaq schließt mehr als vier Prozent im Plus",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-deutlich-im-plus/100278631.html",
-        "published": "Thu, 17 Dec 2026 21:14:23 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Canada Retail Sales Cool as Autos Fall, Gas Prices Ease",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
-        "published": "Fri, 18 Dec 2026 13:30:02 GMT"
+        "title": "Something Weird Is Going On in Money Markets",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/something-weird-is-going-on-in-money-markets",
+        "published": "Fri, 18 Dec 2026 18:40:17 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 18",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
-        "published": "Thu, 17 Dec 2026 23:01:58 GMT"
+        "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/abu-dhabi-royal-s-firm-eyes-untapped-potential-in-venezuela-gold-mines",
+        "published": "Fri, 18 Dec 2026 18:20:23 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+        "title": "Where Real Estate Investors See Opportunity",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/where-real-estate-investors-see-opportunity-video",
+        "published": "Fri, 18 Dec 2026 18:12:05 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Why BC Partners Walked Away from Liv Golf Deal",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/why-bc-partners-walked-away-from-liv-golf-deal-video",
+        "published": "Fri, 18 Dec 2026 17:39:27 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Prediction Market Plan Stirs Alarm in Derivatives Industry",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
+        "published": "Fri, 18 Dec 2026 17:00:21 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks Rise With S&P 500 on Broadest Rally of 2026: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
         "published": "Thu, 17 Dec 2026 22:19:55 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video",
-        "published": "Fri, 18 Dec 2026 13:40:29 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Treasuries Trail Cash in Worst Stretch in More Than Four Decades",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/treasuries-trail-cash-in-worst-stretch-in-more-than-four-decades",
-        "published": "Fri, 18 Dec 2026 13:30:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-discovers-haven-status-of-once-riskiest-stocks",
-        "published": "Fri, 18 Dec 2026 13:29:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth",
-        "published": "Fri, 18 Dec 2026 13:26:16 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
+        "title": "Tech Drives Broad Rally in US Stocks as Rebound Powers Ahead",
         "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
         "published": "Fri, 18 Dec 2026 13:04:10 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
-        "published": "Fri, 18 Dec 2026 13:03:08 GMT"
+        "title": "Venezuela estrena su primer fondo de capital de riesgo tecnológico",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-estrena-su-primer-fondo-de-capital-de-riesgo-tecnologico-mxtaaz97",
+        "published": "Fri, 18 Dec 2026 17:50:53 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
+        "published": "Fri, 18 Dec 2026 15:50:10 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Czechs Fear JPMorgan Upgrade Would Backfire and Sink Bonds",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
+        "published": "Fri, 18 Dec 2026 05:15:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Guggenheim to Cut New York Staff as Museum Expands in Abu Dhabi",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/guggenheim-to-cut-new-york-staff-as-museum-expands-in-abu-dhabi",
+        "published": "Fri, 18 Dec 2026 17:48:58 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Chapel Hill Plans to Admit Fewer Out-of-State Freshmen Next Year",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/chapel-hill-plans-to-admit-fewer-out-of-state-freshmen-video",
+        "published": "Fri, 18 Dec 2026 17:34:38 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "On Books: The Classic Western Finding A New Audience",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/on-books-the-classic-western-finding-a-new-audience-video",
+        "published": "Fri, 18 Dec 2026 17:30:31 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "How Burnham Should Handle Donald Trump",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/how-burnham-should-handle-donald-trump-video",
+        "published": "Fri, 18 Dec 2026 17:18:46 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals",
+        "published": "Fri, 18 Dec 2026 17:15:09 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Why Chicken Tikka Is The New Signature Dish Of Dallas",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/why-chicken-tikka-is-the-new-signature-dish-of-dallas-video",
+        "published": "Fri, 18 Dec 2026 17:12:10 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -186,66 +228,90 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "India’s RBI Frontloaded Hikes to Cool Prices, Minutes Show",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-rbi-frontloaded-rate-hikes-to-cool-prices-minutes-show",
-        "published": "Fri, 18 Dec 2026 11:55:54 GMT"
+        "title": "Wall Street on Track for Winning Week on the Back of Tech-Fueled Gains",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-surveillance-12-18-2026-video",
+        "published": "Fri, 18 Dec 2026 16:46:23 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Consumers Hunt Bargains Before Christmas",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/consumers-hunt-bargains-before-christmas-video",
-        "published": "Fri, 18 Dec 2026 12:29:29 GMT"
+        "title": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry",
+        "published": "Fri, 18 Dec 2026 16:43:08 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Impala Buys Sibanye Stake in Zimbabwe Mine for $220 Million",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/impala-buys-sibanye-stake-in-zimbabwe-mine-for-220-million",
-        "published": "Fri, 18 Dec 2026 12:24:46 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Big Short in US Gas Runs Risk of Winter Surprise",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/big-short-in-us-gas-runs-risk-of-winter-surprise",
-        "published": "Fri, 18 Dec 2026 12:18:59 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Canada Has Pledged $250 Billion Investment in India, Goyal Says",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/canada-has-pledged-250-billion-investment-in-india-goyal-says",
-        "published": "Fri, 18 Dec 2026 12:11:57 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Ethanol Firms Push India to Import Record Corn as Shortage Looms",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/ethanol-firms-push-india-to-import-record-corn-as-shortage-looms",
-        "published": "Fri, 18 Dec 2026 12:09:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Belgian Coalition Collapse Risks Market Trust, Central Bank Says",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-18/belgian-coalition-collapse-risks-market-trust-central-bank-says",
-        "published": "Fri, 18 Dec 2026 12:08:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Bull Market Has Upside Into 2027, Truist CIO Lerner Says",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/bull-market-has-upside-into-2027-truist-cio-lerner-says-video",
-        "published": "Fri, 18 Dec 2026 12:03:52 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-pulse-12-18-2026-video",
-        "published": "Fri, 18 Dec 2026 11:51:05 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "AI Gives Teenage Hackers Skills Once Reserved for Nations",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-17/ai-gives-teen-hackers-skills-once-reserved-for-nations-video",
-        "published": "Thu, 17 Dec 2026 12:08:45 GMT"
+        "title": "Kagan: Lutnick's Comments Opens Up Doors For Further Investigation",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/fmr-ambassador-kagan-on-lutnick-s-testimony-video",
+        "published": "Fri, 18 Dec 2026 16:31:55 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Dax behält Schwung bei und verbucht Wochenplus",
+        "link": "https://www.onvista.de/news/2026/12-18-dax-behaelt-schwung-bei-und-verbucht-wochenplus-41121301-19-26594603",
+        "published": "Fri, 18 Dec 2026 17:55:01 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Bitcoin: Schwache Nachfrage erhöht das Risiko weiterer Verluste",
+        "link": "https://www.onvista.de/news/2026/12-18-bitcoin-schwache-nachfrage-erhoeht-das-risiko-weiterer-verluste-40338625-19-26594533",
+        "published": "Fri, 18 Dec 2026 16:43:14 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Accenture: Die Aktie ist beim 15-Fachen des Gewinns zu günstig",
+        "link": "https://www.onvista.de/news/2026/12-18-accenture-die-aktie-ist-beim-15-fachen-des-gewinns-zu-guenstig-40338625-19-26594542",
+        "published": "Fri, 18 Dec 2026 16:42:51 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "TKMS: Über der Trendlinie sind 90 Euro möglich",
+        "link": "https://www.onvista.de/news/2026/12-18-tkms-ueber-der-trendlinie-sind-90-euro-moeglich-40338625-19-26594535",
+        "published": "Fri, 18 Dec 2026 16:38:18 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Cloudflare: Für einen Einstieg ist die Aktie zu teuer",
+        "link": "https://www.onvista.de/news/2026/12-18-cloudflare-fuer-einen-einstieg-ist-die-aktie-zu-teuer-40338625-19-26594545",
+        "published": "Fri, 18 Dec 2026 16:35:48 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Brenntag: Bei der Aktie ist weiter Vorsicht angebracht",
+        "link": "https://www.onvista.de/news/2026/12-18-brenntag-bei-der-aktie-ist-weiter-vorsicht-angebracht-40338625-19-26594534",
+        "published": "Fri, 18 Dec 2026 16:33:28 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Novo Nordisk: Die US-Zulassung treibt den Kurs nur kurz",
+        "link": "https://www.onvista.de/news/2026/12-18-novo-nordisk-die-us-zulassung-treibt-den-kurs-nur-kurz-40338625-19-26594541",
+        "published": "Fri, 18 Dec 2026 16:33:02 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Valero: Hohe Raffineriemargen sprechen für die Aktie",
+        "link": "https://www.onvista.de/news/2026/12-18-valero-hohe-raffineriemargen-sprechen-fuer-die-aktie-40338625-19-26594544",
+        "published": "Fri, 18 Dec 2026 16:32:25 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Micron: Welche Marken nach den Zahlen nun entscheiden",
+        "link": "https://www.onvista.de/news/2026/12-18-micron-welche-marken-nach-den-zahlen-nun-entscheiden-40338625-19-26594549",
+        "published": "Fri, 18 Dec 2026 16:31:50 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Netflix: Bei 60 Dollar mehren sich Zeichen einer Bodenbildung",
+        "link": "https://www.onvista.de/news/2026/12-18-netflix-bei-60-dollar-mehren-sich-zeichen-einer-bodenbildung-40338625-19-26594543",
+        "published": "Fri, 18 Dec 2026 16:12:56 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Die Nike-Aktie bleibt trotz des Kursrückgangs teuer",
+        "link": "https://www.onvista.de/news/2026/12-18-die-nike-aktie-bleibt-trotz-des-kursrueckgangs-teuer-40338625-19-26594546",
+        "published": "Fri, 18 Dec 2026 16:11:33 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "So schnitt ich 2026 ab - und so onvista-Leser",
@@ -329,72 +395,6 @@
         "title": "EZB erhöht Zinsen zum dritten Mal in diesem Jahr",
         "link": "https://www.onvista.de/news/2026/12-17-ezb-erhoeht-zinsen-zum-dritten-mal-in-diesem-jahr-41121301-19-26593846",
         "published": "Thu, 17 Dec 2026 14:19:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "So günstig sind die Hyperscaler-Aktien wirklich",
-        "link": "https://www.onvista.de/news/2026/12-17-so-guenstig-sind-die-hyperscaler-aktien-wirklich-41122522-19-26592672",
-        "published": "Thu, 17 Dec 2026 14:00:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "SpaceX dementiert Chip-Deal, Meta legt bei KI-Agenten nach",
-        "link": "https://www.onvista.de/news/2026/12-17-spacex-dementiert-chip-deal-meta-legt-bei-ki-agenten-nach-40338625-19-26593754",
-        "published": "Thu, 17 Dec 2026 12:59:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax überwindet vor EZB-Entscheidung Abwärtstrendlinie",
-        "link": "https://www.onvista.de/news/2026/12-17-dax-ueberwindet-vor-ezb-entscheidung-abwaertstrendlinie-41123281-19-26593700",
-        "published": "Thu, 17 Dec 2026 11:00:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax springt über 25.000 Punkte - Singulus setzt Rally fort",
-        "link": "https://www.onvista.de/news/2026/12-17-dax-springt-ueber-25-000-punkte-singulus-setzt-rally-fort-41121301-19-26593592",
-        "published": "Thu, 17 Dec 2026 09:57:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax vor deutlicher Erholung - 25.000 Punkte im Blick",
-        "link": "https://www.onvista.de/news/2026/12-17-dax-vor-deutlicher-erholung-25-000-punkte-im-blick-41121301-19-26593512",
-        "published": "Thu, 17 Dec 2026 08:09:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Geschäfts- und Quartalsberichte heute, 17.12.2026",
-        "link": "https://www.onvista.de/news/2026/12-17-finanzberichte-heute-17-12-2026-41121301-19-26593482",
-        "published": "Thu, 17 Dec 2026 06:10:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dividendenkalender heute,  17.12.2026",
-        "link": "https://www.onvista.de/news/2026/12-17-dividendenalarm-heute-17-12-2026-41121301-19-26593470",
-        "published": "Thu, 17 Dec 2026 06:00:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax sinkt trotz KI-Erholung - Rheinmetall am Indexende",
-        "link": "https://www.onvista.de/news/2026/12-16-dax-sinkt-trotz-ki-erholung-rheinmetall-am-indexende-41121301-19-26593322",
-        "published": "Wed, 16 Dec 2026 17:55:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Accenture: Die Aktie ist im Zehnjahresvergleich günstig",
-        "link": "https://www.onvista.de/news/2026/12-16-accenture-die-aktie-ist-im-zehnjahresvergleich-guenstig-40338625-19-26593233",
-        "published": "Wed, 16 Dec 2026 16:24:08 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Symrise: Die Bewertung begrenzt das Kurspotenzial",
-        "link": "https://www.onvista.de/news/2026/12-16-symrise-die-bewertung-begrenzt-das-kurspotenzial-40338625-19-26593230",
-        "published": "Wed, 16 Dec 2026 16:14:50 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Heico: Die Aktie fällt trotz Rekordumsatz",
-        "link": "https://www.onvista.de/news/2026/12-16-heico-die-aktie-faellt-trotz-rekordumsatz-40338625-19-26593240",
-        "published": "Wed, 16 Dec 2026 16:14:17 +0100"
       }
     ],
     "Börse Frankfurt – News": [
@@ -468,9 +468,9 @@
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: DAX startet gemächlich in den Tag",
+        "title": "Marktbericht: Anleger greifen bei Aktien wieder zu",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
-        "published": "Fri, 18 Dec 2026 11:10:01 +0100"
+        "published": "Fri, 18 Dec 2026 18:10:23 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
