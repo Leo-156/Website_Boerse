@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-19T06:44:01.465651+00:00",
+  "updated_at": "2026-12-19T12:47:07.903684+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Wie Vermieter eine Gasheizung sinnvoll ersetzen",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wie-vermieter-eine-gasheizung-sinnvoll-ersetzen/100267850.html",
+        "published": "Sat, 19 Dec 2026 11:53:14 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Steuern: Das ändert sich 2027 bei der Steuer",
+        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-diese-neuen-steuerregeln-sollten-sie-jetzt-kennen/100267240.html",
+        "published": "Sat, 19 Dec 2026 10:52:15 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Diese Weihnachtsgeschenke steigen im Wert – und diese nicht",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-diese-weihnachtsgeschenke-steigen-im-wert-und-diese-nicht/100276324.html",
+        "published": "Sat, 19 Dec 2026 08:50:11 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Dax aktuell: Dax schließt im Plus – MTU-Aktie sackt ab",
@@ -103,27 +121,33 @@
         "title": "Neobroker: Das steckt hinter Trade Republics Versicherungsoffensive",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/trade-republic-versicherung-wie-sicher-ist-die-beitragsgarantie/100278715.html",
         "published": "Fri, 18 Dec 2026 07:08:11 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Goldhändler: Neuer Degussa-Chef Betz: „Mir sind keinerlei Verkaufsabsichten bekannt“",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/goldhaendler-degussa-mir-sind-keinerlei-verkaufsabsichten-bekannt-sagt-ceo-betz/100274891.html",
-        "published": "Fri, 18 Dec 2026 06:21:44 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Märkte Asien: Asiens Börsen im Plus – Yen zieht nach BOJ-Zinserhöhung an",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/maerkte-asien-asiens-boersen-im-plus-yen-zieht-nach-boj-zinserhoehung-an/100278829.html",
-        "published": "Fri, 18 Dec 2026 04:10:41 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Immobilien: Was sich für Käufer, Eigentümer und Mieter 2027 ändert",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-sich-fuer-kaeufer-eigentuemer-und-mieter-2027-aendert/100270967.html",
-        "published": "Fri, 18 Dec 2026 03:01:52 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+        "published": "Sat, 19 Dec 2026 10:57:43 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+        "published": "Sat, 19 Dec 2026 09:53:24 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
+        "published": "Sat, 19 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+        "published": "Sat, 19 Dec 2026 07:40:51 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
@@ -219,30 +243,6 @@
         "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
         "link": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
         "published": "Fri, 18 Dec 2026 22:50:14 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
-        "published": "Fri, 18 Dec 2026 22:37:50 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
-        "published": "Fri, 18 Dec 2026 22:25:39 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Magnolia Bakery's Recipe for Success",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
-        "published": "Fri, 18 Dec 2026 22:17:14 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
-        "published": "Fri, 18 Dec 2026 22:01:08 GMT"
       }
     ],
     "onvista – News": [
