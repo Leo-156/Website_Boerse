@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:53:36.649240+00:00",
+  "updated_at": "2026-12-20T07:11:56.329195+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,18 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+        "published": "Sun, 20 Dec 2026 05:20:28 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+        "published": "Sun, 20 Dec 2026 01:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
         "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
         "published": "Sun, 20 Dec 2026 00:00:00 GMT"
@@ -231,18 +243,6 @@
         "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
         "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
         "published": "Sat, 19 Dec 2026 10:57:43 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
-        "published": "Sat, 19 Dec 2026 09:53:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
-        "published": "Sat, 19 Dec 2026 08:00:00 GMT"
       }
     ],
     "onvista – News": [
