@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:45:18.129981+00:00",
+  "updated_at": "2026-12-20T20:45:17.401835+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,9 +126,21 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+        "published": "Sun, 20 Dec 2026 20:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Bookmarked: News Stories On Our Reading List",
         "link": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
         "published": "Sun, 20 Dec 2026 17:01:56 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
+        "published": "Sun, 20 Dec 2026 17:00:29 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -222,12 +234,6 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Boeing Enters 2027 With 777X Jet Debut Clouded in Uncertainty",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-20/boeing-enters-2027-with-777x-jet-debut-clouded-in-uncertainty",
-        "published": "Sun, 20 Dec 2026 12:56:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
         "title": "Trump Enters 2027 as a Lame Duck With His GOP Pushing Back",
         "link": "https://www.bloomberg.com/news/videos/2026-12-20/trump-enters-2027-as-lame-duck-with-his-gop-pushing-back-video",
         "published": "Sun, 20 Dec 2026 12:54:51 GMT"
@@ -237,12 +243,6 @@
         "title": "China Approves Arrests in Sick-Pig Meat Probe, Report Says",
         "link": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
         "published": "Sun, 20 Dec 2026 11:31:22 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-        "published": "Sun, 20 Dec 2026 01:00:00 GMT"
       }
     ],
     "onvista – News": [
