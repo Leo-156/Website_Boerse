@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-20T07:11:56.329195+00:00",
+  "updated_at": "2026-12-20T13:14:30.329967+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Gesundheit: Viele Krankenkassen senken Zusatzbeitrag",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/gesundheit-viele-krankenkassen-senken-zusatzbeitrag/100279256.html",
+        "published": "Sun, 20 Dec 2026 11:15:05 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Immobilien: Wie Vermieter eine Gasheizung sinnvoll ersetzen",
@@ -115,20 +121,32 @@
         "title": "Geldpolitik: Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
         "link": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html",
         "published": "Fri, 18 Dec 2026 08:12:28 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Neobroker: Das steckt hinter Trade Republics Versicherungsoffensive",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/trade-republic-versicherung-wie-sicher-ist-die-beitragsgarantie/100278715.html",
-        "published": "Fri, 18 Dec 2026 07:08:11 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
-        "published": "Sun, 20 Dec 2026 05:20:28 GMT"
+        "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
+        "published": "Sun, 20 Dec 2026 13:10:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "How China’s Milk Tea Wars Sparked an Export Boom",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
+        "published": "Sun, 20 Dec 2026 13:03:43 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Trump Enters 2027 as a Lame Duck With His GOP Pushing Back",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/trump-enters-2027-as-lame-duck-with-his-gop-pushing-back-video",
+        "published": "Sun, 20 Dec 2026 12:54:51 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China Approves Arrests in Sick-Pig Meat Probe, Report Says",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
+        "published": "Sun, 20 Dec 2026 11:31:22 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -225,24 +243,6 @@
         "title": "Burnham Faces Questions Over Sweeping UK Reforms",
         "link": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
         "published": "Sat, 19 Dec 2026 13:50:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Luigi Mangione Sentenced to 35 Years in Prison",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
-        "published": "Sat, 19 Dec 2026 13:28:53 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Can Trump Sustain His Embrace of Xi?",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
-        "published": "Sat, 19 Dec 2026 13:03:07 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
-        "published": "Sat, 19 Dec 2026 10:57:43 GMT"
       }
     ],
     "onvista – News": [
