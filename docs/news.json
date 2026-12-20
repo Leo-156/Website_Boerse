@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-20T13:14:30.329967+00:00",
+  "updated_at": "2026-12-20T17:45:18.129981+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Die neue Zinswelt und ihre Folgen für Anleger",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-die-neue-zinswelt-und-ihre-folgen/100278521.html",
+        "published": "Sun, 20 Dec 2026 16:56:06 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Wie Anleger auf den weltweiten Stromboom setzen können",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-wie-anleger-auf-den-weltweiten-stromboom-setzen-koennen/100275575.html",
+        "published": "Sun, 20 Dec 2026 15:34:33 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Märkte Insight: Anleger können sich über das Klumpenrisiko im MSCI World freuen",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-anleger-koennen-sich-ueber-das-klumpenrisiko-im-msci-world-freuen/100277500.html",
+        "published": "Sun, 20 Dec 2026 13:43:55 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Gesundheit: Viele Krankenkassen senken Zusatzbeitrag",
@@ -103,27 +121,93 @@
         "title": "Leitzins: EZB-Prognose sieht 2027 noch eine weitere Zinserhöhung vor",
         "link": "https://www.handelsblatt.com/finanzen/geldpolitik/leitzins-ezb-prognose-sieht-2027-noch-eine-weitere-zinserhoehung-vor/100278911.html",
         "published": "Fri, 18 Dec 2026 09:37:27 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Nach EZB-Entscheidung: Maechler löst de Cos an der BIZ-Spitze ab",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/nach-ezb-entscheidung-maechler-loest-de-cos-an-der-biz-spitze-ab/100278903.html",
-        "published": "Fri, 18 Dec 2026 09:12:48 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Aktien, Anleihen, ETFs, Optionen: So klappt es mit dem Nebenverdienst ohne Arbeit",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wie-viel-vermoegen-sie-fuer-ein-passives-einkommen-benoetigen/100188789.html",
-        "published": "Fri, 18 Dec 2026 09:12:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldpolitik: Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
-        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html",
-        "published": "Fri, 18 Dec 2026 08:12:28 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Bookmarked: News Stories On Our Reading List",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
+        "published": "Sun, 20 Dec 2026 17:01:56 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
+        "published": "Sun, 20 Dec 2026 16:41:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Employers Rethink Spousal Health Benefits",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
+        "published": "Sun, 20 Dec 2026 16:20:42 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "South East Water Mulls Funding Options Including New Investors",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
+        "published": "Sun, 20 Dec 2026 16:05:59 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "What It Takes to Rebuild Black Wall Street",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
+        "published": "Sun, 20 Dec 2026 16:02:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
+        "published": "Sun, 20 Dec 2026 15:48:04 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Jeeves of New York on the Hidden Cost of Luxury Fashion",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/jeeves-of-new-york-on-the-hidden-cost-of-luxury-fashion-video",
+        "published": "Sun, 20 Dec 2026 15:30:29 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "What We Learned About AI in 2026",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
+        "published": "Sun, 20 Dec 2026 15:04:11 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
+        "published": "Sun, 20 Dec 2026 14:33:51 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "BTW: Headlines You May Have Missed",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video",
+        "published": "Sun, 20 Dec 2026 14:10:22 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
+        "published": "Sun, 20 Dec 2026 14:00:01 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Freshly-Ousted Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video",
+        "published": "Sun, 20 Dec 2026 13:41:47 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+        "published": "Sun, 20 Dec 2026 13:30:12 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+        "published": "Sun, 20 Dec 2026 13:30:00 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
@@ -135,6 +219,12 @@
         "title": "How China’s Milk Tea Wars Sparked an Export Boom",
         "link": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
         "published": "Sun, 20 Dec 2026 13:03:43 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Boeing Enters 2027 With 777X Jet Debut Clouded in Uncertainty",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/boeing-enters-2027-with-777x-jet-debut-clouded-in-uncertainty",
+        "published": "Sun, 20 Dec 2026 12:56:36 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -153,96 +243,6 @@
         "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
         "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
         "published": "Sun, 20 Dec 2026 01:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
-        "published": "Sun, 20 Dec 2026 00:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-        "published": "Sat, 19 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-        "published": "Sat, 19 Dec 2026 14:01:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gensler Sees Office Demand Returning in 2027",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
-        "published": "Sat, 19 Dec 2026 18:33:05 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
-        "published": "Sat, 19 Dec 2026 18:06:37 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Sofar Sounds Looks to Expand Global Concert Footprint",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
-        "published": "Sat, 19 Dec 2026 17:41:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
-        "published": "Sat, 19 Dec 2026 17:20:22 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
-        "published": "Sat, 19 Dec 2026 17:13:35 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "By The Way: Headlines You May Have Missed",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
-        "published": "Sat, 19 Dec 2026 16:58:10 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "How Struggling Cities Become Investable Again",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
-        "published": "Sat, 19 Dec 2026 15:04:35 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-        "published": "Sat, 19 Dec 2026 15:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-        "published": "Sat, 19 Dec 2026 14:56:56 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
-        "published": "Sat, 19 Dec 2026 14:17:35 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-        "published": "Sat, 19 Dec 2026 14:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Burnham Faces Questions Over Sweeping UK Reforms",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
-        "published": "Sat, 19 Dec 2026 13:50:36 GMT"
       }
     ],
     "onvista – News": [
