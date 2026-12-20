@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:13:05.665075+00:00",
+  "updated_at": "2026-12-20T01:53:36.649240+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,12 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+        "published": "Sun, 20 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
         "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
         "published": "Sat, 19 Dec 2026 20:00:00 GMT"
@@ -237,12 +243,6 @@
         "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
         "link": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
         "published": "Sat, 19 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
-        "published": "Sat, 19 Dec 2026 07:40:51 GMT"
       }
     ],
     "onvista – News": [
