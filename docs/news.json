@@ -1,18 +1,30 @@
 {
-  "updated_at": "2026-12-22T16:15:34.198522+00:00",
+  "updated_at": "2026-12-22T21:35:31.171959+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Dax aktuell: Dax setzt Gewinnserie fort – und notiert über 26.000 Punkten",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-notiert-ueber-26.000-punkten/100279658.html",
-        "published": "Tue, 22 Dec 2026 16:04:15 GMT"
+        "title": "Interview: UBS-Strategin Sonja Laud: „Wir erleben gerade einen Realitätscheck“",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien-wir-erleben-gerade-einen-realitaetscheck/100276478.html",
+        "published": "Tue, 22 Dec 2026 18:02:41 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Dow, S&P 500, Nasdaq: US-Börsen öffnen im Minus – Gewinnserie bei Chipwerten unterbrochen",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-minus-gewinnserie-bei-chipwerten-endet/100279719.html",
-        "published": "Tue, 22 Dec 2026 14:42:26 GMT"
+        "title": "Dax aktuell: Dax setzt Gewinnserie fort – und schließt knapp unter 26.000 Punkten",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-knapp-unter-26.000-punkten/100279658.html",
+        "published": "Tue, 22 Dec 2026 17:02:12 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Märkte Insight: Zwei Trends, die das kommende Börsenjahr prägen werden",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktienmarkt-zwei-trends-die-das-kommende-boersenjahr-praegen-werden/100279072.html",
+        "published": "Tue, 22 Dec 2026 16:33:12 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – S&P stuft Nvidia wegen Governance-Risiken herab",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus-sp-stuft-nvidia-wegen-governance-risiken-herab/100279719.html",
+        "published": "Tue, 22 Dec 2026 11:54:00 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -109,44 +121,56 @@
         "title": "Dax-Sentiment: Anleger werden optimistischer – aber die Verunsicherung bleibt",
         "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-anleger-werden-optimistischer-aber-die-verunsicherung-bleibt/100277905.html",
         "published": "Mon, 21 Dec 2026 10:29:37 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Interview: EZB-Aufseherin warnt vor IT-Angriffen: „Menschen sollten für den Notfall genügend Bargeld haben“",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-die-zahl-der-cyberattacken-nimmt-zu/100274131.html",
-        "published": "Tue, 22 Dec 2026 09:10:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Nikkei, Yen, Hang Seng: Asiens Börsen folgen Wall Street und schließen im Plus",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-und-schliessen-im-plus/100279325.html",
-        "published": "Mon, 21 Dec 2026 08:37:06 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "US Stocks Fall on AI Chip Crackdown as Oil Rallies: Markets Wrap",
+        "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
+        "published": "Tue, 22 Dec 2026 21:01:21 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+        "published": "Tue, 22 Dec 2026 09:39:35 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nike May Cut Ties With NBA Star LeBron James",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video",
+        "published": "Tue, 22 Dec 2026 21:16:16 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
         "published": "Mon, 21 Dec 2026 22:06:56 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Grain and Oilseed Futures Fall on Profit-Taking Ahead of Holiday",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
-        "published": "Tue, 22 Dec 2026 04:40:03 GMT"
+        "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
+        "published": "Tue, 22 Dec 2026 19:46:48 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Transnet’s First-Half Loss Widens on Electricity, Diesel Costs",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/transnet-s-first-half-loss-widens-on-electricity-diesel-costs",
-        "published": "Tue, 22 Dec 2026 16:06:06 GMT"
+        "title": "Thales Bribery, Corruption Probe Dropped by UK Fraud Prosecutor",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor",
+        "published": "Tue, 22 Dec 2026 20:32:29 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Brazil Solar Installations to Fall Again in 2027, Group Says",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/brazil-solar-installations-to-fall-again-in-2027-group-says",
-        "published": "Tue, 22 Dec 2026 16:03:31 GMT"
+        "title": "Mexico to Monitor Viva, Volaris on Keeping the Lowest Fares",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
+        "published": "Tue, 22 Dec 2026 18:01:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+        "published": "Tue, 22 Dec 2026 17:29:40 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -156,96 +180,114 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
-        "published": "Tue, 22 Dec 2026 15:15:00 GMT"
+        "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
+        "published": "Tue, 22 Dec 2026 20:06:41 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "S&P 500 Set to Snap Four-Day Advance on Stricter Chip Rules",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-        "published": "Tue, 22 Dec 2026 09:39:35 GMT"
+        "title": "RBNZ Reviews Operations to Prepare for Cyber Threats, Shocks to Economy",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/rbnz-reviews-operations-to-prepare-for-cyber-threats-shocks-to-economy",
+        "published": "Tue, 22 Dec 2026 19:41:24 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Lloyds Named ‘Irrevocable’ Partner for Giant PNG Copper Mine",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/lloyds-named-irrevocable-partner-for-giant-png-copper-mine",
-        "published": "Tue, 22 Dec 2026 15:09:08 GMT"
+        "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
+        "published": "Fri, 18 Dec 2026 23:15:50 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Adnoc Seeks to Purchase Two Older LNG Ships for Hormuz Runs",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/adnoc-seeks-to-purchase-two-older-lng-ships-for-hormuz-runs",
-        "published": "Tue, 22 Dec 2026 15:05:06 GMT"
+        "title": "Empowered Democrats Summon Hegseth Before Congress Over Iran War",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/empowered-democrats-summon-hegseth-before-congress-over-iran-war",
+        "published": "Tue, 22 Dec 2026 19:25:16 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "AI Shopping Goes Mainstream, With a Catch",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-22/ai-shopping-goes-mainstream-with-a-catch-video",
-        "published": "Tue, 22 Dec 2026 14:55:07 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "UK Grid Operator Faces £500 Million Funding Gap as Costs Soar",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/uk-grid-operator-faces-500-million-funding-gap-as-costs-soar",
-        "published": "Tue, 22 Dec 2026 14:51:53 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "UK Data Strengthens Benign End to Year",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-22/uk-data-strengthens-benign-end-to-year-video",
-        "published": "Tue, 22 Dec 2026 14:48:02 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/caterpillar-heads-for-weakest-year-since-2018-on-ai-bust-fears",
-        "published": "Tue, 22 Dec 2026 12:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/mozambique-says-imf-deal-held-up-by-civil-servant-reforms",
-        "published": "Tue, 22 Dec 2026 14:44:47 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-set-to-snap-advance-on-stricter-chip-rules-video",
-        "published": "Tue, 22 Dec 2026 14:41:39 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "India Drops Rule Making Global Funds Reveal Ultimate Owners",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/india-eases-disclosure-rules-for-foreign-portfolio-investors",
-        "published": "Tue, 22 Dec 2026 12:57:40 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/nigeria-to-proceed-with-2-5-billion-floating-lng-project",
-        "published": "Tue, 22 Dec 2026 14:26:52 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "More Software Firms Agree to Higher Funding Costs to Extend Debt",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/more-software-firms-agree-to-higher-funding-costs-to-extend-debt",
-        "published": "Tue, 22 Dec 2026 14:02:33 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/silver-point-s-michael-gatto-steps-back-from-private-credit-role",
-        "published": "Tue, 22 Dec 2026 13:30:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
+        "title": "US Funding Market Pros See Year-End Pressures Lifting Repo",
         "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
         "published": "Tue, 22 Dec 2026 13:10:38 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Copper Slips Below $12,000 as Tech Stocks Slide in Risk-Off Move",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+        "published": "Tue, 22 Dec 2026 03:43:20 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Alexandra Grant & Blanca Molina Launch Second Edition of Love Wine",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/alexandra-grant-blanca-molina-launch-2nd-love-wine-video",
+        "published": "Tue, 22 Dec 2026 18:30:32 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video",
+        "published": "Tue, 22 Dec 2026 18:11:01 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "It’s Hard to See Where Congress Is Going With AI Policy",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
+        "published": "Tue, 22 Dec 2026 17:59:24 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
+        "published": "Tue, 22 Dec 2026 17:23:53 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+        "published": "Mon, 21 Dec 2026 23:45:50 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "S&P stuft Nvidia ab - Aktie sinkt über vier Prozent",
+        "link": "https://www.onvista.de/news/2026/12-22-s-p-stuft-nvidia-ab-aktie-sinkt-ueber-vier-prozent-41121301-19-26596146",
+        "published": "Tue, 22 Dec 2026 20:45:36 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Siemens Energy: Die Aktie könnte bis auf 170 Euro steigen",
+        "link": "https://www.onvista.de/news/2026/12-22-siemens-energy-die-aktie-koennte-bis-auf-170-euro-steigen-40338625-19-26596044",
+        "published": "Tue, 22 Dec 2026 20:30:12 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "ASML: Das China-Risiko bedroht die Margen",
+        "link": "https://www.onvista.de/news/2026/12-22-asml-das-china-risiko-bedroht-die-margen-40338625-19-26596045",
+        "published": "Tue, 22 Dec 2026 20:29:06 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Stryker: Die Aktie könnte auf 355 Dollar steigen",
+        "link": "https://www.onvista.de/news/2026/12-22-stryker-die-aktie-koennte-auf-355-dollar-steigen-40338625-19-26596049",
+        "published": "Tue, 22 Dec 2026 20:28:27 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Bei 190 Dollar wird Chevrons Aktie für mich interessant",
+        "link": "https://www.onvista.de/news/2026/12-22-bei-190-dollar-wird-chevrons-aktie-fuer-mich-interessant-40338625-19-26596050",
+        "published": "Tue, 22 Dec 2026 20:27:52 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dollar General: Ich sehe wenig Spielraum über 150 Dollar",
+        "link": "https://www.onvista.de/news/2026/12-22-dollar-general-ich-sehe-wenig-spielraum-ueber-150-dollar-40338625-19-26596051",
+        "published": "Tue, 22 Dec 2026 20:26:38 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dax steigt trotz Tech-Schwäche, bleibt aber unter 26.000 Punkten",
+        "link": "https://www.onvista.de/news/2026/12-22-dax-steigt-trotz-tech-schwaeche-bleibt-aber-unter-26-000-punkten-41121301-19-26596093",
+        "published": "Tue, 22 Dec 2026 17:50:01 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "PVA Tepla: Wo die Aktie einen Boden finden könnte",
@@ -353,48 +395,6 @@
         "title": "Leitindex baut Erholung aus – MTU führt Gewinnerliste an",
         "link": "https://www.onvista.de/news/2026/12-21-leitindex-baut-erholung-aus-mtu-fuehrt-gewinnerliste-an-41121301-19-26595614",
         "published": "Mon, 21 Dec 2026 17:49:36 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Delta Air Lines: 105 Dollar sind ein realistisches Kursziel",
-        "link": "https://www.onvista.de/news/2026/12-21-delta-air-lines-105-dollar-sind-ein-realistisches-kursziel-40338625-19-26595560",
-        "published": "Mon, 21 Dec 2026 16:31:32 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Vistra: Die Aktie könnte auf 170 Dollar steigen",
-        "link": "https://www.onvista.de/news/2026/12-21-vistra-die-aktie-koennte-auf-170-dollar-steigen-40338625-19-26595565",
-        "published": "Mon, 21 Dec 2026 16:30:49 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "UnitedHealth: Trotz 46 Prozent Potenzial warte ich ab",
-        "link": "https://www.onvista.de/news/2026/12-21-unitedhealth-trotz-46-prozent-potenzial-warte-ich-ab-40338625-19-26595561",
-        "published": "Mon, 21 Dec 2026 16:29:19 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Red Cat: Die Aktie könnte bis auf 4,50 Dollar steigen",
-        "link": "https://www.onvista.de/news/2026/12-21-red-cat-die-aktie-koennte-bis-auf-4-50-dollar-steigen-40338625-19-26595559",
-        "published": "Mon, 21 Dec 2026 16:28:33 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Carnival: Über 32 Dollar könnte die Aktie deutlich steigen",
-        "link": "https://www.onvista.de/news/2026/12-21-carnival-ueber-32-dollar-koennte-die-aktie-deutlich-steigen-40338625-19-26595557",
-        "published": "Mon, 21 Dec 2026 16:27:16 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Eli Lilly: Die Aktie könnte auf 1.615 Dollar steigen",
-        "link": "https://www.onvista.de/news/2026/12-21-eli-lilly-die-aktie-koennte-auf-1-615-dollar-steigen-40338625-19-26595564",
-        "published": "Mon, 21 Dec 2026 16:25:55 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Darden Restaurants: Die Aktie eignet sich fürs defensive Depot",
-        "link": "https://www.onvista.de/news/2026/12-21-darden-restaurants-die-aktie-eignet-sich-fuers-defensive-depot-40338625-19-26595558",
-        "published": "Mon, 21 Dec 2026 16:22:43 +0100"
       }
     ],
     "Börse Frankfurt – News": [
@@ -462,8 +462,8 @@
     "tagesschau.de – Wirtschaft/Finanzen": [
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
+        "title": "US-Exportkontrollen sollen auch Europäer treffen",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
         "published": "Tue, 22 Dec 2026 14:19:58 +0100"
       },
       {
