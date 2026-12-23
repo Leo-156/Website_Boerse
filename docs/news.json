@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:35:31.171959+00:00",
+  "updated_at": "2026-12-23T01:43:23.162751+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,96 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Asian Stocks Swing on Uncertainty Over Chip Curbs: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+        "published": "Tue, 22 Dec 2026 22:05:38 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "What China Is Doing to Save Its Stock Market",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+        "published": "Tue, 22 Dec 2026 22:00:59 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Latest Oil Market News and Analysis for Dec. 23",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+        "published": "Tue, 22 Dec 2026 23:02:40 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market",
+        "published": "Wed, 23 Dec 2026 01:01:16 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+        "published": "Tue, 22 Dec 2026 23:55:51 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "More Australians Selling Homes at Loss",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+        "published": "Wed, 23 Dec 2026 00:36:24 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
+        "published": "Tue, 22 Dec 2026 23:36:18 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
+        "published": "Tue, 22 Dec 2026 23:20:13 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
+        "published": "Tue, 22 Dec 2026 22:39:05 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
+        "published": "Tue, 22 Dec 2026 22:38:32 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
+        "published": "Tue, 22 Dec 2026 22:34:42 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
+        "published": "Tue, 22 Dec 2026 22:32:44 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
+        "published": "Tue, 22 Dec 2026 20:06:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+        "published": "Mon, 21 Dec 2026 23:45:50 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Venezuela Grants Shell Exploration License for Offshore Field",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
+        "published": "Tue, 22 Dec 2026 21:59:22 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
         "link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
         "published": "Tue, 22 Dec 2026 21:01:21 GMT"
@@ -153,96 +243,6 @@
         "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
         "link": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
         "published": "Tue, 22 Dec 2026 19:46:48 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Thales Bribery, Corruption Probe Dropped by UK Fraud Prosecutor",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor",
-        "published": "Tue, 22 Dec 2026 20:32:29 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Mexico to Monitor Viva, Volaris on Keeping the Lowest Fares",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
-        "published": "Tue, 22 Dec 2026 18:01:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-        "published": "Tue, 22 Dec 2026 17:29:40 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 22",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-        "published": "Mon, 21 Dec 2026 23:02:32 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
-        "published": "Tue, 22 Dec 2026 20:06:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "RBNZ Reviews Operations to Prepare for Cyber Threats, Shocks to Economy",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/rbnz-reviews-operations-to-prepare-for-cyber-threats-shocks-to-economy",
-        "published": "Tue, 22 Dec 2026 19:41:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
-        "published": "Fri, 18 Dec 2026 23:15:50 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Empowered Democrats Summon Hegseth Before Congress Over Iran War",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/empowered-democrats-summon-hegseth-before-congress-over-iran-war",
-        "published": "Tue, 22 Dec 2026 19:25:16 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Funding Market Pros See Year-End Pressures Lifting Repo",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
-        "published": "Tue, 22 Dec 2026 13:10:38 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Copper Slips Below $12,000 as Tech Stocks Slide in Risk-Off Move",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
-        "published": "Tue, 22 Dec 2026 03:43:20 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Alexandra Grant & Blanca Molina Launch Second Edition of Love Wine",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-22/alexandra-grant-blanca-molina-launch-2nd-love-wine-video",
-        "published": "Tue, 22 Dec 2026 18:30:32 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video",
-        "published": "Tue, 22 Dec 2026 18:11:01 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "It’s Hard to See Where Congress Is Going With AI Policy",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
-        "published": "Tue, 22 Dec 2026 17:59:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
-        "published": "Tue, 22 Dec 2026 17:23:53 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-        "published": "Mon, 21 Dec 2026 23:45:50 GMT"
       }
     ],
     "onvista – News": [
