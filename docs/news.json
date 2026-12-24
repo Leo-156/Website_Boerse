@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:57:39.229505+00:00",
+  "updated_at": "2026-12-24T06:56:35.763405+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,21 +126,81 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "US and China Agree to Extend Trade Truce",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
-        "published": "Thu, 24 Dec 2026 00:49:59 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
+        "title": "Asian Stocks Gain on Trade Truce, Oil Declines: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
         "published": "Wed, 23 Dec 2026 22:23:07 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+        "title": "FTSE 100 Live: UK Stocks to Extend Festive Rally With Record In Sight",
+        "link": "https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today",
+        "published": "Thu, 24 Dec 2026 06:44:58 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Diverging Outlooks for European Equities in 2027",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video",
+        "published": "Thu, 24 Dec 2026 06:40:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Advances as Traders Assess Fed Rate Path After US Data",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
         "published": "Thu, 24 Dec 2026 00:06:52 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nissan Credit Outlook Brightens on Reported Honda, Toyota Ties",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties",
+        "published": "Thu, 24 Dec 2026 06:32:26 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Grounded SpiceJet Faces Loss of All Its Boeing Jets Within Weeks",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/grounded-spicejet-faces-loss-of-all-its-boeing-jets-within-weeks",
+        "published": "Thu, 24 Dec 2026 06:24:38 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Botswana's Diamond Dilemma: What Comes Next?",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
+        "published": "Thu, 24 Dec 2026 06:04:49 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Edward Enninful on Leaving Vogue and the ‘90s",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s",
+        "published": "Thu, 24 Dec 2026 06:01:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "India's Bank Reforms Hinge on Investor Confidence",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video",
+        "published": "Thu, 24 Dec 2026 05:58:25 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Can JSW Become India's Next Car Giant?",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/can-jsw-become-india-s-next-car-giant-video",
+        "published": "Thu, 24 Dec 2026 04:33:48 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Says China Trade Truce Extended for Six Months",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
+        "published": "Thu, 24 Dec 2026 05:36:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+        "published": "Thu, 24 Dec 2026 05:28:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nissan Jumps on Reports of Honda Merger Talk",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video",
+        "published": "Thu, 24 Dec 2026 05:05:55 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -150,107 +210,59 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
-        "published": "Wed, 23 Dec 2026 18:53:05 GMT"
+        "title": "Can China's COMAC Become a Global Aviation Player?",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/can-china-s-comac-become-a-global-aviation-player-video",
+        "published": "Thu, 24 Dec 2026 04:51:19 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
-        "published": "Wed, 23 Dec 2026 22:16:06 GMT"
+        "title": "Carlsberg India Shares Pop 24% on Debut In Boost for Peer IPOs",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
+        "published": "Thu, 24 Dec 2026 01:30:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-        "published": "Wed, 23 Dec 2026 13:22:28 GMT"
+        "title": "Foreigners Sell Vietnam Stocks at Record Pace to Chase AI Gains",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/foreigners-sell-vietnam-stocks-at-record-pace-to-chase-ai-gains",
+        "published": "Thu, 24 Dec 2026 04:38:33 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-        "published": "Tue, 22 Dec 2026 22:05:38 GMT"
+        "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+        "published": "Thu, 24 Dec 2026 03:02:48 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
-        "published": "Wed, 23 Dec 2026 21:25:59 GMT"
+        "title": "US-China Trade Truce, Tech Rally Lift Sentiment",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-asia-trade-12-24-2026-video",
+        "published": "Thu, 24 Dec 2026 04:21:15 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-        "published": "Tue, 22 Dec 2026 23:55:51 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-        "published": "Wed, 23 Dec 2026 11:33:12 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-        "published": "Wed, 23 Dec 2026 20:19:34 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 23",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
-        "published": "Tue, 22 Dec 2026 23:02:40 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
-        "published": "Wed, 23 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
-        "published": "Wed, 23 Dec 2026 03:49:04 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Judge Sees Strong Case of Fraud Involving Radiant World",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
-        "published": "Wed, 23 Dec 2026 14:28:38 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "A Stunning Report About How Anthropic Really Works",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
-        "published": "Wed, 23 Dec 2026 18:35:34 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Yen Watchers Split on Prospect for Currency Rebound in 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
-        "published": "Wed, 23 Dec 2026 06:22:52 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Hiroshima and Nagasaki: The Radiation Secret",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
-        "published": "Wed, 23 Dec 2026 09:00:59 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Pepper International CEO Sees Bumpy Ride for Markets",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
-        "published": "Wed, 23 Dec 2026 17:53:56 GMT"
+        "title": "Japan’s Two-Year Bond Auction Passes Smoothly on Elevated Yields",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-two-year-bond-auction-demand-in-line-with-12-month-average",
+        "published": "Thu, 24 Dec 2026 03:41:17 GMT"
       }
     ],
     "onvista – News": [
       {
         "source": "onvista – News",
         "title": "Beendet: Bis zu 150 € zum comdirect Pure Depot mit 100 € Amazon.de Gutschein plus 50 € Prämie",
-        "link": "https://www.onvista.de/news/2026/12-23-comdirect-pure-depot-100-euro-amazon-gutschein-plus-50-euro-praemie-von-comdirect-41122918-19-26580994",
-        "published": "Wed, 23 Dec 2026 23:00:54 +0100"
+        "link": "https://www.onvista.de/news/2026/12-24-comdirect-pure-depot-100-euro-amazon-gutschein-plus-50-euro-praemie-von-comdirect-41122918-19-26580994",
+        "published": "Thu, 24 Dec 2026 07:26:12 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Geschäfts- und Quartalsberichte heute, 24.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-24-finanzberichte-heute-24-12-2026-41121301-19-26596619",
+        "published": "Thu, 24 Dec 2026 06:10:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  24.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-24-dividendenalarm-heute-24-12-2026-41121301-19-26596618",
+        "published": "Thu, 24 Dec 2026 06:00:00 +0100"
       },
       {
         "source": "onvista – News",
@@ -383,18 +395,6 @@
         "title": "2026 enttäuscht, 2027 im Aufwind? Erfahre im Video, bei welchen großen Aktien Experte Nico Santura mit einem Comeback rechnet.",
         "link": "https://www.onvista.de/news/2026/12-22-diese-aktien-haben-2026-enttaeuscht-aber-potenzial-fuer-2027-41122786-19-26595942?utm_source=onvista&utm_medium=display&utm_campaign=premium&utm_content=premiumbox_nico_ausblick_2027_versionb",
         "published": "Tue, 22 Dec 2026 13:40:36 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Drei große Aktien haben 2026 enttäuscht. Warum sie 2027 vor einer Trendwende stehen könnten. Entdecke gleich, welche drei es sind!",
-        "link": "https://www.onvista.de/news/2026/12-22-diese-aktien-haben-2026-enttaeuscht-aber-potenzial-fuer-2027-41122786-19-26595942?utm_source=onvista&utm_medium=display&utm_campaign=premium&utm_content=premiumbox_nico_ausblick_2027_versiona",
-        "published": "Tue, 22 Dec 2026 13:39:41 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Diese Aktien haben 2026 enttäuscht, aber Potenzial für 2027",
-        "link": "https://www.onvista.de/news/2026/12-22-diese-aktien-haben-2026-enttaeuscht-aber-potenzial-fuer-2027-41122786-19-26595942",
-        "published": "Tue, 22 Dec 2026 13:13:14 +0100"
       }
     ],
     "Börse Frankfurt – News": [
