@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-24T14:31:03.633021+00:00",
+  "updated_at": "2026-12-24T20:13:10.897795+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Musterdepot – Zukunftsdepot: Die Aktien dieser drei Versicherer könnten von KI profitieren",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/musterdepots/musterdepot-die-aktien-dieser-drei-versicherer-koennten-von-ki-profitieren/100274832.html",
+        "published": "Thu, 24 Dec 2026 16:57:39 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Dow, S&P 500, Nasdaq: Weihnachts-Rally an der Wall Street – US-Märkte schließen im Plus",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-weihnachts-rally-an-der-wall-street-us-maerkte-schliessen-im-plus/100280145.html",
+        "published": "Thu, 24 Dec 2026 15:37:41 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Immobilien: Vorbild Bayreuth? Günstige Mieten werden zur Herausforderung",
@@ -109,50 +121,14 @@
         "title": "Nikkei und Topix: Asiatische Börsen uneinheitlich – US-Sanktionspläne setzen Tech-Werte unter Druck",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-uneinheitlich-raetseln-um-us-exportbeschraenkungen/100279883.html",
         "published": "Wed, 23 Dec 2026 08:15:24 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Wohnimmobilien: Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html",
-        "published": "Wed, 23 Dec 2026 08:01:24 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Börse am 23. Dezember: Vier Punkte, die für Anleger heute wichtig sind",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-vier-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-        "published": "Wed, 23 Dec 2026 05:38:01 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "The China Show 12/21/2026 (Video)",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-china-show-12-21-2026-video",
-        "published": "Mon, 21 Dec 2026 06:26:38 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "What’s Really the Best Way To Get a Stain Out of A Shirt?",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
-        "published": "Thu, 24 Dec 2026 14:00:32 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-        "published": "Wed, 23 Dec 2026 22:23:07 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
-        "published": "Thu, 24 Dec 2026 13:23:26 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-        "published": "Thu, 24 Dec 2026 13:04:22 GMT"
+        "title": "Bloomberg News Now",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+        "published": "Thu, 24 Dec 2026 20:00:49 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -162,87 +138,111 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
-        "published": "Thu, 24 Dec 2026 13:03:23 GMT"
+        "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+        "published": "Thu, 24 Dec 2026 03:02:48 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Nobody Wants to Do an MBA Anymore",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-23/opinion-nobody-wants-to-do-an-mba-anymore-video",
-        "published": "Wed, 23 Dec 2026 15:50:49 GMT"
+        "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
+        "published": "Thu, 24 Dec 2026 19:06:12 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
-        "published": "Thu, 24 Dec 2026 13:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video",
-        "published": "Thu, 24 Dec 2026 12:53:33 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stock Futures Today: Coinbase, MP Materials, USA Rare Earth",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth",
-        "published": "Thu, 24 Dec 2026 12:44:06 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
-        "published": "Thu, 24 Dec 2026 11:13:44 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
-        "published": "Thu, 24 Dec 2026 07:38:19 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Big Short’s Michael Burry Places a Bet on UK Housing Market",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
-        "published": "Thu, 24 Dec 2026 10:32:04 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-opening-trade-12-24-2026-video",
-        "published": "Thu, 24 Dec 2026 11:55:23 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Bloomberg News Now",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1i04e6",
-        "published": "Thu, 24 Dec 2026 11:48:33 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-        "published": "Thu, 24 Dec 2026 05:28:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path",
+        "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
         "published": "Thu, 24 Dec 2026 00:06:52 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge",
-        "published": "Thu, 24 Dec 2026 11:04:03 GMT"
+        "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+        "published": "Wed, 23 Dec 2026 22:23:07 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Carlsberg India Shares Pop 18% on Debut In Boost for Peer IPOs",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
-        "published": "Thu, 24 Dec 2026 01:30:00 GMT"
+        "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+        "published": "Thu, 24 Dec 2026 18:14:50 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+        "published": "Thu, 24 Dec 2026 10:31:09 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "‘Dunesday’ Boosts Holiday Box Office",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
+        "published": "Thu, 24 Dec 2026 17:54:07 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
+        "published": "Thu, 24 Dec 2026 13:04:22 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+        "published": "Thu, 24 Dec 2026 05:28:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
+        "published": "Thu, 24 Dec 2026 15:18:18 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks edge higher following US-China trade truce extension",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+        "published": "Thu, 24 Dec 2026 16:16:58 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
+        "published": "Thu, 24 Dec 2026 15:54:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
+        "published": "Thu, 24 Dec 2026 15:41:47 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "National Sovereignty for Sale",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
+        "published": "Thu, 24 Dec 2026 15:30:01 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
+        "published": "Thu, 24 Dec 2026 15:28:18 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+        "published": "Thu, 24 Dec 2026 15:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks pare gains after final inflation print of the year",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
+        "published": "Thu, 24 Dec 2026 14:38:22 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Senate Passes Chip Curbs as Nvidia Fallout Widens",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-china-show-12-21-2026-video",
+        "published": "Mon, 21 Dec 2026 06:26:38 GMT"
       }
     ],
     "onvista – News": [
