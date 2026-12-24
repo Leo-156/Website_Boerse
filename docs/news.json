@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:47:55.749795+00:00",
+  "updated_at": "2026-12-24T00:57:39.229505+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -10,7 +10,7 @@
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Dow, S&P 500, Nasdaq: US-Börsen uneinheitlich – Seltene-Erden-Aktien legen zu",
+        "title": "Dow, S&P 500, Nasdaq: Wall Street schließt im Plus – Seltene-Erden-Aktien legen zu",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-jones-steigt-ueber-50.000-punkte-seltene-erden-aktien-legen-zu/100279949.html",
         "published": "Wed, 23 Dec 2026 19:09:00 GMT"
       },
@@ -126,15 +126,69 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-        "published": "Wed, 23 Dec 2026 11:33:12 GMT"
+        "title": "US and China Agree to Extend Trade Truce",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
+        "published": "Thu, 24 Dec 2026 00:49:59 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Stocks Extend Gains With Tech Shares Leading: Markets Wrap",
+        "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+        "published": "Wed, 23 Dec 2026 22:23:07 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+        "published": "Thu, 24 Dec 2026 00:06:52 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Latest Oil Market News and Analysis for Dec. 24",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+        "published": "Wed, 23 Dec 2026 23:10:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+        "published": "Wed, 23 Dec 2026 18:53:05 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
+        "published": "Wed, 23 Dec 2026 22:16:06 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+        "published": "Wed, 23 Dec 2026 13:22:28 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
         "published": "Tue, 22 Dec 2026 22:05:38 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
+        "published": "Wed, 23 Dec 2026 21:25:59 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+        "published": "Tue, 22 Dec 2026 23:55:51 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+        "published": "Wed, 23 Dec 2026 11:33:12 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -159,18 +213,6 @@
         "title": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
         "link": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
         "published": "Wed, 23 Dec 2026 03:49:04 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-        "published": "Wed, 23 Dec 2026 13:22:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
-        "published": "Wed, 23 Dec 2026 18:53:05 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -201,51 +243,15 @@
         "title": "Pepper International CEO Sees Bumpy Ride for Markets",
         "link": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
         "published": "Wed, 23 Dec 2026 17:53:56 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
-        "published": "Wed, 23 Dec 2026 17:24:55 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
-        "published": "Wed, 23 Dec 2026 17:21:47 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
-        "published": "Wed, 23 Dec 2026 17:10:02 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "What Makes A \"Nollywood\" Film?",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video",
-        "published": "Wed, 23 Dec 2026 17:09:52 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Grains and Soybeans Rise as Trade Remains Light Ahead of Holiday",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade",
-        "published": "Wed, 23 Dec 2026 04:26:32 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "European Stocks Extend Gains as Oil’s Pullback Boosts Cyclicals",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
-        "published": "Wed, 23 Dec 2026 08:22:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Private Credit Lenders Brace for More Defaults",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
-        "published": "Wed, 23 Dec 2026 16:05:38 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Beendet: Bis zu 150 € zum comdirect Pure Depot mit 100 € Amazon.de Gutschein plus 50 € Prämie",
+        "link": "https://www.onvista.de/news/2026/12-23-comdirect-pure-depot-100-euro-amazon-gutschein-plus-50-euro-praemie-von-comdirect-41122918-19-26580994",
+        "published": "Wed, 23 Dec 2026 23:00:54 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Weihnachtsrally nimmt Fahrt auf – Dax-Rekordhoch in Sicht",
@@ -281,12 +287,6 @@
         "title": "Dax setzt Weihnachtsrally fort - Freenet erhöht Prognose",
         "link": "https://www.onvista.de/news/2026/12-23-dax-setzt-weihnachtsrally-fort-freenet-erhoeht-prognose-41121301-19-26596306",
         "published": "Wed, 23 Dec 2026 09:56:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Bis zu 150 € zum comdirect Pure Depot: 100 € Amazon.de Gutschein plus 50 € Prämie",
-        "link": "https://www.onvista.de/news/2026/12-23-comdirect-pure-depot-100-euro-amazon-gutschein-plus-50-euro-praemie-von-comdirect-41122918-19-26580994",
-        "published": "Wed, 23 Dec 2026 09:27:37 +0100"
       },
       {
         "source": "onvista – News",
