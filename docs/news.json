@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:59:36.524598+00:00",
+  "updated_at": "2026-12-25T23:17:18.269366+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,18 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+        "published": "Fri, 25 Dec 2026 22:13:06 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Charley Ellis on the Power of Compounding",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+        "published": "Fri, 25 Dec 2026 22:01:32 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
         "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
         "published": "Fri, 25 Dec 2026 08:04:38 GMT"
@@ -189,36 +201,6 @@
         "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
         "published": "Thu, 24 Dec 2026 23:31:33 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-        "published": "Thu, 24 Dec 2026 10:31:09 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Bloomberg News Now",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-        "published": "Thu, 24 Dec 2026 20:00:49 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 24",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-        "published": "Wed, 23 Dec 2026 23:10:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-        "published": "Thu, 24 Dec 2026 03:02:48 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-        "published": "Thu, 24 Dec 2026 19:06:12 GMT"
       }
     ],
     "onvista – News": [
