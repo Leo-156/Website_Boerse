@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-25T05:52:27.749637+00:00",
+  "updated_at": "2026-12-25T12:41:52.662972+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "M&A-Markt: Das Jahr der Übernahmen – Was Experten 2027 für Deutschland erwarten",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html",
+        "published": "Fri, 25 Dec 2026 10:03:27 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Nikkei und Topix: Börsen in Japan und China im Minus – Techwerte belasten",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-boersen-in-japan-und-china-im-minus-techwerte-belasten/100280225.html",
+        "published": "Fri, 25 Dec 2026 09:46:17 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Musterdepot – Zukunftsdepot: Die Aktien dieser drei Versicherer könnten von KI profitieren",
@@ -109,32 +121,68 @@
         "title": "Luxushotel: Gesellschafter stimmen doch noch für Verkauf des Hotel Adlon",
         "link": "https://www.handelsblatt.com/finanzen/immobilien/luxushotel-gesellschafter-stimmen-fuer-verkauf-des-hotel-adlon/100279954.html",
         "published": "Wed, 23 Dec 2026 10:20:18 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Versicherung: Signal Iduna kappt Kundenportale aus Furcht vor Cyber-Angriff über die Feiertage",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-signal-iduna-kappt-kundenportale-aus-furcht-vor-cyber-angriff-ueber-die-feiertage/100279935.html",
-        "published": "Wed, 23 Dec 2026 09:27:04 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Nikkei und Topix: Asiatische Börsen uneinheitlich – US-Sanktionspläne setzen Tech-Werte unter Druck",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-uneinheitlich-raetseln-um-us-exportbeschraenkungen/100279883.html",
-        "published": "Wed, 23 Dec 2026 08:15:24 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-        "published": "Fri, 25 Dec 2026 05:08:12 GMT"
+        "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+        "published": "Fri, 25 Dec 2026 10:58:42 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
-        "published": "Fri, 25 Dec 2026 05:20:41 GMT"
+        "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+        "published": "Fri, 25 Dec 2026 11:10:06 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+        "published": "Fri, 25 Dec 2026 11:06:16 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+        "published": "Fri, 25 Dec 2026 10:41:03 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+        "published": "Fri, 25 Dec 2026 10:26:54 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
+        "published": "Fri, 25 Dec 2026 10:20:18 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+        "published": "Fri, 25 Dec 2026 09:00:27 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
+        "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+        "published": "Fri, 25 Dec 2026 09:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+        "published": "Fri, 25 Dec 2026 08:04:38 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+        "published": "Fri, 25 Dec 2026 05:08:12 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -147,12 +195,6 @@
         "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
         "published": "Thu, 24 Dec 2026 23:31:33 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
-        "published": "Thu, 24 Dec 2026 22:48:39 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -201,48 +243,6 @@
         "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
         "published": "Thu, 24 Dec 2026 18:14:50 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "‘Dunesday’ Boosts Holiday Box Office",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
-        "published": "Thu, 24 Dec 2026 17:54:07 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-        "published": "Thu, 24 Dec 2026 13:04:22 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-        "published": "Thu, 24 Dec 2026 05:28:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
-        "published": "Thu, 24 Dec 2026 15:18:18 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Stocks edge higher following US-China trade truce extension",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-        "published": "Thu, 24 Dec 2026 16:16:58 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
-        "published": "Thu, 24 Dec 2026 15:54:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
-        "published": "Thu, 24 Dec 2026 15:41:47 GMT"
       }
     ],
     "onvista – News": [
