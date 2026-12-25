@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-25T12:41:52.662972+00:00",
+  "updated_at": "2026-12-25T18:59:36.524598+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
+        "published": "Fri, 25 Dec 2026 15:00:24 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "M&A-Markt: Das Jahr der Übernahmen – Was Experten 2027 für Deutschland erwarten",
@@ -115,20 +121,14 @@
         "title": "Cyberangriff: Was Kontist-Kunden jetzt tun können, um an ihr Geld zu kommen",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-was-kontist-kunden-jetzt-tun-koennen-um-an-ihr-geld-zu-kommen/100278917.html",
         "published": "Wed, 23 Dec 2026 12:19:29 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Luxushotel: Gesellschafter stimmen doch noch für Verkauf des Hotel Adlon",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/luxushotel-gesellschafter-stimmen-fuer-verkauf-des-hotel-adlon/100279954.html",
-        "published": "Wed, 23 Dec 2026 10:20:18 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
-        "published": "Fri, 25 Dec 2026 10:58:42 GMT"
+        "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+        "published": "Fri, 25 Dec 2026 08:04:38 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -171,12 +171,6 @@
         "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
         "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
         "published": "Fri, 25 Dec 2026 09:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-        "published": "Fri, 25 Dec 2026 08:04:38 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -225,27 +219,15 @@
         "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
         "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
         "published": "Thu, 24 Dec 2026 19:06:12 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-        "published": "Thu, 24 Dec 2026 00:06:52 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-        "published": "Wed, 23 Dec 2026 22:23:07 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-        "published": "Thu, 24 Dec 2026 18:14:50 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Kurioser KI-Profiteur: Xerox-Aktie verdoppelt sich",
+        "link": "https://www.onvista.de/news/2026/12-25-kurioser-ki-profiteur-xerox-aktie-verdoppelt-sich-41121301-19-26596885",
+        "published": "Fri, 25 Dec 2026 14:06:56 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Geschäfts- und Quartalsberichte heute, 25.12.2026",
@@ -389,12 +371,6 @@
         "title": "Rheinmetall: Milliardenaufträge bewegen die Aktie kaum",
         "link": "https://www.onvista.de/news/2026/12-22-rheinmetall-milliardenauftraege-bewegen-die-aktie-kaum-40338625-19-26596042",
         "published": "Tue, 22 Dec 2026 16:49:59 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "SAP: Im Bereich um 180 Euro bietet sich ein Einstieg an",
-        "link": "https://www.onvista.de/news/2026/12-22-sap-im-bereich-um-180-euro-bietet-sich-ein-einstieg-an-40338625-19-26596043",
-        "published": "Tue, 22 Dec 2026 16:49:11 +0100"
       }
     ],
     "Börse Frankfurt – News": [
