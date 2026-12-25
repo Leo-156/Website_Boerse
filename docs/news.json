@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:13:10.897795+00:00",
+  "updated_at": "2026-12-25T00:12:17.410586+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,24 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+        "published": "Thu, 24 Dec 2026 23:31:33 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+        "published": "Thu, 24 Dec 2026 22:48:39 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+        "published": "Thu, 24 Dec 2026 10:31:09 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Bloomberg News Now",
         "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
         "published": "Thu, 24 Dec 2026 20:00:49 GMT"
@@ -165,12 +183,6 @@
         "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
         "published": "Thu, 24 Dec 2026 18:14:50 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-        "published": "Thu, 24 Dec 2026 10:31:09 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -231,18 +243,6 @@
         "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
         "published": "Thu, 24 Dec 2026 15:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Stocks pare gains after final inflation print of the year",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
-        "published": "Thu, 24 Dec 2026 14:38:22 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Senate Passes Chip Curbs as Nvidia Fallout Widens",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-china-show-12-21-2026-video",
-        "published": "Mon, 21 Dec 2026 06:26:38 GMT"
       }
     ],
     "onvista – News": [
