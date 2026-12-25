@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:12:17.410586+00:00",
+  "updated_at": "2026-12-25T05:52:27.749637+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,24 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+        "published": "Fri, 25 Dec 2026 05:08:12 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+        "published": "Fri, 25 Dec 2026 05:20:41 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+        "published": "Fri, 25 Dec 2026 00:22:02 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
         "published": "Thu, 24 Dec 2026 23:31:33 GMT"
@@ -225,27 +243,21 @@
         "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
         "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
         "published": "Thu, 24 Dec 2026 15:41:47 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "National Sovereignty for Sale",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
-        "published": "Thu, 24 Dec 2026 15:30:01 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
-        "published": "Thu, 24 Dec 2026 15:28:18 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-        "published": "Thu, 24 Dec 2026 15:00:00 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Geschäfts- und Quartalsberichte heute, 25.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-25-finanzberichte-heute-25-12-2026-41121301-19-26596832",
+        "published": "Fri, 25 Dec 2026 06:10:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  25.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-25-dividendenalarm-heute-25-12-2026-41121301-19-26596830",
+        "published": "Fri, 25 Dec 2026 06:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "comdirect Girokonto: 250 € Prämie plus 3,25 % Zinsen auf das Tagesgeld",
@@ -383,18 +395,6 @@
         "title": "SAP: Im Bereich um 180 Euro bietet sich ein Einstieg an",
         "link": "https://www.onvista.de/news/2026/12-22-sap-im-bereich-um-180-euro-bietet-sich-ein-einstieg-an-40338625-19-26596043",
         "published": "Tue, 22 Dec 2026 16:49:11 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Trotz Milliardenchance in China bleibt Intels Aktie teuer",
-        "link": "https://www.onvista.de/news/2026/12-22-trotz-milliardenchance-in-china-bleibt-intels-aktie-teuer-40338625-19-26596052",
-        "published": "Tue, 22 Dec 2026 16:12:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "SpaceX: Das KI-Geschäft ist für die Aktie entscheidend",
-        "link": "https://www.onvista.de/news/2026/12-22-spacex-das-ki-geschaeft-ist-fuer-die-aktie-entscheidend-40338625-19-26596055",
-        "published": "Tue, 22 Dec 2026 16:10:28 +0100"
       }
     ],
     "Börse Frankfurt – News": [
