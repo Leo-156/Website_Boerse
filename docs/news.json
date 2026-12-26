@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:56:31.814229+00:00",
+  "updated_at": "2026-12-26T19:48:25.156343+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -124,6 +124,18 @@
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Christmas Saturday Special",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+        "published": "Sat, 26 Dec 2026 17:51:31 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+        "published": "Sat, 26 Dec 2026 15:56:42 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
