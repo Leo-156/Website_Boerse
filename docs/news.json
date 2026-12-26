@@ -1,16 +1,34 @@
 {
-  "updated_at": "2026-12-26T09:46:56.186255+00:00",
+  "updated_at": "2026-12-26T15:56:31.814229+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Versicherung: Zu knapp kalkuliert – Cyberversicherer müssen Preise erhöhen",
+        "title": "Börse: Warum Strategen auch 2027 auf Japan setzen",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html",
+        "published": "Sat, 26 Dec 2026 15:00:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Silberpreis: Schafft Silber das Comeback nach dem Crash?",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/silberpreis-schafft-silber-das-comeback-nach-dem-crash/100273680.html",
+        "published": "Sat, 26 Dec 2026 14:00:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Euro: Gekommen, um zu bleiben – 25 Jahre Euro-Bargeld",
+        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/euro-gekommen-um-zu-bleiben-25-jahre-euro-bargeld/100280306.html",
+        "published": "Sat, 26 Dec 2026 10:56:58 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Versicherung: Wie die aktuelle Angriffswelle den Markt für Cyberversicherungen verändert",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
         "published": "Sat, 26 Dec 2026 09:01:36 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Interview: Metzler-Chef Gerhard Wiesheu: „Wir brauchen noch härtere Rentenreformen“",
+        "title": "Interview: Metzler-Chef Gerhard Wiesheu: „Im Prinzip agieren die Vereinigten Staaten wie ein Hedgefonds“",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/privatbank-metzler-chef-gerhard-wiesheu-ich-sehe-keine-apokalypse/100274007.html",
         "published": "Sat, 26 Dec 2026 08:01:34 GMT"
       },
@@ -103,27 +121,27 @@
         "title": "Dax aktuell: Dax setzt seine Gewinnserie fort – und schließt über der 26.000-Punkte-Marke",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-ueber-26.000-punkten/100279912.html",
         "published": "Wed, 23 Dec 2026 16:59:48 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Rohstoff: Russlands Öl- und Gaseinnahmen dürften trotz hoher Energiepreise spürbar fallen",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoff-russlands-oel-und-gaseinnahmen-duerften-spuerbar-fallen/100279969.html",
-        "published": "Wed, 23 Dec 2026 16:37:02 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Landesbank: Helaba trennt sich überraschend von Risikochefin",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/landesbank-helaba-trennt-sich-ueberraschend-von-risikochefin/100280027.html",
-        "published": "Wed, 23 Dec 2026 15:34:10 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "PCE-Index: Wichtigstes Inflationsmaß der Fed sinkt nicht – Kern-Teuerung steigt sogar",
-        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/pce-index-wichtigstes-inflationsmass-der-fed-sinkt-nicht/100279996.html",
-        "published": "Wed, 23 Dec 2026 13:32:16 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+        "published": "Sat, 26 Dec 2026 14:43:11 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+        "published": "Sat, 26 Dec 2026 13:49:43 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+        "published": "Sat, 26 Dec 2026 12:50:24 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
@@ -132,27 +150,9 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
-        "published": "Sat, 26 Dec 2026 03:42:02 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-        "published": "Sat, 26 Dec 2026 01:32:40 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
         "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
         "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
         "published": "Sat, 26 Dec 2026 04:13:19 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-        "published": "Sat, 26 Dec 2026 00:01:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -165,42 +165,6 @@
         "title": "Charley Ellis on the Power of Compounding",
         "link": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
         "published": "Fri, 25 Dec 2026 22:01:32 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-        "published": "Fri, 25 Dec 2026 08:04:38 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-        "published": "Fri, 25 Dec 2026 11:10:06 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-        "published": "Fri, 25 Dec 2026 11:06:16 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
-        "published": "Fri, 25 Dec 2026 10:41:03 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
-        "published": "Fri, 25 Dec 2026 10:26:54 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
-        "published": "Fri, 25 Dec 2026 10:20:18 GMT"
       }
     ],
     "onvista – News": [
