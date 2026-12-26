@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:17:18.269366+00:00",
+  "updated_at": "2026-12-26T03:09:49.378156+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,18 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+        "published": "Sat, 26 Dec 2026 01:32:40 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+        "published": "Sat, 26 Dec 2026 00:01:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
         "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
         "published": "Fri, 25 Dec 2026 22:13:06 GMT"
@@ -195,12 +207,6 @@
         "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
         "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
         "published": "Fri, 25 Dec 2026 00:22:02 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
-        "published": "Thu, 24 Dec 2026 23:31:33 GMT"
       }
     ],
     "onvista – News": [
