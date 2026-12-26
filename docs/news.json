@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-26T03:09:49.378156+00:00",
+  "updated_at": "2026-12-26T09:46:56.186255+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Versicherung: Zu knapp kalkuliert – Cyberversicherer müssen Preise erhöhen",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
+        "published": "Sat, 26 Dec 2026 09:01:36 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Interview: Metzler-Chef Gerhard Wiesheu: „Wir brauchen noch härtere Rentenreformen“",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/privatbank-metzler-chef-gerhard-wiesheu-ich-sehe-keine-apokalypse/100274007.html",
+        "published": "Sat, 26 Dec 2026 08:01:34 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
@@ -109,26 +121,32 @@
         "title": "PCE-Index: Wichtigstes Inflationsmaß der Fed sinkt nicht – Kern-Teuerung steigt sogar",
         "link": "https://www.handelsblatt.com/finanzen/geldpolitik/pce-index-wichtigstes-inflationsmass-der-fed-sinkt-nicht/100279996.html",
         "published": "Wed, 23 Dec 2026 13:32:16 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Gold: Australien verkauft Gold: Gibt es eine Trendwende bei den Zentralbanken?",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/gold-australien-verkauft-gold-trendwende-bei-zentralbanken/100278977.html",
-        "published": "Wed, 23 Dec 2026 13:32:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Cyberangriff: Was Kontist-Kunden jetzt tun können, um an ihr Geld zu kommen",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-was-kontist-kunden-jetzt-tun-koennen-um-an-ihr-geld-zu-kommen/100278917.html",
-        "published": "Wed, 23 Dec 2026 12:19:29 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+        "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+        "published": "Sat, 26 Dec 2026 08:46:02 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+        "published": "Sat, 26 Dec 2026 03:42:02 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
         "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
         "published": "Sat, 26 Dec 2026 01:32:40 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+        "published": "Sat, 26 Dec 2026 04:13:19 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -183,30 +201,6 @@
         "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
         "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
         "published": "Fri, 25 Dec 2026 10:20:18 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
-        "published": "Fri, 25 Dec 2026 09:00:27 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
-        "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
-        "published": "Fri, 25 Dec 2026 09:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-        "published": "Fri, 25 Dec 2026 05:08:12 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-        "published": "Fri, 25 Dec 2026 00:22:02 GMT"
       }
     ],
     "onvista – News": [
