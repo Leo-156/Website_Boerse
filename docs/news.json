@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T16:07:11.637134+00:00",
+  "updated_at": "2026-12-27T20:36:43.343164+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html",
+        "published": "Sun, 27 Dec 2026 17:13:10 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geschäftskunden: Qonto, Kontist, Revolut – Fintechs drängen ins Business Banking",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/geschaeftskunden-qonto-kontist-revolut-fintechs-draengen-ins-business-banking/100274173.html",
+        "published": "Sun, 27 Dec 2026 16:17:40 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Geldanlage: Rally an Spaniens Aktienmarkt – auch nach dem Regierungswechsel?",
@@ -109,21 +121,15 @@
         "title": "Geld. Leben. Looman.: Gänsekeule, Glühwein, Geldüberfall – lassen Sie sich nicht auf Streit ums „Vorab-Erbe“﻿ ein!",
         "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/erbschaft-gaensekeule-gluehwein-geldueberfall-der-streit-ums-vorab-erbe/100274830.html",
         "published": "Thu, 24 Dec 2026 10:56:56 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Schenkungsteuer: Von Luxushandtasche bis Verlobungsring – wie teure Geschenke zur Steuerfalle werden",
-        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/schenkungsteuer-so-werden-die-weihnachtsgeschenke-zur-steuerfalle/100102249.html",
-        "published": "Thu, 24 Dec 2026 10:15:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Heizen: Die Angst vor hohen Gaspreisen treibt die Menschen zur Wärmepumpe – auch im Altbau",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/heizen-die-angst-vor-hohen-gaspreisen-treibt-die-menschen-zur-waermepumpe/100279757.html",
-        "published": "Thu, 24 Dec 2026 09:43:52 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Christmas Sunday Special",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+        "published": "Sun, 27 Dec 2026 16:44:22 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
@@ -153,12 +159,6 @@
         "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
         "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
         "published": "Sun, 27 Dec 2026 04:15:02 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Christmas Saturday Special",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-        "published": "Sat, 26 Dec 2026 17:51:31 GMT"
       }
     ],
     "onvista – News": [
