@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-26T23:09:20.976702+00:00",
+  "updated_at": "2026-12-27T02:29:55.872211+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
+        "published": "Sun, 27 Dec 2026 00:32:21 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Börse: Warum Strategen auch 2027 auf Japan setzen",
@@ -115,15 +121,15 @@
         "title": "Deep Read: Skandale bei den Volksbanken – „Wir wollen raus aus den Schlagzeilen“",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/volksbanken-die-krise-der-bodenstaendigen/100279286.html",
         "published": "Wed, 23 Dec 2026 18:33:19 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dax aktuell: Dax setzt seine Gewinnserie fort – und schließt über der 26.000-Punkte-Marke",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-ueber-26.000-punkten/100279912.html",
-        "published": "Wed, 23 Dec 2026 16:59:48 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+        "published": "Sat, 26 Dec 2026 23:56:56 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "Christmas Saturday Special",
