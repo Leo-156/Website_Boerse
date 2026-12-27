@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T02:29:55.872211+00:00",
+  "updated_at": "2026-12-27T09:12:59.812099+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Aktien: Wie die Gen Z Geld ausgibt – und wie Anleger davon profitieren können",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-wie-die-gen-z-geld-ausgibt-und-wie-anleger-davon-profitieren/100274351.html",
+        "published": "Sun, 27 Dec 2026 08:16:46 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Miete, Bauzins und Kaufpreis – so entwickelt sich der Markt 2027",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-trends-2027-so-entwickeln-sich-miete-bauzins-und-kaufpreis/100272267.html",
+        "published": "Sun, 27 Dec 2026 07:00:00 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
@@ -109,26 +121,26 @@
         "title": "Dow, S&P 500, Nasdaq: Wall Street schließt im Plus – Seltene-Erden-Aktien legen zu",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-jones-steigt-ueber-50.000-punkte-seltene-erden-aktien-legen-zu/100279949.html",
         "published": "Wed, 23 Dec 2026 19:09:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "USA: Emirate ziehen sich aus Trumps Krypto-Firma zurück",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/usa-emirate-ziehen-sich-aus-trumps-krypto-firma-zurueck/100280046.html",
-        "published": "Wed, 23 Dec 2026 18:53:49 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Deep Read: Skandale bei den Volksbanken – „Wir wollen raus aus den Schlagzeilen“",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/volksbanken-die-krise-der-bodenstaendigen/100279286.html",
-        "published": "Wed, 23 Dec 2026 18:33:19 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
-        "published": "Sat, 26 Dec 2026 23:56:56 GMT"
+        "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+        "published": "Sun, 27 Dec 2026 08:19:36 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Botswana Minister on De Beers and Diamond Outlook",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+        "published": "Sun, 27 Dec 2026 05:00:32 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+        "published": "Sun, 27 Dec 2026 04:15:02 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -159,18 +171,6 @@
         "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
         "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
         "published": "Sat, 26 Dec 2026 12:50:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
-        "published": "Sat, 26 Dec 2026 08:46:02 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-        "published": "Sat, 26 Dec 2026 04:13:19 GMT"
       }
     ],
     "onvista – News": [
