@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-27T09:12:59.812099+00:00",
+  "updated_at": "2026-12-27T16:07:11.637134+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Rally an Spaniens Aktienmarkt – auch nach dem Regierungswechsel?",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-rally-an-spaniens-aktienmarkt-auch-nach-dem-regierungswechsel/100278214.html",
+        "published": "Sun, 27 Dec 2026 15:43:27 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Deutsche Investoren blenden US-Risiken aus",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html",
+        "published": "Sun, 27 Dec 2026 15:16:22 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
+        "published": "Sun, 27 Dec 2026 13:24:53 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Goldpreis: So könnte Gold 2027 performen",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/goldpreis-nach-den-kursverlusten-kann-sich-gold-2027-erholen/100273677.html",
+        "published": "Sun, 27 Dec 2026 09:55:56 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Aktien: Wie die Gen Z Geld ausgibt – und wie Anleger davon profitieren können",
@@ -13,12 +37,6 @@
         "title": "Immobilien: Miete, Bauzins und Kaufpreis – so entwickelt sich der Markt 2027",
         "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-trends-2027-so-entwickeln-sich-miete-bauzins-und-kaufpreis/100272267.html",
         "published": "Sun, 27 Dec 2026 07:00:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
-        "published": "Sun, 27 Dec 2026 00:32:21 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -103,27 +121,21 @@
         "title": "Heizen: Die Angst vor hohen Gaspreisen treibt die Menschen zur Wärmepumpe – auch im Altbau",
         "link": "https://www.handelsblatt.com/finanzen/immobilien/heizen-die-angst-vor-hohen-gaspreisen-treibt-die-menschen-zur-waermepumpe/100279757.html",
         "published": "Thu, 24 Dec 2026 09:43:52 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Nikkei und Topix: Asien-Börsen nach verlängertem Handelsabkommen zwischen USA und China im Aufwind",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asien-boersen-nach-verlaengertem-handelsabkommen-im-aufwind/100280118.html",
-        "published": "Thu, 24 Dec 2026 08:58:58 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Cyberbedrohung: Finanzfirmen schränken vor Weihnachten ihre Digitaldienste ein",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html",
-        "published": "Wed, 23 Dec 2026 19:13:34 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dow, S&P 500, Nasdaq: Wall Street schließt im Plus – Seltene-Erden-Aktien legen zu",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-jones-steigt-ueber-50.000-punkte-seltene-erden-aktien-legen-zu/100279949.html",
-        "published": "Wed, 23 Dec 2026 19:09:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+        "published": "Sun, 27 Dec 2026 14:52:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Food and Dining Trends to Watch in 2027",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
+        "published": "Sun, 27 Dec 2026 13:59:22 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
@@ -147,33 +159,15 @@
         "title": "Christmas Saturday Special",
         "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
         "published": "Sat, 26 Dec 2026 17:51:31 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
-        "published": "Sat, 26 Dec 2026 15:56:42 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
-        "published": "Sat, 26 Dec 2026 14:43:11 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
-        "published": "Sat, 26 Dec 2026 13:49:43 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
-        "published": "Sat, 26 Dec 2026 12:50:24 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Die Märkte bieten wieder Potenzial - auf gleich drei Zeitebenen",
+        "link": "https://www.onvista.de/news/2026/12-27-die-maerkte-bieten-wieder-potenzial-auf-gleich-drei-zeitebenen-40338625-19-26597289",
+        "published": "Sun, 27 Dec 2026 16:46:44 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Kurioser KI-Profiteur: Xerox-Aktie verdoppelt sich",
@@ -317,12 +311,6 @@
         "title": "PVA Tepla: Wo die Aktie einen Boden finden könnte",
         "link": "https://www.onvista.de/news/2026/12-22-pva-tepla-wo-die-aktie-einen-boden-finden-koennte-40338625-19-26596040",
         "published": "Tue, 22 Dec 2026 16:51:08 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Rheinmetall: Milliardenaufträge bewegen die Aktie kaum",
-        "link": "https://www.onvista.de/news/2026/12-22-rheinmetall-milliardenauftraege-bewegen-die-aktie-kaum-40338625-19-26596042",
-        "published": "Tue, 22 Dec 2026 16:49:59 +0100"
       }
     ],
     "Börse Frankfurt – News": [
