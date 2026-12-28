@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-28T00:13:46.895157+00:00",
+  "updated_at": "2026-12-28T06:23:06.977414+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Nikkei, Topix, CSI 300: Asiens Börsen schwächeln – US-Chip-Gesetz belastet Technologiewerte",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-schwaecheln-us-chip-gesetz-belastet-technologiewerte/100280527.html",
+        "published": "Mon, 28 Dec 2026 04:47:09 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
@@ -115,20 +121,20 @@
         "title": "Immobilien: Vorbild Bayreuth? Günstige Mieten werden zur Herausforderung",
         "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-vorbild-bayreuth-guenstige-mieten-werden-zur-herausforderung/100274093.html",
         "published": "Thu, 24 Dec 2026 11:55:48 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geld. Leben. Looman.: Gänsekeule, Glühwein, Geldüberfall – lassen Sie sich nicht auf Streit ums „Vorab-Erbe“﻿ ein!",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/erbschaft-gaensekeule-gluehwein-geldueberfall-der-streit-ums-vorab-erbe/100274830.html",
-        "published": "Thu, 24 Dec 2026 10:56:56 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-        "published": "Mon, 28 Dec 2026 00:06:55 GMT"
+        "title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+        "published": "Sun, 27 Dec 2026 22:04:48 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+        "published": "Mon, 28 Dec 2026 05:36:29 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -138,9 +144,39 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-        "published": "Sun, 27 Dec 2026 22:04:48 GMT"
+        "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+        "published": "Mon, 28 Dec 2026 01:30:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+        "published": "Mon, 28 Dec 2026 00:06:55 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+        "published": "Mon, 28 Dec 2026 00:41:46 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Megaspeed Has Until February on Criminal Charges",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
+        "published": "Mon, 28 Dec 2026 04:16:21 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+        "published": "Mon, 28 Dec 2026 02:45:57 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
+        "published": "Mon, 28 Dec 2026 02:43:06 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -180,12 +216,6 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
-        "published": "Sun, 27 Dec 2026 19:38:01 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
         "title": "Christmas Sunday Special",
         "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
         "published": "Sun, 27 Dec 2026 16:44:22 GMT"
@@ -207,21 +237,21 @@
         "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
         "link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
         "published": "Sun, 27 Dec 2026 08:19:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Botswana Minister on De Beers and Diamond Outlook",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
-        "published": "Sun, 27 Dec 2026 05:00:32 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-        "published": "Sun, 27 Dec 2026 04:15:02 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Geschäfts- und Quartalsberichte heute, 28.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-28-finanzberichte-heute-28-12-2026-41121301-19-26597382",
+        "published": "Mon, 28 Dec 2026 06:10:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  28.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-28-dividendenalarm-heute-28-12-2026-41121301-19-26597379",
+        "published": "Mon, 28 Dec 2026 06:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Die Märkte bieten wieder Potenzial - auf gleich drei Zeitebenen",
@@ -359,18 +389,6 @@
         "title": "Dollar General: Ich sehe wenig Spielraum über 150 Dollar",
         "link": "https://www.onvista.de/news/2026/12-22-dollar-general-ich-sehe-wenig-spielraum-ueber-150-dollar-40338625-19-26596051",
         "published": "Tue, 22 Dec 2026 20:26:38 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax steigt trotz Tech-Schwäche, bleibt aber unter 26.000 Punkten",
-        "link": "https://www.onvista.de/news/2026/12-22-dax-steigt-trotz-tech-schwaeche-bleibt-aber-unter-26-000-punkten-41121301-19-26596093",
-        "published": "Tue, 22 Dec 2026 17:50:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "PVA Tepla: Wo die Aktie einen Boden finden könnte",
-        "link": "https://www.onvista.de/news/2026/12-22-pva-tepla-wo-die-aktie-einen-boden-finden-koennte-40338625-19-26596040",
-        "published": "Tue, 22 Dec 2026 16:51:08 +0100"
       }
     ],
     "Börse Frankfurt – News": [
