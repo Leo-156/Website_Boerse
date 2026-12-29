@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-29T00:51:23.468938+00:00",
+  "updated_at": "2026-12-29T07:46:06.318487+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Zinsen rauf, Preise runter – das Eigenheim wird erschwinglicher",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-zinsen-rauf-preise-runter-das-eigenheim-wird-erschwinglicher/100279792.html",
+        "published": "Tue, 29 Dec 2026 07:17:19 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Naturgefahren: Versicherer schätzen Schäden durch Unwetter auf 4,2 Milliarden Euro",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/naturgefahren-versicherer-schaetzen-schaeden-durch-unwetter-auf-42-milliarden-euro/100280775.html",
+        "published": "Tue, 29 Dec 2026 06:12:53 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Nikkei, Topix, CSI 300: Asiens Börsen im Plus – Erleichterung über ausbleibende Kuba-Eskalation",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-im-plus-erleichterung-ueber-ausbleibende-kuba-eskalation/100280742.html",
+        "published": "Tue, 29 Dec 2026 04:18:52 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Börsen: Wo dürften die Zinsen 2027 weiter steigen – und wo nicht?",
+        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/boersen-wo-duerften-die-zinsen-2027-weiter-steigen-und-wo-nicht/100274415.html",
+        "published": "Tue, 29 Dec 2026 03:00:00 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Märkte Insight: Was Anleger aus den Kurszielen für den S&P 500 lernen können",
@@ -64,12 +88,6 @@
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Finanzamt: Das ändert sich 2027 bei der Steuer",
-        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/finanzamt-diese-steueraenderungen-sollten-sie-fuer-2027-kennen/100267240.html",
-        "published": "Mon, 28 Dec 2026 08:46:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
         "title": "Cybersicherheit: Gemeinsamer Dienstleister – Sicherheitsvorfälle bei GLS Bank und Banker-Gewerkschaft",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-sicherheitsvorfaelle-bei-gls-bank-und-banker-gewerkschaft/100280564.html",
         "published": "Mon, 28 Dec 2026 08:39:54 GMT"
@@ -89,8 +107,8 @@
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/us-boersen-welche-chancen-und-risiken-erwarten-anleger-2027/100274495.html",
-        "published": "Mon, 28 Dec 2026 06:47:00 GMT"
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien-welche-chancen-und-risiken-erwarten-anleger-2027-an-den-us-boersen/100274495.html",
+        "published": "Tue, 29 Dec 2026 07:08:00 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -103,32 +121,44 @@
         "title": "Geldanlage: Rally an Spaniens Aktienmarkt – auch nach dem Regierungswechsel?",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-rally-an-spaniens-aktienmarkt-auch-nach-dem-regierungswechsel/100278214.html",
         "published": "Sun, 27 Dec 2026 15:43:27 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Märkte Insight: Deutsche Investoren blenden US-Risiken aus",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html",
-        "published": "Sun, 27 Dec 2026 15:16:22 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
-        "published": "Sun, 27 Dec 2026 13:24:53 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Goldpreis: So könnte Gold 2027 performen",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/gold-wie-sich-der-goldpreis-2027-entwickeln-koennte/100273677.html",
-        "published": "Mon, 28 Dec 2026 06:33:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Asian Equities Advance on Tech, Dollar Weakens: Markets Wrap",
+        "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+        "published": "Tue, 29 Dec 2026 00:07:45 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks Advance as Tech Leads, Treasuries Decline: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
         "published": "Mon, 28 Dec 2026 22:17:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Trump’s Cuba Strikes Test US Primacy",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
+        "published": "Tue, 29 Dec 2026 06:48:51 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+        "published": "Tue, 29 Dec 2026 06:47:40 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Tata Trusts Face Jan. 15 Deadline to Sort Internal Disputes",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes",
+        "published": "Mon, 28 Dec 2026 15:06:59 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+        "published": "Tue, 29 Dec 2026 05:24:21 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -138,9 +168,63 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-        "published": "Tue, 29 Dec 2026 00:07:45 GMT"
+        "title": "China Property Tycoon’s Tax Bill Is Worth More Than Her Company",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company",
+        "published": "Tue, 29 Dec 2026 04:48:13 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "China States Opposition to US Strikes on Cuba",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
+        "published": "Tue, 29 Dec 2026 04:32:57 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+        "published": "Tue, 29 Dec 2026 03:58:23 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+        "published": "Tue, 29 Dec 2026 03:29:04 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+        "published": "Tue, 29 Dec 2026 03:19:56 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+        "published": "Tue, 29 Dec 2026 02:46:48 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+        "published": "Tue, 29 Dec 2026 02:37:28 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nifty Likely to be Sideways Till March, Emkay Says",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
+        "published": "Tue, 29 Dec 2026 02:32:37 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Cuban President Warns of Being Dragged Into War",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video",
+        "published": "Tue, 29 Dec 2026 02:19:31 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+        "published": "Tue, 29 Dec 2026 02:14:44 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -159,93 +243,27 @@
         "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
         "link": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
         "published": "Mon, 28 Dec 2026 08:29:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-        "published": "Sun, 27 Dec 2026 22:04:48 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-        "published": "Mon, 28 Dec 2026 09:37:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "World is in a transitional moment: NASDAQ’s Friedman",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
-        "published": "Mon, 28 Dec 2026 20:39:35 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
-        "published": "Mon, 28 Dec 2026 20:21:17 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 28",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-        "published": "Sun, 27 Dec 2026 23:05:58 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
-        "published": "Mon, 28 Dec 2026 14:58:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-        "published": "Mon, 28 Dec 2026 00:06:55 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
-        "published": "Mon, 28 Dec 2026 18:58:41 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video",
-        "published": "Mon, 28 Dec 2026 18:34:01 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
-        "published": "Mon, 28 Dec 2026 18:13:39 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-28/cuba-always-posed-a-national-security-threat-gen-clark-video",
-        "published": "Mon, 28 Dec 2026 17:44:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Operational Questions Emerge on Cuba Strike",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video",
-        "published": "Mon, 28 Dec 2026 17:42:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
-        "published": "Mon, 28 Dec 2026 17:42:15 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
-        "published": "Mon, 28 Dec 2026 17:10:19 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Dax wird nach Gewinnserie kaum verändert erwartet",
+        "link": "https://www.onvista.de/news/2026/12-29-dax-wird-nach-gewinnserie-kaum-veraendert-erwartet-41121301-19-26597875",
+        "published": "Tue, 29 Dec 2026 08:05:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Geschäfts- und Quartalsberichte heute, 29.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-29-finanzberichte-heute-29-12-2026-41121301-19-26597813",
+        "published": "Tue, 29 Dec 2026 06:10:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  29.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-29-dividendenalarm-heute-29-12-2026-41121301-19-26597809",
+        "published": "Tue, 29 Dec 2026 06:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Dax im Plus trotz Kuba-Konflikt – Rheinmetall an der Spitze",
@@ -377,24 +395,6 @@
         "title": "Dax steuert auf fünften Gewinntag in Folge zu",
         "link": "https://www.onvista.de/news/2026/12-23-dax-steuert-auf-fuenften-gewinntag-in-folge-zu-41121301-19-26596252",
         "published": "Wed, 23 Dec 2026 08:03:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Geschäfts- und Quartalsberichte heute, 23.12.2026",
-        "link": "https://www.onvista.de/news/2026/12-23-finanzberichte-heute-23-12-2026-41121301-19-26596198",
-        "published": "Wed, 23 Dec 2026 06:10:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dividendenkalender heute,  23.12.2026",
-        "link": "https://www.onvista.de/news/2026/12-23-dividendenalarm-heute-23-12-2026-41121301-19-26596195",
-        "published": "Wed, 23 Dec 2026 06:00:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "S&P stuft Nvidia ab - Aktie sinkt über vier Prozent",
-        "link": "https://www.onvista.de/news/2026/12-22-s-p-stuft-nvidia-ab-aktie-sinkt-ueber-vier-prozent-41121301-19-26596146",
-        "published": "Tue, 22 Dec 2026 20:45:36 +0100"
       }
     ],
     "Börse Frankfurt – News": [
@@ -468,9 +468,9 @@
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
-        "published": "Mon, 28 Dec 2026 18:15:45 +0100"
+        "title": "Marktbericht: Deutsche Aktien weiter gefragt",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+        "published": "Tue, 29 Dec 2026 07:35:07 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
