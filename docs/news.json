@@ -1,7 +1,61 @@
 {
-  "updated_at": "2026-12-30T02:39:30.337157+00:00",
+  "updated_at": "2026-12-30T09:51:27.335067+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Konjunktur: 3,4 Prozent – Spaniens Inflationsrate fällt zum Jahresende unerwartet stark",
+        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/konjunktur-spaniens-inflationsrate-faellt-unerwartet-stark/100281050.html",
+        "published": "Wed, 30 Dec 2026 09:34:35 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Dax aktuell: Dax vor achtem Gewinntag in Folge – Euro fällt auf tiefsten Stand seit Mai 2025",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-vor-achtem-gewinntag-in-folge-euro-geraet-unter-druck/100281042.html",
+        "published": "Wed, 30 Dec 2026 09:08:41 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Gesundheit: Krankenkassen lehnen „Strafgebühren“ für Patienten ab",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/gesundheit-krankenkassen-lehnen-strafgebuehren-fuer-patienten-ab/100281046.html",
+        "published": "Wed, 30 Dec 2026 09:06:33 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Wie Gutverdiener ihr Altersvorsorgedepot noch besser machen",
+        "link": "https://www.handelsblatt.com/finanzen/vorsorge/versicherung/altersvorsorgedepot-wie-gutverdiener-am-besten-fuer-die-rente-vorsorgen-koennen/100256477.html",
+        "published": "Wed, 30 Dec 2026 06:42:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Nikkei, Kospi, CSI 300: Asiens Börsen uneinheitlich – Sorgen über Cyberangriffe belasten Tech-Werte",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-kospi-csi-300-asiens-boersen-uneinheitlich-sorgen-ueber-cyberangriffe-belasten-tech-werte/100280995.html",
+        "published": "Wed, 30 Dec 2026 04:22:23 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Steigen die Renditen von Staatsanleihen 2027 weiter?",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/anleihen/geldanlage-steigen-die-renditen-von-staatsanleihen-2027-weiter/100274492.html",
+        "published": "Wed, 30 Dec 2026 03:00:26 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Deep Read: So verändern 12.000 neue Millionäre San Francisco",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-so-veraendern-12.000-neue-ki-millionaere-san-francisco/100276908.html",
+        "published": "Wed, 30 Dec 2026 07:48:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Warum steigen Aktienkurse in der Rezession und fallen im Boom?",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-steigen-aktienkurse-in-der-rezession-und-fallen-im-boom/100256215.html",
+        "published": "Wed, 30 Dec 2026 03:00:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Droht eine Pleitewelle am Immobilienmarkt, Herr Bergmann?",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-droht-eine-pleitewelle-am-immobilienmarkt-herr-bergmann/100272266.html",
+        "published": "Wed, 30 Dec 2026 02:58:45 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen erneut mit Verlusten – KI- und Chip-Sorgen",
@@ -28,9 +82,9 @@
       },
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Aktien, Anleihen, Bitcoin: Das wurde 2026 aus 100.000 Euro Startkapital",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
-        "published": "Tue, 29 Dec 2026 16:04:47 GMT"
+        "title": "Aktien, Anleihen, Bitcoin: Die große Handelsblatt-Bilanz: Das wurde in diesem Jahr aus 100.000 Euro Startkapital",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-was-wurde-2026-aus-100.000-euro-startkapital/100274066.html",
+        "published": "Wed, 30 Dec 2026 06:35:00 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -67,74 +121,32 @@
         "title": "Nikkei, Topix, CSI 300: Ausbleiben einer Eskalation im Kuba-Konflikt stützt Asiens Börsen",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-ausbleiben-einer-eskalation-im-kuba-konflikt-stuetzt-asiens-boersen/100280742.html",
         "published": "Tue, 29 Dec 2026 08:42:28 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Altersvorsorge: Die Tücken des Altersvorsorgedepots im Erbfall",
-        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-das-sollten-erben-beim-neuen-altersvorsorgedepot-beachten/100267569.html",
-        "published": "Tue, 29 Dec 2026 07:45:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Immobilien: Zinsen rauf, Preise runter – das Eigenheim wird erschwinglicher",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wo-der-immobilienkauf-jetzt-wieder-in-reichweite-rueckt/100279792.html",
-        "published": "Tue, 29 Dec 2026 10:21:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Naturgefahren: Versicherer schätzen Schäden durch Unwetter auf 4,2 Milliarden Euro",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/naturgefahren-versicherer-schaetzen-schaeden-durch-unwetter-auf-42-milliarden-euro/100280775.html",
-        "published": "Tue, 29 Dec 2026 06:12:53 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Börsen: Wo dürften die Zinsen 2027 weiter steigen – und wo nicht?",
-        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/boersen-wo-duerften-die-zinsen-2027-weiter-steigen-und-wo-nicht-01/100274415.html",
-        "published": "Tue, 29 Dec 2026 08:22:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Märkte Insight: Was Anleger aus den Kurszielen für den S&P 500 lernen können",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktien-was-anleger-aus-den-kurszielen-von-analysten-lernen-koennen/100279073.html",
-        "published": "Mon, 28 Dec 2026 17:12:35 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html",
-        "published": "Mon, 28 Dec 2026 16:50:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Cybersicherheit: Karten und Online-Zugänge teils gesperrt: Hackerangriffe auf Finanzfirmen sorgen weiter für Störungen",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html",
-        "published": "Mon, 28 Dec 2026 16:35:58 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dow, S&P 500, Nasdaq: Kuba und Chipgesetz – US-Börsen schließen im Minus",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-schliessen-im-minus/100280659.html",
-        "published": "Mon, 28 Dec 2026 16:20:18 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Übernahme: Commerzbank-Aufsichtsräte wehren sich gegen Abwahl bei Unicredit-Hauptversammlung",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
-        "published": "Mon, 28 Dec 2026 15:21:22 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
-        "published": "Wed, 30 Dec 2026 02:30:58 GMT"
+        "title": "Indonesia Brokerage CEO Detained in Widening Crackdown on Stock Manipulation",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/indonesia-brokerage-ceo-detained-in-widening-crackdown-on-stock-manipulation",
+        "published": "Wed, 30 Dec 2026 09:45:34 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Stocks Pare Losses as Investors Rotate Out of Tech: Markets Wrap",
+        "title": "Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-s-new-yuan-facility-sees-muted-demand-in-second-tender",
+        "published": "Wed, 30 Dec 2026 09:16:19 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
         "published": "Tue, 29 Dec 2026 22:20:55 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+        "published": "Wed, 30 Dec 2026 03:41:36 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -144,108 +156,138 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
-        "published": "Wed, 30 Dec 2026 01:00:00 GMT"
+        "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/rupee-eyes-worst-run-in-25-years-as-refiners-resume-dollar-buys",
+        "published": "Wed, 30 Dec 2026 08:20:07 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-        "published": "Tue, 29 Dec 2026 23:57:14 GMT"
+        "title": "Vietnam Allows Local Cryptocurrency Trading After Tough Year for Digital Assets",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/vietnam-allows-local-cryptocurrency-trading-after-tough-year-for-digital-assets",
+        "published": "Wed, 30 Dec 2026 08:16:22 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+        "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status",
+        "published": "Wed, 30 Dec 2026 08:01:47 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Why Japan Is on Investors’ Radar for 2027",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/why-japan-is-on-investors-radar-for-2027-video",
+        "published": "Wed, 30 Dec 2026 07:55:39 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "India Opens Path to Tata Listing Vote by Easing Curbs on Trusts",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
+        "published": "Tue, 29 Dec 2026 16:17:53 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "South Africa Needs Another $715 Million for Student Funding",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-africa-needs-another-715-million-for-student-funding",
+        "published": "Wed, 30 Dec 2026 07:25:48 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
+        "published": "Wed, 30 Dec 2026 07:19:51 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Climbs as Dollar Consolidates Ahead of Fed Meeting Minutes",
         "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
         "published": "Tue, 29 Dec 2026 23:32:32 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-        "published": "Mon, 28 Dec 2026 22:17:00 GMT"
+        "title": "Samsung Shares Post Worst Quarter in 26 Years as AI Doubts Grow",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+        "published": "Wed, 30 Dec 2026 03:03:43 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
-        "published": "Tue, 29 Dec 2026 10:31:20 GMT"
+        "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
+        "published": "Wed, 30 Dec 2026 06:28:58 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-        "published": "Tue, 29 Dec 2026 13:41:04 GMT"
+        "title": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
+        "published": "Wed, 30 Dec 2026 05:37:19 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
-        "published": "Tue, 29 Dec 2026 20:47:51 GMT"
+        "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
+        "published": "Wed, 30 Dec 2026 06:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
-        "published": "Tue, 29 Dec 2026 17:58:09 GMT"
+        "title": "Panama President Pushes Back on Trump's Canal Remark",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/panama-president-pushes-back-on-trump-s-canal-remark-video",
+        "published": "Wed, 30 Dec 2026 05:08:10 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 29",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
-        "published": "Mon, 28 Dec 2026 23:08:52 GMT"
+        "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+        "published": "Wed, 30 Dec 2026 03:31:19 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Declines as Treasury Yields Climb Over Cuba Attack",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-        "published": "Tue, 29 Dec 2026 00:07:45 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-        "published": "Tue, 29 Dec 2026 03:58:23 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Aluminum Falls as Historic Squeeze Eases After LME Interventions",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
-        "published": "Tue, 29 Dec 2026 02:46:48 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
-        "published": "Tue, 29 Dec 2026 17:42:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
-        "published": "Tue, 29 Dec 2026 17:26:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
-        "published": "Tue, 29 Dec 2026 17:11:52 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
-        "published": "Tue, 29 Dec 2026 17:10:29 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
-        "published": "Tue, 29 Dec 2026 08:41:14 GMT"
+        "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+        "published": "Wed, 30 Dec 2026 04:32:09 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Dax steigt erneut - achter Gewinntag in Folge",
+        "link": "https://www.onvista.de/news/2026/12-30-dax-steigt-erneut-achter-gewinntag-in-folge-41121301-19-26598278",
+        "published": "Wed, 30 Dec 2026 09:59:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Tagesgeld im Dezember 2026: Hier sind aktuell bis zu 6 Prozent Zinsen drin",
+        "link": "https://www.onvista.de/news/2026/12-30-tagesgeld-im-dezember-2026-hier-sind-aktuell-bis-zu-6-0-prozent-zinsen-drin-41122918-19-26498067",
+        "published": "Wed, 30 Dec 2026 09:28:53 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "comdirect Girokonto: 250 € Prämie plus 3,25 % Zinsen auf das Tagesgeld",
+        "link": "https://www.onvista.de/news/2026/12-30-comdirect-girokonto-250-praemie-plus-3-25-zinsen-auf-das-tagesgeld-41122918-19-26564927",
+        "published": "Wed, 30 Dec 2026 09:28:37 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Scalable Capital zahlt 6 % aufs Tagesgeld: Neujahrszins für Neukunden bis 10.000 €",
+        "link": "https://www.onvista.de/news/2026/12-30-scalable-capital-zahlt-6-aufs-tagesgeld-neujahrszins-fuer-neukunden-bis-10-000-41122918-19-26595658",
+        "published": "Wed, 30 Dec 2026 09:28:24 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dax dürfte Gewinnserie am letzten Handelstag 2026 verlängern",
+        "link": "https://www.onvista.de/news/2026/12-30-dax-duerfte-gewinnserie-am-letzten-handelstag-2026-verlaengern-41121301-19-26598234",
+        "published": "Wed, 30 Dec 2026 08:05:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Geschäfts- und Quartalsberichte heute, 30.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-30-finanzberichte-heute-30-12-2026-41121301-19-26598166",
+        "published": "Wed, 30 Dec 2026 06:10:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  30.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-30-dividendenalarm-heute-30-12-2026-41121301-19-26598162",
+        "published": "Wed, 30 Dec 2026 06:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Dax verbucht siebten Gewinntag - Rheinmetall weiter stark",
@@ -350,60 +392,12 @@
       },
       {
         "source": "onvista – News",
-        "title": "comdirect Girokonto: 250 € Prämie plus 3,25 % Zinsen auf das Tagesgeld",
-        "link": "https://www.onvista.de/news/2026/12-24-comdirect-girokonto-250-praemie-plus-3-25-zinsen-auf-das-tagesgeld-41122918-19-26564927",
-        "published": "Thu, 24 Dec 2026 09:14:02 +0100"
-      },
-      {
-        "source": "onvista – News",
         "title": "Beendet: Bis zu 150 € zum comdirect Pure Depot mit 100 € Amazon.de Gutschein plus 50 € Prämie",
         "link": "https://www.onvista.de/news/2026/12-24-comdirect-pure-depot-100-euro-amazon-gutschein-plus-50-euro-praemie-von-comdirect-41122918-19-26580994",
         "published": "Thu, 24 Dec 2026 07:26:12 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Geschäfts- und Quartalsberichte heute, 24.12.2026",
-        "link": "https://www.onvista.de/news/2026/12-24-finanzberichte-heute-24-12-2026-41121301-19-26596619",
-        "published": "Thu, 24 Dec 2026 06:10:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dividendenkalender heute,  24.12.2026",
-        "link": "https://www.onvista.de/news/2026/12-24-dividendenalarm-heute-24-12-2026-41121301-19-26596618",
-        "published": "Thu, 24 Dec 2026 06:00:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Weihnachtsrally nimmt Fahrt auf – Dax-Rekordhoch in Sicht",
-        "link": "https://www.onvista.de/news/2026/12-23-weihnachtsrally-nimmt-fahrt-auf-dax-rekordhoch-in-sicht-41121301-19-26596522",
-        "published": "Wed, 23 Dec 2026 17:52:33 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Exportgesetz belastet Coherent und Credo, Bitcoin zieht an",
-        "link": "https://www.onvista.de/news/2026/12-23-exportgesetz-belastet-coherent-und-credo-bitcoin-zieht-an-40338625-19-26596392",
-        "published": "Wed, 23 Dec 2026 12:57:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Mega-IPOs, Nvidia, Buffett: Was bleibt von 2026?",
-        "link": "https://www.onvista.de/news/2026/12-23-mega-ipos-nvidia-buffett-was-bleibt-von-2026-41121763-19-26596299",
-        "published": "Wed, 23 Dec 2026 12:48:51 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dieser europäische Markt stach 2026 heraus",
-        "link": "https://www.onvista.de/news/2026/12-23-dieser-europaeische-markt-stach-2026-heraus-41123050-19-26591873",
-        "published": "Wed, 23 Dec 2026 11:56:41 +0100"
       }
     ],
     "Börse Frankfurt – News": [
-      {
-        "source": "Börse Frankfurt – News",
-        "title": "Vier neue ETFs und ETNs",
-        "link": "https://www.boerse-frankfurt.de/nachrichten/vier-neue-etfs-und-etns",
-        "published": "Tue, 29 Dec 2026 09:06:19 GMT"
-      },
       {
         "source": "Börse Frankfurt – News",
         "title": "Kryptowährungen 2026: „Zurück im tiefen Kryptowinter“",
@@ -421,6 +415,12 @@
         "title": "22 neue ETFs und ETNs",
         "link": "https://www.boerse-frankfurt.de/nachrichten/22-neue-etfs-und-etns",
         "published": "Tue, 22 Dec 2026 09:35:00 GMT"
+      },
+      {
+        "source": "Börse Frankfurt – News",
+        "title": "Vier neue ETFs und ETNs",
+        "link": "https://www.boerse-frankfurt.de/nachrichten/vier-neue-etfs-und-etns",
+        "published": "Tue, 22 Dec 2026 09:06:00 GMT"
       },
       {
         "source": "Börse Frankfurt – News",
@@ -468,9 +468,9 @@
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-        "published": "Tue, 29 Dec 2026 18:43:26 +0100"
+        "title": "Marktbericht: DAX startet kleinen Endspurt",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+        "published": "Wed, 30 Dec 2026 09:58:05 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
