@@ -1,18 +1,24 @@
 {
-  "updated_at": "2026-12-30T17:20:47.828771+00:00",
+  "updated_at": "2026-12-30T22:50:09.173387+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – Fed stellt weitere Zinserhöhungen in Aussicht",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html",
+        "published": "Wed, 30 Dec 2026 21:10:33 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geldanlage: Wann ein- und wann aussteigen? Was Anleger aus dem Nvidia-Skandal lernen können",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-lehrt-nvidias-fall-ueber-investmentchancen-nach-skandalen/100278927.html",
+        "published": "Wed, 30 Dec 2026 18:28:13 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Versicherung: Branchenexperten erwarten mehr Zukäufe bei Versicherern – und sehen drei Trends in Deutschland",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-branchenexperten-erwarten-2027-mehr-zukaeufe-bei-versicherern/100276826.html",
         "published": "Wed, 30 Dec 2026 16:43:33 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dow, S&P 500, Nasdaq: Wall Street findet keine positiven Impulse – US-Börsen leicht im Minus",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-notieren-leicht-im-minus/100281136.html",
-        "published": "Wed, 30 Dec 2026 15:45:08 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -115,38 +121,20 @@
         "title": "Dax aktuell: Dax sieben Tage in Folge im Plus – Längste Serie seit einem Jahr",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html",
         "published": "Tue, 29 Dec 2026 17:02:03 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Aktien, Anleihen, Bitcoin: Die große Handelsblatt-Bilanz: Das wurde in diesem Jahr aus 100.000 Euro Startkapital",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-was-wurde-2026-aus-100.000-euro-startkapital/100274066.html",
-        "published": "Wed, 30 Dec 2026 06:35:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Stocks Slide on Weakness in Technology Shares: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-        "published": "Tue, 29 Dec 2026 22:20:55 GMT"
+        "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+        "published": "Wed, 30 Dec 2026 22:16:28 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "South African Rand Hits 18 per Dollar First Time Since 2025",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
-        "published": "Wed, 30 Dec 2026 16:51:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
-        "published": "Wed, 30 Dec 2026 16:45:08 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "CFTC Clarity to Fuel Prediction-Market Growth",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
-        "published": "Wed, 30 Dec 2026 16:41:19 GMT"
+        "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+        "published": "Wed, 30 Dec 2026 22:01:05 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -156,15 +144,27 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Malaysia’s UMNO Delays Decision on Future in Anwar Government",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/malaysia-s-umno-delays-decision-on-future-in-anwar-government",
-        "published": "Wed, 30 Dec 2026 16:35:43 GMT"
+        "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+        "published": "Wed, 30 Dec 2026 21:20:50 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
+        "title": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+        "published": "Tue, 29 Dec 2026 22:20:55 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend",
         "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
         "published": "Wed, 30 Dec 2026 12:48:36 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+        "published": "Wed, 30 Dec 2026 20:42:12 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -174,75 +174,75 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Cybersecurity Stocks Lift Tech After Google Gemini Hack",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
-        "published": "Wed, 30 Dec 2026 16:18:29 GMT"
+        "title": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
+        "published": "Wed, 30 Dec 2026 20:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
+        "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+        "published": "Wed, 30 Dec 2026 19:58:10 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
         "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
         "published": "Tue, 29 Dec 2026 23:32:32 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
-        "published": "Wed, 30 Dec 2026 16:05:06 GMT"
+        "title": "Minutes Show All Fed Officials Supported December Rate Hike",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
+        "published": "Wed, 30 Dec 2026 19:30:23 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Record IPO Boom Masks Private Exit Crunch: Freidheim",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
-        "published": "Wed, 30 Dec 2026 16:03:49 GMT"
+        "title": "Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
+        "published": "Wed, 30 Dec 2026 19:29:36 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "The ‘K’ Comes for Corporate America",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/the-k-comes-for-corporate-america",
-        "published": "Wed, 30 Dec 2026 15:54:36 GMT"
+        "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+        "published": "Wed, 30 Dec 2026 04:32:09 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/codelco-s-latest-output-drop-puts-reduced-copper-target-in-doubt",
-        "published": "Wed, 30 Dec 2026 15:04:01 GMT"
+        "title": "Rare Annual Loss Caps Volatile Year for Typically Staid Munis",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
+        "published": "Wed, 30 Dec 2026 18:32:47 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/csn-unlocks-1-2-billion-ahead-of-cement-sale-to-china-s-huaxin",
-        "published": "Wed, 30 Dec 2026 14:21:27 GMT"
+        "title": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
+        "published": "Wed, 30 Dec 2026 18:24:16 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
-        "published": "Wed, 30 Dec 2026 14:19:10 GMT"
+        "title": "Independent Beef Plant on Hold as Ranchers Turn to Tyson",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
+        "published": "Wed, 30 Dec 2026 17:37:02 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
-        "published": "Wed, 30 Dec 2026 14:16:54 GMT"
+        "title": "Cuba’s UN Ambassador Says No Talks With US Took Place",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
+        "published": "Wed, 30 Dec 2026 17:30:51 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks",
-        "published": "Wed, 30 Dec 2026 14:01:28 GMT"
+        "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+        "published": "Wed, 30 Dec 2026 16:51:28 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Trump Administration Faces Mounting Criticism on Cuba",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video",
-        "published": "Wed, 30 Dec 2026 13:56:29 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "India Opens Path to Tata Listing Vote by Easing Trust Curbs",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
-        "published": "Tue, 29 Dec 2026 16:17:53 GMT"
+        "title": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
+        "published": "Wed, 30 Dec 2026 16:45:08 GMT"
       }
     ],
     "onvista – News": [
@@ -462,15 +462,21 @@
     "tagesschau.de – Wirtschaft/Finanzen": [
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
-        "published": "Wed, 30 Dec 2026 12:18:37 +0100"
+        "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+        "published": "Wed, 30 Dec 2026 19:37:32 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
         "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
         "published": "Wed, 30 Dec 2026 15:15:59 +0100"
+      },
+      {
+        "source": "tagesschau.de – Wirtschaft/Finanzen",
+        "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+        "published": "Wed, 30 Dec 2026 12:18:37 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
@@ -585,12 +591,6 @@
         "title": "Marktbericht: Trump attackiert  US-Notenbank vor Zinsentscheid",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
         "published": "Wed, 09 Dec 2026 14:22:13 +0100"
-      },
-      {
-        "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "KI-Boom treibt Chinas Handelsüberschuss",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html",
-        "published": "Tue, 08 Dec 2026 14:06:03 +0100"
       }
     ]
   }
