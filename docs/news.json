@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-31T03:11:32.644155+00:00",
+  "updated_at": "2026-12-31T10:40:52.879389+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Menschen des Jahres: „Machtspiele sind ihr ein Gräuel“ – Dennoch ist Bettina Orlopp die Kämpferin des Jahres",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
+        "published": "Thu, 31 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Krypto: Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-bitcoin-ueber-50.000-dollar-hoffnung-auf-quantenschutz/100281236.html",
+        "published": "Thu, 31 Dec 2026 07:47:17 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Krankenversicherung: Warum die GKV trotz sinkender Beiträge 2027 teurer wird",
+        "link": "https://www.handelsblatt.com/finanzen/vorsorge/versicherung/krankenversicherung-warum-die-gkv-trotz-sinkender-beitraege-2027-teurer-wird/100274506.html",
+        "published": "Thu, 31 Dec 2026 07:22:05 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – Fed stellt weitere Zinserhöhungen in Aussicht",
@@ -103,44 +121,86 @@
         "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen erneut mit Verlusten – KI- und Chip-Sorgen",
         "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-erneut-mit-verlusten-ki-und-chip-sorgen/100280881.html",
         "published": "Tue, 29 Dec 2026 21:12:17 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Derivate: Dämpfer für Coinbase & Co: US-Gericht blockiert Produkte",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html",
-        "published": "Tue, 29 Dec 2026 20:51:23 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Märkte Insight: Trotz höherer Bewertung schlagen Versicherer-Aktien den Markt",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-trotz-hoeherer-bewertung-schlagen-versicherer-aktien-den-markt/100277132.html",
-        "published": "Tue, 29 Dec 2026 17:11:26 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Dax aktuell: Dax sieben Tage in Folge im Plus – Längste Serie seit einem Jahr",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html",
-        "published": "Tue, 29 Dec 2026 17:02:03 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-        "published": "Wed, 30 Dec 2026 23:01:59 GMT"
+        "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
+        "published": "Thu, 31 Dec 2026 05:30:56 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
-        "published": "Thu, 31 Dec 2026 02:33:37 GMT"
+        "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/us-10-year-treasury-yields-set-to-end-year-above-5-for-first-time-in-25-years",
+        "published": "Thu, 31 Dec 2026 10:27:29 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+        "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
         "published": "Wed, 30 Dec 2026 22:16:28 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Europe Is Importing LNG at Record Levels to Ease Supply Concerns",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns",
+        "published": "Thu, 31 Dec 2026 09:59:34 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+        "published": "Thu, 31 Dec 2026 07:50:16 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+        "published": "Thu, 31 Dec 2026 08:30:23 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
+        "published": "Thu, 31 Dec 2026 09:00:22 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Odd Lots: What Crandall Learned in His 44-Year Career (Podcast)",
+        "link": "https://www.bloomberg.com/news/audio/2026-12-31/odd-lots-what-crandall-learned-in-his-44-year-career-podcast",
+        "published": "Thu, 31 Dec 2026 09:00:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Malawi to Spend $90 Million on Corn Imports From Zambia",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
+        "published": "Thu, 31 Dec 2026 08:45:51 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "European Gas to End Turbulent Year With War Risks Still Dominant",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/european-gas-to-end-turbulent-year-with-war-risks-still-dominant",
+        "published": "Thu, 31 Dec 2026 08:40:18 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
+        "published": "Thu, 31 Dec 2026 08:37:14 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/south-korea-buys-record-dollars-in-third-quarter-as-won-surges",
+        "published": "Thu, 31 Dec 2026 08:20:27 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "European Power Prices Ending Year at Highest Since Energy Crisis",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/european-power-prices-ending-year-at-highest-since-energy-crisis",
+        "published": "Thu, 31 Dec 2026 07:59:01 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -150,102 +210,66 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
-        "published": "Thu, 31 Dec 2026 02:12:25 GMT"
+        "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
+        "published": "Thu, 31 Dec 2026 07:23:51 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
-        "published": "Thu, 31 Dec 2026 00:58:55 GMT"
+        "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record",
+        "published": "Thu, 31 Dec 2026 07:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
+        "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+        "published": "Thu, 31 Dec 2026 05:03:29 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
-        "published": "Thu, 31 Dec 2026 00:01:17 GMT"
+        "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+        "published": "Thu, 31 Dec 2026 06:00:00 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
-        "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+        "title": "US to Impose 15% Tariff on Refined Copper Imports",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+        "published": "Thu, 31 Dec 2026 05:40:29 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
-        "published": "Wed, 30 Dec 2026 22:01:05 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-        "published": "Tue, 29 Dec 2026 23:57:14 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-        "published": "Wed, 30 Dec 2026 21:20:50 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-        "published": "Tue, 29 Dec 2026 22:20:55 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-        "published": "Wed, 30 Dec 2026 12:48:36 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Fed Minutes Show All Officials Supported December Rate Hike",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
-        "published": "Wed, 30 Dec 2026 20:42:12 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Latest Oil Market News and Analysis for Dec. 30",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
-        "published": "Tue, 29 Dec 2026 23:13:09 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
-        "published": "Wed, 30 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
-        "published": "Wed, 30 Dec 2026 19:58:10 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-        "published": "Tue, 29 Dec 2026 23:32:32 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Minutes Show All Fed Officials Supported December Rate Hike",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
-        "published": "Wed, 30 Dec 2026 19:30:23 GMT"
+        "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+        "published": "Thu, 31 Dec 2026 05:06:41 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Kupferpreis springt neun Prozent - neue US-Zölle",
+        "link": "https://www.onvista.de/news/2026/12-31-kupferpreis-springt-neun-prozent-neue-us-zoelle-41121301-19-26598607",
+        "published": "Thu, 31 Dec 2026 11:04:03 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Zwei Ideen für gute Vorsätze im Börsenjahr 2027",
+        "link": "https://www.onvista.de/news/2026/12-31-zwei-ideen-fuer-gute-vorsaetze-im-boersenjahr-2027-41122522-19-26598415",
+        "published": "Thu, 31 Dec 2026 09:00:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Geschäfts- und Quartalsberichte heute, 31.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-31-finanzberichte-heute-31-12-2026-41121301-19-26598529",
+        "published": "Thu, 31 Dec 2026 06:10:00 +0100"
+      },
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  31.12.2026",
+        "link": "https://www.onvista.de/news/2026/12-31-dividendenalarm-heute-31-12-2026-41121301-19-26598528",
+        "published": "Thu, 31 Dec 2026 06:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Leitindex beendet Jahr mit Gewinnserie – Goldpreis gibt nach",
@@ -371,30 +395,6 @@
         "title": "Dax-Jahresendspurt – Schließt er noch die November-Lücke?",
         "link": "https://www.onvista.de/news/2026/12-28-dax-jahresendspurt-schliesst-er-noch-die-november-luecke-41123281-19-26597524",
         "published": "Mon, 28 Dec 2026 10:40:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax steigt trotz US-Angriff auf Kuba und neuen Chip-Kontrollen",
-        "link": "https://www.onvista.de/news/2026/12-28-dax-steigt-trotz-us-angriff-auf-kuba-und-neuen-chip-kontrollen-41121301-19-26597489",
-        "published": "Mon, 28 Dec 2026 10:00:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax dürfte nach Weihnachtsrally leicht zulegen",
-        "link": "https://www.onvista.de/news/2026/12-28-dax-duerfte-nach-weihnachtsrally-leicht-zulegen-41121301-19-26597444",
-        "published": "Mon, 28 Dec 2026 08:07:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Geschäfts- und Quartalsberichte heute, 28.12.2026",
-        "link": "https://www.onvista.de/news/2026/12-28-finanzberichte-heute-28-12-2026-41121301-19-26597382",
-        "published": "Mon, 28 Dec 2026 06:10:00 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dividendenkalender heute,  28.12.2026",
-        "link": "https://www.onvista.de/news/2026/12-28-dividendenalarm-heute-28-12-2026-41121301-19-26597379",
-        "published": "Mon, 28 Dec 2026 06:00:00 +0100"
       }
     ],
     "Börse Frankfurt – News": [
