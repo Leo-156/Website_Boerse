@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T18:09:03.068085+00:00",
+  "updated_at": "2026-12-31T23:28:41.637497+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
         "source": "Handelsblatt – Finanzen",
-        "title": "Dow, S&P 500, Nasdaq: Wall Street startet schwächer in letzten Handelstag des Jahres",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-startet-schwaecher-in-letzten-handelstag-des-jahres/100281282.html",
-        "published": "Thu, 31 Dec 2026 15:57:23 GMT"
+        "title": "Dow, S&P 500, Nasdaq: Wall Street beendet 2026 mit Verlusten",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-beendet-2026-mit-verlusten/100281282.html",
+        "published": "Thu, 31 Dec 2026 21:33:23 GMT"
       },
       {
         "source": "Handelsblatt – Finanzen",
@@ -126,39 +126,51 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-        "published": "Thu, 31 Dec 2026 00:22:11 GMT"
+        "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+        "published": "Thu, 31 Dec 2026 23:00:05 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Stocks Extend Losses as Oil Surges on War Fears: Markets Wrap",
+        "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+        "published": "Thu, 31 Dec 2026 21:44:04 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+        "published": "Thu, 31 Dec 2026 10:42:28 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+        "published": "Thu, 31 Dec 2026 21:42:53 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+        "published": "Thu, 31 Dec 2026 12:44:18 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
         "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
         "published": "Wed, 30 Dec 2026 22:16:28 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
-        "published": "Thu, 31 Dec 2026 17:52:32 GMT"
+        "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+        "published": "Thu, 31 Dec 2026 20:43:19 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
-        "published": "Thu, 31 Dec 2026 17:43:14 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
-        "published": "Thu, 31 Dec 2026 17:22:01 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Health-Care Costs Are at an Unsustainable Rate, HealthEquity CEO Warns",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/health-costs-are-on-unsustainable-rate-healthequity-ceo-video",
-        "published": "Thu, 31 Dec 2026 17:09:26 GMT"
+        "title": "Bloomberg Screentime: Streaming, AI & Creators",
+        "link": "https://www.bloomberg.com/news/videos/2026-10-30/bloomberg-screentime-streaming-ai-creators-video",
+        "published": "Fri, 30 Oct 2026 22:05:47 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -168,81 +180,69 @@
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Big Take: What’s driving US consumer resilience",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience",
-        "published": "Thu, 31 Dec 2026 17:00:06 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "2026 Consumer Spending Holds Firm",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/2026-consumer-spending-holds-firm-video",
-        "published": "Thu, 31 Dec 2026 16:52:16 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Trump Announces 15% Tariff on Refined Copper",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video",
-        "published": "Thu, 31 Dec 2026 16:43:12 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video",
-        "published": "Thu, 31 Dec 2026 16:24:24 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
-        "published": "Thu, 31 Dec 2026 10:42:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
         "link": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
         "published": "Thu, 31 Dec 2026 15:57:01 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "The AI Story Is Getting Weird",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird",
-        "published": "Thu, 31 Dec 2026 15:54:05 GMT"
+        "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-        "published": "Thu, 31 Dec 2026 12:44:18 GMT"
+        "title": "Chanel CEO Leena Nair on Preserving Heritage, AI & Leadership | The David Rubenstein Show",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
+        "published": "Thu, 10 Dec 2026 13:53:22 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
-        "published": "Thu, 31 Dec 2026 15:28:03 GMT"
+        "title": "Trump Weighs Additional Iran Strikes",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+        "published": "Thu, 31 Dec 2026 19:30:40 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "US Private School Borrowing Hits Near-Record $620 Million in 2026",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026",
-        "published": "Thu, 31 Dec 2026 15:09:46 GMT"
+        "title": "John Travolta on Saturday Night Fever, Grease & 50 Years in Hollywood | The David Rubenstein Show",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
+        "published": "Thu, 03 Dec 2026 13:52:35 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability",
-        "published": "Thu, 31 Dec 2026 15:08:49 GMT"
+        "title": "Chief Future Officer: Eimear Bonner, Chevron | Patience Sustains Progress",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-12/chief-future-officer-eimear-bonner-chevron-video",
+        "published": "Thu, 12 Nov 2026 02:36:30 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
-        "published": "Thu, 31 Dec 2026 15:00:01 GMT"
+        "title": "Are Hedge Funds a Growing Risk to the Financial System?",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
+        "published": "Thu, 31 Dec 2026 19:02:27 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "CVS CEO David Joyner on Health Care, Drug Costs | The David Rubenstein Show",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-30/cvs-ceo-david-joyner-the-david-rubenstein-show-video",
+        "published": "Mon, 30 Nov 2026 18:41:06 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+        "published": "Thu, 31 Dec 2026 18:54:30 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "The CEO Job Is Being Rewritten",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
+        "published": "Thu, 31 Dec 2026 18:31:28 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+        "published": "Thu, 31 Dec 2026 00:22:11 GMT"
       }
     ],
     "onvista – News": [
