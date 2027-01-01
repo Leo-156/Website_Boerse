@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:28:41.637497+00:00",
+  "updated_at": "2027-01-01T03:53:59.745880+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,18 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
+        "published": "Fri, 01 Jan 2027 03:11:59 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+        "published": "Fri, 01 Jan 2027 01:23:40 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
         "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
         "published": "Thu, 31 Dec 2026 23:00:05 GMT"
@@ -231,18 +243,6 @@
         "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
         "link": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
         "published": "Thu, 31 Dec 2026 18:54:30 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "The CEO Job Is Being Rewritten",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
-        "published": "Thu, 31 Dec 2026 18:31:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-        "published": "Thu, 31 Dec 2026 00:22:11 GMT"
       }
     ],
     "onvista – News": [
