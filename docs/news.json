@@ -1,7 +1,31 @@
 {
-  "updated_at": "2027-01-01T03:53:59.745880+00:00",
+  "updated_at": "2027-01-01T11:54:51.558838+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Anlegen 2027 – Unternehmensanleihen: Lässt sich mit Firmenbonds im nächsten Jahr Geld verdienen?",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/anleihen/anleihen-laesst-sich-mit-firmenbonds-2027-geld-verdienen/100274061.html",
+        "published": "Fri, 01 Jan 2027 11:49:27 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Geld. Leben. Looman.: Sollte ich in Denkmäler investieren?",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/immobilien-sollte-ich-in-denkmaeler-investieren/100274855.html",
+        "published": "Fri, 01 Jan 2027 10:59:50 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Gründung: Selbstständigkeit geplant? So sparen Sie schon vor dem ersten Euro Umsatz Steuern",
+        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-selbststaendig-werden-6-tipps-die-beachtet-werden-sollten/100179825.html",
+        "published": "Fri, 01 Jan 2027 10:14:00 GMT"
+      },
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Chinesischer Immobilienriese Country Garden setzt erneut Zahlungen aus",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-chinesischer-immobilienriese-country-garden-setzt-erneut-zahlungen-aus/100281360.html",
+        "published": "Fri, 01 Jan 2027 08:47:55 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Dow, S&P 500, Nasdaq: Wall Street beendet 2026 mit Verlusten",
@@ -97,44 +121,38 @@
         "title": "Geldanlage: Wie Gutverdiener ihr Altersvorsorgedepot noch besser machen",
         "link": "https://www.handelsblatt.com/finanzen/vorsorge/versicherung/altersvorsorgedepot-wie-gutverdiener-am-besten-fuer-die-rente-vorsorgen-koennen/100256477.html",
         "published": "Wed, 30 Dec 2026 06:42:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Nikkei, Kospi, CSI 300: Asiens Börsen uneinheitlich – Sorgen über Cyberangriffe belasten Tech-Werte",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-kospi-csi-300-asiens-boersen-uneinheitlich-sorgen-ueber-cyberangriffe-belasten-tech-werte/100280995.html",
-        "published": "Wed, 30 Dec 2026 04:22:23 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Steigen die Renditen von Staatsanleihen 2027 weiter?",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/anleihen/geldanlage-steigen-die-renditen-von-staatsanleihen-2027-weiter/100274492.html",
-        "published": "Wed, 30 Dec 2026 03:00:26 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Deep Read: So verändern 12.000 neue Millionäre San Francisco",
-        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-so-veraendern-12.000-neue-ki-millionaere-san-francisco/100276908.html",
-        "published": "Wed, 30 Dec 2026 07:48:00 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Warum steigen Aktienkurse in der Rezession und fallen im Boom?",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-steigen-aktienkurse-in-der-rezession-und-fallen-im-boom/100256215.html",
-        "published": "Wed, 30 Dec 2026 03:00:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
-        "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
-        "link": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
-        "published": "Fri, 01 Jan 2027 03:11:59 GMT"
+        "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+        "link": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+        "published": "Fri, 01 Jan 2027 11:32:47 GMT"
       },
       {
         "source": "Bloomberg – Markets",
-        "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
-        "link": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
-        "published": "Fri, 01 Jan 2027 01:23:40 GMT"
+        "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+        "published": "Fri, 01 Jan 2027 10:06:54 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "The Odd Lots 2026 AMA Episode",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+        "published": "Fri, 01 Jan 2027 09:00:17 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+        "published": "Fri, 01 Jan 2027 06:15:00 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+        "published": "Fri, 01 Jan 2027 04:35:14 GMT"
       },
       {
         "source": "Bloomberg – Markets",
@@ -225,27 +243,15 @@
         "title": "Chief Future Officer: Eimear Bonner, Chevron | Patience Sustains Progress",
         "link": "https://www.bloomberg.com/news/videos/2026-11-12/chief-future-officer-eimear-bonner-chevron-video",
         "published": "Thu, 12 Nov 2026 02:36:30 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Are Hedge Funds a Growing Risk to the Financial System?",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
-        "published": "Thu, 31 Dec 2026 19:02:27 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "CVS CEO David Joyner on Health Care, Drug Costs | The David Rubenstein Show",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-30/cvs-ceo-david-joyner-the-david-rubenstein-show-video",
-        "published": "Mon, 30 Nov 2026 18:41:06 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
-        "published": "Thu, 31 Dec 2026 18:54:30 GMT"
       }
     ],
     "onvista – News": [
+      {
+        "source": "onvista – News",
+        "title": "Dividendenkalender heute,  01.01.2027",
+        "link": "https://www.onvista.de/news/2027/01-01-dividendenalarm-heute-01-01-2027-41121301-19-26598753",
+        "published": "Fri, 01 Jan 2027 06:00:00 +0100"
+      },
       {
         "source": "onvista – News",
         "title": "Kupferpreis springt neun Prozent - neue US-Zölle",
@@ -389,12 +395,6 @@
         "title": "Das waren unsere besten Tipps 2026 – und unsere schlechtesten",
         "link": "https://www.onvista.de/news/2026/12-28-das-waren-unsere-besten-tipps-2026-und-unsere-schlechtesten-41122522-19-26597628",
         "published": "Mon, 28 Dec 2026 16:15:01 +0100"
-      },
-      {
-        "source": "onvista – News",
-        "title": "Dax-Jahresendspurt – Schließt er noch die November-Lücke?",
-        "link": "https://www.onvista.de/news/2026/12-28-dax-jahresendspurt-schliesst-er-noch-die-november-luecke-41123281-19-26597524",
-        "published": "Mon, 28 Dec 2026 10:40:01 +0100"
       }
     ],
     "Börse Frankfurt – News": [
@@ -462,15 +462,21 @@
     "tagesschau.de – Wirtschaft/Finanzen": [
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-        "published": "Wed, 30 Dec 2026 19:37:32 +0100"
+        "title": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
+        "published": "Fri, 01 Jan 2027 07:42:01 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
         "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
         "published": "Wed, 30 Dec 2026 15:15:59 +0100"
+      },
+      {
+        "source": "tagesschau.de – Wirtschaft/Finanzen",
+        "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+        "published": "Wed, 30 Dec 2026 19:37:32 +0100"
       },
       {
         "source": "tagesschau.de – Wirtschaft/Finanzen",
@@ -585,12 +591,6 @@
         "title": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
         "published": "Thu, 10 Dec 2026 05:33:21 +0100"
-      },
-      {
-        "source": "tagesschau.de – Wirtschaft/Finanzen",
-        "title": "Marktbericht: Trump attackiert  US-Notenbank vor Zinsentscheid",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
-        "published": "Wed, 09 Dec 2026 14:22:13 +0100"
       }
     ]
   }
