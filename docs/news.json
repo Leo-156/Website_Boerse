@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:54:51.558838+00:00",
+  "updated_at": "2027-01-01T19:06:43.222297+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
       {
@@ -126,6 +126,30 @@
     "Bloomberg – Markets": [
       {
         "source": "Bloomberg – Markets",
+        "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+        "published": "Fri, 01 Jan 2027 15:16:47 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+        "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+        "published": "Fri, 01 Jan 2027 14:00:17 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+        "published": "Fri, 01 Jan 2027 13:44:10 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+        "published": "Fri, 01 Jan 2027 12:04:56 GMT"
+      },
+      {
+        "source": "Bloomberg – Markets",
         "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
         "link": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
         "published": "Fri, 01 Jan 2027 11:32:47 GMT"
@@ -219,30 +243,6 @@
         "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
         "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
         "published": "Thu, 31 Dec 2026 00:23:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Chanel CEO Leena Nair on Preserving Heritage, AI & Leadership | The David Rubenstein Show",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
-        "published": "Thu, 10 Dec 2026 13:53:22 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Trump Weighs Additional Iran Strikes",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
-        "published": "Thu, 31 Dec 2026 19:30:40 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "John Travolta on Saturday Night Fever, Grease & 50 Years in Hollywood | The David Rubenstein Show",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
-        "published": "Thu, 03 Dec 2026 13:52:35 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Chief Future Officer: Eimear Bonner, Chevron | Patience Sustains Progress",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-12/chief-future-officer-eimear-bonner-chevron-video",
-        "published": "Thu, 12 Nov 2026 02:36:30 GMT"
       }
     ],
     "onvista – News": [
