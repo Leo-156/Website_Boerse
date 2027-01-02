@@ -1,7 +1,13 @@
 {
-  "updated_at": "2027-01-01T19:06:43.222297+00:00",
+  "updated_at": "2027-01-02T00:38:41.521776+00:00",
   "sources": {
     "Handelsblatt – Finanzen": [
+      {
+        "source": "Handelsblatt – Finanzen",
+        "title": "Immobilien: Wie Sie Ihre Wärmepumpe bei einem Stromausfall im Winter schützen",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wie-sie-ihre-waermepumpe-bei-einem-stromausfall-im-winter-schuetzen/100271606.html",
+        "published": "Fri, 01 Jan 2027 21:08:10 GMT"
+      },
       {
         "source": "Handelsblatt – Finanzen",
         "title": "Anlegen 2027 – Unternehmensanleihen: Lässt sich mit Firmenbonds im nächsten Jahr Geld verdienen?",
@@ -115,15 +121,15 @@
         "title": "Gesundheit: Krankenkassen lehnen „Strafgebühren“ für Patienten ab",
         "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/gesundheit-krankenkassen-lehnen-strafgebuehren-fuer-patienten-ab/100281046.html",
         "published": "Wed, 30 Dec 2026 09:06:33 GMT"
-      },
-      {
-        "source": "Handelsblatt – Finanzen",
-        "title": "Geldanlage: Wie Gutverdiener ihr Altersvorsorgedepot noch besser machen",
-        "link": "https://www.handelsblatt.com/finanzen/vorsorge/versicherung/altersvorsorgedepot-wie-gutverdiener-am-besten-fuer-die-rente-vorsorgen-koennen/100256477.html",
-        "published": "Wed, 30 Dec 2026 06:42:00 GMT"
       }
     ],
     "Bloomberg – Markets": [
+      {
+        "source": "Bloomberg – Markets",
+        "title": "Odd Lots: The Story of the Year That Was Overblown",
+        "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+        "published": "Fri, 01 Jan 2027 20:30:26 GMT"
+      },
       {
         "source": "Bloomberg – Markets",
         "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
@@ -177,72 +183,6 @@
         "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
         "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
         "published": "Fri, 01 Jan 2027 04:35:14 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
-        "published": "Thu, 31 Dec 2026 23:00:05 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
-        "published": "Thu, 31 Dec 2026 21:44:04 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
-        "published": "Thu, 31 Dec 2026 10:42:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-        "published": "Thu, 31 Dec 2026 21:42:53 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-        "published": "Thu, 31 Dec 2026 12:44:18 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-        "published": "Wed, 30 Dec 2026 22:16:28 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
-        "published": "Thu, 31 Dec 2026 20:43:19 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Bloomberg Screentime: Streaming, AI & Creators",
-        "link": "https://www.bloomberg.com/news/videos/2026-10-30/bloomberg-screentime-streaming-ai-creators-video",
-        "published": "Fri, 30 Oct 2026 22:05:47 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-        "published": "Wed, 30 Dec 2026 23:01:59 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
-        "published": "Thu, 31 Dec 2026 15:57:01 GMT"
-      },
-      {
-        "source": "Bloomberg – Markets",
-        "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
       }
     ],
     "onvista – News": [
